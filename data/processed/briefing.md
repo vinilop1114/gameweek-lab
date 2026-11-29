@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW12
 
-Generado automáticamente: 2026-11-29 01:50 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-11-29 11:27 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -54,10 +54,10 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Tzolakis | Hull City | GKP | 6.64 | — | 0% | 14.2% | Crystal Palace |
 | Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 54.4% | Nott'm Forest |
 | Justin | Leeds | DEF | 5.91 | 8.0 | 4% | 3.0% | Coventry City |
-| Vuskovic | Brighton | DEF | 5.9 | 6.0 | 3% | 12.2% | Newcastle |
-| Evanilson | Bournemouth | FWD | 5.8 | 6.0 | 7% | 28.8% | Fulham |
+| Vuskovic | Brighton | DEF | 5.9 | 6.0 | 3% | 12.3% | Newcastle |
+| Evanilson | Bournemouth | FWD | 5.8 | 6.0 | 7% | 28.9% | Fulham |
 | Calvert-Lewin | Leeds | FWD | 5.75 | 10.0 | 15% | 19.8% | Coventry City |
-| De Cuyper | Brighton | DEF | 5.71 | 8.0 | 6% | 51.1% | Newcastle |
+| De Cuyper | Brighton | DEF | 5.71 | 8.0 | 6% | 51.2% | Newcastle |
 
 ## Diferenciales (propiedad ≤ 10%)
 
@@ -69,7 +69,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Trafford | Leeds | GKP | £5.1m | 9.3% | 5.11 | 6.0 | 0% | Coventry City |
 | Ampadu | Leeds | MID | £5.3m | 0.7% | 4.82 | 6.0 | 1% | Coventry City |
 | Neto | Chelsea | MID | £6.6m | 4.2% | 4.59 | 8.0 | 6% | Nott'm Forest |
-| Ajer | Brentford | DEF | £4.5m | 3.9% | 4.48 | 6.0 | 1% | Man Utd |
+| Ajer | Brentford | DEF | £4.5m | 4.0% | 4.48 | 6.0 | 1% | Man Utd |
 | Hill | Bournemouth | DEF | £5.7m | 5.4% | 4.43 | 6.0 | 1% | Fulham |
 
 ## Movimientos ya ejecutados en GW12
