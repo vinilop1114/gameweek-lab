@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW12
 
-Generado automáticamente: 2026-11-28 19:30 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-11-29 01:50 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -43,14 +43,14 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Van Hecke | Spurs | DEF | £5.2m | 5.61 | 8.0 | 4% | 24.29 | Sunderland (fuera) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.9m | 0.0 | 2.0 | 0% | 0.0 | Sunderland (fuera) | — |
 | Banco 2 | Slater | Hull City | MID | £4.5m | 3.07 | — | 0% | 9.22 | Crystal Palace (fuera) | — |
-| Banco 3 | Hughes | Crystal Palace | MID | £4.3m | 0.21 | 2.0 | 0% | 0.62 | Hull City (casa) | — |
-| Banco 4 | I.Sangaré | Nott'm Forest | MID | £4.6m | 0.17 | 2.0 | 0% | 0.93 | Chelsea (casa) | — |
+| Banco 3 | Andrey Santos | Man Utd | MID | £4.6m | 0.54 | 3.0 | 0% | 2.51 | Brentford (casa) | — |
+| Banco 4 | Hughes | Crystal Palace | MID | £4.3m | 0.21 | 2.0 | 0% | 0.62 | Hull City (casa) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Muharemović | Leeds | DEF | 6.79 | — | 3% | 9.2% | Coventry City |
+| Muharemović | Leeds | DEF | 6.79 | — | 3% | 9.3% | Coventry City |
 | Tzolakis | Hull City | GKP | 6.64 | — | 0% | 14.2% | Crystal Palace |
 | Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 54.4% | Nott'm Forest |
 | Justin | Leeds | DEF | 5.91 | 8.0 | 4% | 3.0% | Coventry City |
@@ -63,14 +63,14 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Muharemović | Leeds | DEF | £5.2m | 9.2% | 6.79 | — | 3% | Coventry City |
+| Muharemović | Leeds | DEF | £5.2m | 9.3% | 6.79 | — | 3% | Coventry City |
 | Justin | Leeds | DEF | £4.6m | 3.0% | 5.91 | 8.0 | 4% | Coventry City |
 | McBurnie | Hull City | FWD | £5.5m | 2.3% | 5.65 | 6.0 | 2% | Crystal Palace |
 | Trafford | Leeds | GKP | £5.1m | 9.3% | 5.11 | 6.0 | 0% | Coventry City |
 | Ampadu | Leeds | MID | £5.3m | 0.7% | 4.82 | 6.0 | 1% | Coventry City |
 | Neto | Chelsea | MID | £6.6m | 4.2% | 4.59 | 8.0 | 6% | Nott'm Forest |
+| Ajer | Brentford | DEF | £4.5m | 3.9% | 4.48 | 6.0 | 1% | Man Utd |
 | Hill | Bournemouth | DEF | £5.7m | 5.4% | 4.43 | 6.0 | 1% | Fulham |
-| Gudmundsson | Leeds | DEF | £4.5m | 0.1% | 4.42 | 6.0 | 2% | Coventry City |
 
 ## Movimientos ya ejecutados en GW12
 
