@@ -1,10 +1,10 @@
 {
-  "last_evaluated_gameweek": 12,
+  "last_evaluated_gameweek": 13,
   "banked_free_transfers": 0,
-  "last_transfer_gameweek": 12,
+  "last_transfer_gameweek": 13,
   "last_transfers": [
-    "Tarkowski \u2192 Vuskovic (+13.52 xP, transferencia libre, entra de titular)",
-    "Raya \u2192 Verbruggen (+7.08 xP, HIT -4 aplicado, entra de titular)"
+    "E.Le F\u00e9e \u2192 Gomez (+11.26 xP, transferencia libre, entra de titular)",
+    "Bogle \u2192 Justin (+6.90 xP, HIT -4 aplicado, entra de banco)"
   ],
   "chips_used": [
     "wildcard:1",

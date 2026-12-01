@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW13
 
-Generado automáticamente: 2026-12-01 05:28 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-01 17:24 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -17,11 +17,11 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Gabriel | Arsenal | DEF | £8.1m | 3.56 | 6.0 | 2% | 19.6 | Brentford (fuera) | — |
 | Titular | Mbeumo | Man Utd | MID | £7.7m | 3.55 | 10.0 | 10% | 14.19 | Newcastle (fuera) | — |
 | Titular | Verbruggen | Brighton | GKP | £4.8m | 3.4 | 6.0 | 0% | 22.1 | Bournemouth (fuera) | — |
+| Titular | Gomez | Brighton | MID | £5.1m | 2.84 | 7.0 | 2% | 18.47 | Bournemouth (fuera) | — |
 | Titular | Vuskovic | Brighton | DEF | £5.4m | 2.73 | 6.0 | 1% | 17.77 | Bournemouth (fuera) | — |
-| Titular | Richards | Crystal Palace | DEF | £4.9m | 1.77 | 6.0 | 0% | 9.71 | Chelsea (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 2.13 | 6.0 | 0% | 11.73 | Brighton (casa) | — |
-| Banco 2 | Bogle | Leeds | DEF | £4.9m | 0.0 | 0.0 | 0% | 0.0 | Man City (fuera) | — |
-| Banco 3 | E.Le Fée | Sunderland | MID | £5.7m | 0.0 | 0.0 | 0% | 0.0 | Liverpool (fuera) | Penales, Córners |
+| Banco 2 | Richards | Crystal Palace | DEF | £4.9m | 1.77 | 6.0 | 0% | 9.71 | Chelsea (fuera) | — |
+| Banco 3 | Justin | Leeds | DEF | £4.6m | 1.48 | 5.0 | 0% | 16.24 | Man City (fuera) | — |
 | Banco 4 | Thiago | Brentford | FWD | £7.7m | 0.0 | 0.0 | 0% | 0.0 | Arsenal (casa) | Penales |
 
 ## Equipo Wildcard
@@ -50,49 +50,36 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Van Hecke | Spurs | DEF | 7.61 | 8.0 | 7% | 23.8% | Fulham |
-| Wirtz | Liverpool | MID | 6.83 | 9.0 | 10% | 22.6% | Sunderland |
-| Haaland | Man City | FWD | 6.59 | 10.0 | 17% | 75.7% | Leeds |
-| Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 53.3% | Crystal Palace |
-| Gibbs-White | Nott'm Forest | MID | 6.0 | 10.0 | 12% | 10.7% | Hull City |
-| Virgil | Liverpool | DEF | 5.87 | 8.0 | 4% | 15.6% | Sunderland |
-| Isak | Liverpool | FWD | 5.86 | 10.0 | 10% | 30.2% | Sunderland |
-| Jacquet | Liverpool | DEF | 5.56 | 6.0 | 2% | 6.3% | Sunderland |
+| Van Hecke | Spurs | DEF | 7.61 | 8.0 | 7% | 24.9% | Fulham |
+| Wirtz | Liverpool | MID | 6.83 | 9.0 | 10% | 25.0% | Sunderland |
+| Haaland | Man City | FWD | 6.59 | 10.0 | 17% | 76.0% | Leeds |
+| Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 52.8% | Crystal Palace |
+| Gibbs-White | Nott'm Forest | MID | 6.0 | 10.0 | 12% | 11.6% | Hull City |
+| Virgil | Liverpool | DEF | 5.87 | 8.0 | 4% | 16.2% | Sunderland |
+| Isak | Liverpool | FWD | 5.86 | 10.0 | 10% | 30.7% | Sunderland |
+| Jacquet | Liverpool | DEF | 5.56 | 6.0 | 2% | 7.1% | Sunderland |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Jacquet | Liverpool | DEF | £5.2m | 6.3% | 5.56 | 6.0 | 2% | Sunderland |
-| A.Becker | Liverpool | GKP | £5.5m | 5.1% | 5.2 | 6.0 | 0% | Sunderland |
-| McBurnie | Hull City | FWD | £5.6m | 3.1% | 4.82 | 6.0 | 1% | Nott'm Forest |
-| Enciso | Ipswich Town | MID | £5.5m | 1.2% | 4.69 | 7.0 | 3% | Coventry City |
+| Jacquet | Liverpool | DEF | £5.2m | 7.1% | 5.56 | 6.0 | 2% | Sunderland |
+| A.Becker | Liverpool | GKP | £5.5m | 5.2% | 5.2 | 6.0 | 0% | Sunderland |
+| McBurnie | Hull City | FWD | £5.6m | 3.5% | 4.82 | 6.0 | 1% | Nott'm Forest |
+| Enciso | Ipswich Town | MID | £5.5m | 1.3% | 4.69 | 7.0 | 3% | Coventry City |
 | Neto | Chelsea | MID | £6.6m | 4.2% | 4.59 | 8.0 | 6% | Crystal Palace |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.7% | 4.5 | 7.0 | 3% | Aston Villa |
-| Barnes | Newcastle | MID | £6.1m | 7.6% | 4.26 | 7.0 | 5% | Man Utd |
+| Barnes | Newcastle | MID | £6.1m | 8.8% | 4.26 | 7.0 | 5% | Man Utd |
 | Tonali | Spurs | MID | £5.3m | 1.7% | 4.02 | 6.0 | 2% | Fulham |
 
-## Transferencia propuesta para esta fecha
-
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
+## Movimientos ya ejecutados en GW13
 
 - E.Le Fée → Gomez (+11.26 xP, transferencia libre, entra de titular)
 - Bogle → Justin (+6.90 xP, HIT -4 aplicado, entra de banco)
 
-Sale: Bogle, E.Le Fée · Entra: Gomez, Justin
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
-
-## Movimientos ya ejecutados en GW12
-
-- Tarkowski → Vuskovic (+13.52 xP, transferencia libre, entra de titular)
-- Raya → Verbruggen (+7.08 xP, HIT -4 aplicado, entra de titular)
-
 Transferencias libres disponibles tras esa fecha: 0.
 
-**Por qué pagó 4 puntos.** El modelo solo acepta un hit si el cambio gana más de 4.0 + 2.0 puntos proyectados en 4 fechas: pagar puntos ciertos por una proyección exige margen, no empate técnico. Acá proyecta +7.08, así que el neto es **+3.08**.
+**Por qué pagó 4 puntos.** El modelo solo acepta un hit si el cambio gana más de 4.0 + 2.0 puntos proyectados en 4 fechas: pagar puntos ciertos por una proyección exige margen, no empate técnico. Acá proyecta +6.90, así que el neto es **+2.90**.
 
 ## Chips
 
@@ -101,7 +88,7 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
 | Triple Captain | +7.61 | 9.0 | no | Capitán triple: Van Hecke (Spurs) vs Fulham. |
-| Bench Boost | +2.13 | 14.0 | no | Banco: Petrović 2.13, Bogle 0.0, E.Le Fée 0.0, Thiago 0.0 |
+| Bench Boost | +5.38 | 14.0 | no | Banco: Petrović 2.13, Richards 1.77, Justin 1.48, Thiago 0.0 |
 | Free Hit | — | — | ya usado | — |
 
 Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
