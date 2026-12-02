@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW13
 
-Generado automáticamente: 2026-12-01 17:24 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-02 01:06 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -34,43 +34,43 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vice | Wirtz | Liverpool | MID | £7.7m | 6.83 | 9.0 | 10% | 20.5 | Sunderland (casa) | — |
 | Titular | Haaland | Man City | FWD | £15.7m | 6.59 | 10.0 | 17% | 24.16 | Leeds (casa) | Penales |
 | Titular | Rogers | Chelsea | MID | £8.2m | 6.48 | 8.0 | 8% | 16.21 | Crystal Palace (casa) | — |
-| Titular | Gibbs-White | Nott'm Forest | MID | £7.8m | 6.0 | 10.0 | 12% | 17.99 | Hull City (fuera) | Penales, Tiros libres |
+| Titular | Gibbs-White | Nott'm Forest | MID | £7.9m | 6.0 | 10.0 | 12% | 17.99 | Hull City (fuera) | Penales, Tiros libres |
 | Titular | Virgil | Liverpool | DEF | £6.4m | 5.87 | 8.0 | 4% | 17.6 | Sunderland (casa) | — |
 | Titular | Jacquet | Liverpool | DEF | £5.2m | 5.56 | 6.0 | 2% | 16.68 | Sunderland (casa) | — |
+| Titular | Rudoni | Coventry City | MID | £5.0m | 5.37 | 7.0 | 3% | 16.1 | Ipswich Town (casa) | Penales, Tiros libres, Córners |
 | Titular | Palmer | Chelsea | MID | £9.7m | 4.99 | 10.0 | 10% | 12.48 | Crystal Palace (casa) | Penales |
 | Titular | McBurnie | Hull City | FWD | £5.6m | 4.82 | 6.0 | 1% | 14.45 | Nott'm Forest (casa) | Penales |
-| Titular | Enciso | Ipswich Town | MID | £5.5m | 4.69 | 7.0 | 3% | 14.08 | Coventry City (fuera) | Tiros libres |
 | Titular | Kinsky | Spurs | GKP | £4.5m | 4.46 | 6.0 | 0% | 13.38 | Fulham (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.9m | 0.0 | 2.0 | 0% | 0.0 | Fulham (casa) | — |
-| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.84 | 6.0 | 1% | 5.53 | Coventry City (fuera) | — |
+| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.98 | 6.0 | 1% | 5.93 | Coventry City (fuera) | — |
 | Banco 3 | O'Nien | Sunderland | DEF | £3.9m | 1.07 | 2.0 | 0% | 6.42 | Liverpool (fuera) | — |
-| Banco 4 | Georginio | Brighton | FWD | £5.2m | 0.44 | 2.0 | 0% | 2.87 | Bournemouth (fuera) | — |
+| Banco 4 | Nmecha | Leeds | FWD | £5.2m | 0.06 | 2.0 | 0% | 0.7 | Man City (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Van Hecke | Spurs | DEF | 7.61 | 8.0 | 7% | 24.9% | Fulham |
-| Wirtz | Liverpool | MID | 6.83 | 9.0 | 10% | 25.0% | Sunderland |
+| Van Hecke | Spurs | DEF | 7.61 | 8.0 | 7% | 24.8% | Fulham |
+| Wirtz | Liverpool | MID | 6.83 | 9.0 | 10% | 25.4% | Sunderland |
 | Haaland | Man City | FWD | 6.59 | 10.0 | 17% | 76.0% | Leeds |
-| Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 52.8% | Crystal Palace |
-| Gibbs-White | Nott'm Forest | MID | 6.0 | 10.0 | 12% | 11.6% | Hull City |
-| Virgil | Liverpool | DEF | 5.87 | 8.0 | 4% | 16.2% | Sunderland |
-| Isak | Liverpool | FWD | 5.86 | 10.0 | 10% | 30.7% | Sunderland |
-| Jacquet | Liverpool | DEF | 5.56 | 6.0 | 2% | 7.1% | Sunderland |
+| Rogers | Chelsea | MID | 6.48 | 8.0 | 8% | 52.7% | Crystal Palace |
+| Gibbs-White | Nott'm Forest | MID | 6.0 | 10.0 | 12% | 11.5% | Hull City |
+| Virgil | Liverpool | DEF | 5.87 | 8.0 | 4% | 16.0% | Sunderland |
+| Isak | Liverpool | FWD | 5.86 | 10.0 | 10% | 30.6% | Sunderland |
+| Jacquet | Liverpool | DEF | 5.56 | 6.0 | 2% | 7.2% | Sunderland |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Jacquet | Liverpool | DEF | £5.2m | 7.1% | 5.56 | 6.0 | 2% | Sunderland |
-| A.Becker | Liverpool | GKP | £5.5m | 5.2% | 5.2 | 6.0 | 0% | Sunderland |
+| Jacquet | Liverpool | DEF | £5.2m | 7.2% | 5.56 | 6.0 | 2% | Sunderland |
+| Rudoni | Coventry City | MID | £5.0m | 2.6% | 5.37 | 7.0 | 3% | Ipswich Town |
+| A.Becker | Liverpool | GKP | £5.5m | 5.1% | 5.2 | 6.0 | 0% | Sunderland |
 | McBurnie | Hull City | FWD | £5.6m | 3.5% | 4.82 | 6.0 | 1% | Nott'm Forest |
-| Enciso | Ipswich Town | MID | £5.5m | 1.3% | 4.69 | 7.0 | 3% | Coventry City |
+| Enciso | Ipswich Town | MID | £5.5m | 1.3% | 4.59 | 7.0 | 3% | Coventry City |
 | Neto | Chelsea | MID | £6.6m | 4.2% | 4.59 | 8.0 | 6% | Crystal Palace |
-| Dewsbury-Hall | Everton | MID | £6.7m | 6.7% | 4.5 | 7.0 | 3% | Aston Villa |
-| Barnes | Newcastle | MID | £6.1m | 8.8% | 4.26 | 7.0 | 5% | Man Utd |
-| Tonali | Spurs | MID | £5.3m | 1.7% | 4.02 | 6.0 | 2% | Fulham |
+| Dewsbury-Hall | Everton | MID | £6.7m | 6.8% | 4.5 | 7.0 | 3% | Aston Villa |
+| Thomas | Coventry City | DEF | £4.0m | 6.6% | 4.37 | 6.0 | 2% | Ipswich Town |
 
 ## Movimientos ya ejecutados en GW13
 
@@ -129,7 +129,7 @@ Mejores puntajes reales de GW12:
 - **xP 4GW**: puntos esperados acumulados en las próximas 4 fechas.
 - **Balón parado**: quién patea penales/tiros libres/córners. Es contexto: el xP **no** lo suma aparte, porque el xG de FPL ya incluye los penales ejecutados.
 
-Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1080 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
+Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1170 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
 
 Es un filtro deliberado: con muestra chica las tasas por 90 minutos son ruido (hay jugadores con 1 minuto jugado y el "mejor xG90 de la liga"). Esos jugadores están excluidos de las tablas de arriba, pero **siguen apareciendo en `players_scored.csv`** con métricas irreales. Regla operativa: rankear siempre por `xp_next` o `xp_horizon`, nunca por las columnas per-90 del CSV crudo.
 
