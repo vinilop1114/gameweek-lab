@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW14
 
-Generado automáticamente: 2026-12-05 05:54 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-05 15:10 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -8,20 +8,20 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Capitán** | Evanilson | Bournemouth | FWD | £6.8m | 7.39 | 10.0 | 10% | 22.18 | Hull City (casa) | — |
-| Vice | Verbruggen | Brighton | GKP | £4.8m | 7.33 | — | 0% | 25.67 | Nott'm Forest (fuera) | — |
-| Titular | Vuskovic | Brighton | DEF | £5.4m | 7.2 | — | 5% | 25.19 | Nott'm Forest (fuera) | — |
-| Titular | Tavernier | Bournemouth | MID | £7.0m | 7.03 | 11.0 | 13% | 21.08 | Hull City (casa) | Tiros libres, Córners |
+| **Capitán** | Verbruggen | Brighton | GKP | £4.8m | 7.33 | — | 0% | 25.67 | Nott'm Forest (fuera) | — |
+| Vice | Vuskovic | Brighton | DEF | £5.4m | 7.2 | — | 5% | 25.19 | Nott'm Forest (fuera) | — |
+| Titular | Evanilson | Bournemouth | FWD | £6.8m | 7.03 | 10.0 | 10% | 21.09 | Hull City (casa) | — |
+| Titular | Tavernier | Bournemouth | MID | £7.0m | 6.71 | 11.0 | 14% | 20.14 | Hull City (casa) | Tiros libres, Córners |
 | Titular | Barry | Everton | FWD | £5.7m | 5.72 | 10.0 | 15% | 20.03 | Fulham (casa) | Penales |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 5.65 | 8.0 | 5% | 19.77 | Fulham (casa) | — |
-| Titular | Justin | Leeds | DEF | £4.6m | 5.49 | 8.0 | 4% | 17.84 | Ipswich Town (casa) | — |
 | Titular | Gomez | Brighton | MID | £5.1m | 5.47 | 8.0 | 6% | 19.16 | Nott'm Forest (fuera) | — |
+| Titular | Justin | Leeds | DEF | £4.6m | 5.18 | 8.0 | 4% | 16.82 | Ipswich Town (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.2m | 5.08 | 8.0 | 6% | 22.03 | Spurs (fuera) | — |
-| Titular | Mbeumo | Man Utd | MID | £7.7m | 4.47 | 12.0 | 16% | 13.4 | Coventry City (casa) | — |
+| Titular | Mbeumo | Man Utd | MID | £7.7m | 4.23 | 12.0 | 15% | 12.7 | Coventry City (casa) | — |
 | Titular | Van Hecke | Spurs | DEF | £5.3m | 3.55 | 6.0 | 2% | 19.51 | Arsenal (casa) | — |
-| Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.67 | 6.0 | 0% | 14.0 | Hull City (casa) | — |
-| Banco 2 | Rogers | Chelsea | MID | £8.1m | 3.11 | 7.0 | 2% | 15.55 | Liverpool (casa) | — |
-| Banco 3 | Richards | Crystal Palace | DEF | £4.9m | 2.56 | 6.0 | 1% | 9.39 | Aston Villa (fuera) | — |
+| Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.4 | 6.0 | 0% | 13.2 | Hull City (casa) | — |
+| Banco 2 | Rogers | Chelsea | MID | £8.1m | 3.05 | 7.0 | 2% | 15.23 | Liverpool (casa) | — |
+| Banco 3 | Richards | Crystal Palace | DEF | £4.9m | 2.47 | 6.0 | 1% | 9.07 | Aston Villa (fuera) | — |
 | Banco 4 | Thiago | Brentford | FWD | £7.7m | 1.65 | 6.0 | 4% | 9.91 | Man City (casa) | Penales |
 
 ## Equipo Wildcard
@@ -30,53 +30,53 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Capitán** | Evanilson | Bournemouth | FWD | £6.8m | 7.39 | 10.0 | 10% | 22.18 | Hull City (casa) | — |
-| Vice | Verbruggen | Brighton | GKP | £4.8m | 7.33 | — | 0% | 25.67 | Nott'm Forest (fuera) | — |
-| Titular | De Cuyper | Brighton | DEF | £5.6m | 7.22 | 11.0 | 11% | 25.28 | Nott'm Forest (fuera) | — |
+| **Capitán** | Verbruggen | Brighton | GKP | £4.8m | 7.33 | — | 0% | 25.67 | Nott'm Forest (fuera) | — |
+| Vice | De Cuyper | Brighton | DEF | £5.6m | 7.22 | 11.0 | 11% | 25.28 | Nott'm Forest (fuera) | — |
 | Titular | Vuskovic | Brighton | DEF | £5.4m | 7.2 | — | 5% | 25.19 | Nott'm Forest (fuera) | — |
-| Titular | Tavernier | Bournemouth | MID | £7.0m | 7.03 | 11.0 | 13% | 21.08 | Hull City (casa) | Tiros libres, Córners |
-| Titular | Bogle | Leeds | DEF | £4.9m | 6.72 | 9.0 | 10% | 21.85 | Ipswich Town (casa) | — |
+| Titular | Evanilson | Bournemouth | FWD | £6.8m | 7.03 | 10.0 | 10% | 21.09 | Hull City (casa) | — |
+| Titular | Tavernier | Bournemouth | MID | £7.0m | 6.71 | 11.0 | 14% | 20.14 | Hull City (casa) | Tiros libres, Córners |
 | Titular | Barnes | Newcastle | MID | £6.3m | 6.66 | 9.0 | 10% | 19.98 | Sunderland (casa) | Penales |
-| Titular | Muharemović | Leeds | DEF | £5.3m | 6.45 | — | 3% | 20.97 | Ipswich Town (casa) | — |
-| Titular | Hill | Bournemouth | DEF | £5.8m | 6.12 | — | 2% | 18.37 | Hull City (casa) | — |
-| Titular | N.Jackson | Aston Villa | FWD | £7.2m | 5.83 | 6.0 | 2% | 18.96 | Crystal Palace (casa) | — |
+| Titular | Bogle | Leeds | DEF | £4.9m | 6.28 | 9.0 | 10% | 20.41 | Ipswich Town (casa) | — |
+| Titular | Muharemović | Leeds | DEF | £5.3m | 6.1 | — | 3% | 19.84 | Ipswich Town (casa) | — |
+| Titular | Hill | Bournemouth | DEF | £5.8m | 5.81 | 6.0 | 2% | 17.43 | Hull City (casa) | — |
 | Titular | Barry | Everton | FWD | £5.7m | 5.72 | 10.0 | 15% | 20.03 | Fulham (casa) | Penales |
+| Titular | Dewsbury-Hall | Everton | MID | £6.7m | 5.65 | 8.0 | 5% | 19.77 | Fulham (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Arsenal (casa) | — |
-| Banco 2 | Slater | Hull City | MID | £4.5m | 1.99 | 3.0 | 0% | 7.94 | Bournemouth (fuera) | — |
-| Banco 3 | I.Sangaré | Nott'm Forest | MID | £4.6m | 0.16 | 2.0 | 0% | 0.87 | Brighton (casa) | — |
-| Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.14 | 2.0 | 0% | 0.51 | Aston Villa (fuera) | — |
+| Banco 2 | Slater | Hull City | MID | £4.5m | 1.93 | 3.0 | 0% | 7.72 | Bournemouth (fuera) | — |
+| Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.23 | 2.0 | 2% | 0.74 | Ipswich Town (casa) | — |
+| Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.13 | 2.0 | 0% | 0.48 | Aston Villa (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Evanilson | Bournemouth | FWD | 7.39 | 10.0 | 10% | 32.0% | Hull City |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 25.9% | Nott'm Forest |
-| De Cuyper | Brighton | DEF | 7.22 | 11.0 | 11% | 51.4% | Nott'm Forest |
-| Vuskovic | Brighton | DEF | 7.2 | — | 5% | 11.3% | Nott'm Forest |
-| Tavernier | Bournemouth | MID | 7.03 | 11.0 | 13% | 38.5% | Hull City |
-| Groß | Brighton | MID | 6.94 | 8.0 | 7% | 47.8% | Nott'm Forest |
-| Bogle | Leeds | DEF | 6.72 | 9.0 | 10% | 12.0% | Ipswich Town |
-| Barnes | Newcastle | MID | 6.66 | 9.0 | 10% | 18.5% | Sunderland |
+| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 26.3% | Nott'm Forest |
+| De Cuyper | Brighton | DEF | 7.22 | 11.0 | 11% | 52.1% | Nott'm Forest |
+| Vuskovic | Brighton | DEF | 7.2 | — | 5% | 11.5% | Nott'm Forest |
+| Evanilson | Bournemouth | FWD | 7.03 | 10.0 | 10% | 32.3% | Hull City |
+| Groß | Brighton | MID | 6.94 | 8.0 | 7% | 48.4% | Nott'm Forest |
+| Tavernier | Bournemouth | MID | 6.71 | 11.0 | 14% | 38.6% | Hull City |
+| Barnes | Newcastle | MID | 6.66 | 9.0 | 10% | 19.7% | Sunderland |
+| Bogle | Leeds | DEF | 6.28 | 9.0 | 10% | 11.9% | Ipswich Town |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Hill | Bournemouth | DEF | £5.8m | 9.7% | 6.12 | — | 2% | Hull City |
-| Silva | Bournemouth | DEF | £5.2m | 6.5% | 5.83 | 6.0 | 6% | Hull City |
+| Hill | Bournemouth | DEF | £5.8m | 9.5% | 5.81 | 6.0 | 2% | Hull City |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.9% | 5.65 | 8.0 | 5% | Fulham |
-| Justin | Leeds | DEF | £4.6m | 3.3% | 5.49 | 8.0 | 4% | Ipswich Town |
+| Silva | Bournemouth | DEF | £5.2m | 6.4% | 5.48 | 6.0 | 6% | Hull City |
 | Gomez | Brighton | MID | £5.1m | 4.2% | 5.47 | 8.0 | 6% | Nott'm Forest |
-| Ampadu | Leeds | MID | £5.3m | 0.8% | 4.83 | 6.0 | 1% | Ipswich Town |
+| Justin | Leeds | DEF | £4.6m | 3.3% | 5.18 | 8.0 | 4% | Ipswich Town |
 | Mykolenko | Everton | DEF | £4.5m | 2.4% | 4.72 | 6.0 | 1% | Fulham |
-| Petrović | Bournemouth | GKP | £4.5m | 3.7% | 4.67 | 6.0 | 0% | Hull City |
+| Ampadu | Leeds | MID | £5.3m | 0.8% | 4.57 | 6.0 | 1% | Ipswich Town |
+| Petrović | Bournemouth | GKP | £4.5m | 3.7% | 4.4 | 6.0 | 0% | Hull City |
 
 ## Transferencia propuesta para esta fecha
 
 Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
 
-- Richards → Bogle (+8.09 xP, transferencia libre, entra de titular)
+- Richards → Bogle (+6.96 xP, transferencia libre, entra de titular)
 
 Sale: Richards · Entra: Bogle
 
@@ -99,8 +99,8 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
-| Triple Captain | +7.39 | 9.0 | no | Capitán triple: Evanilson (Bournemouth) vs Hull City. |
-| Bench Boost | +11.99 | 14.0 | no | Banco: Petrović 4.67, Rogers 3.11, Richards 2.56, Thiago 1.65 |
+| Triple Captain | +7.33 | 9.0 | no | Capitán triple: Verbruggen (Brighton) vs Nott'm Forest. |
+| Bench Boost | +11.57 | 14.0 | no | Banco: Petrović 4.4, Rogers 3.05, Richards 2.47, Thiago 1.65 |
 | Free Hit | — | — | ya usado | — |
 
 Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
@@ -141,7 +141,7 @@ Mejores puntajes reales de GW13:
 - **xP 4GW**: puntos esperados acumulados en las próximas 4 fechas.
 - **Balón parado**: quién patea penales/tiros libres/córners. Es contexto: el xP **no** lo suma aparte, porque el xG de FPL ya incluye los penales ejecutados.
 
-Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1170 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
+Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1260 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
 
 Es un filtro deliberado: con muestra chica las tasas por 90 minutos son ruido (hay jugadores con 1 minuto jugado y el "mejor xG90 de la liga"). Esos jugadores están excluidos de las tablas de arriba, pero **siguen apareciendo en `players_scored.csv`** con métricas irreales. Regla operativa: rankear siempre por `xp_next` o `xp_horizon`, nunca por las columnas per-90 del CSV crudo.
 
