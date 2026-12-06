@@ -358,6 +358,40 @@ def _last_gameweek_review() -> list[str]:
             f"{int(p.actual_points)} | {p.xp_predicted} |"
         )
 
+    # El puntaje del propio plantel es lo que se publica en Instagram, y
+    # hasta ahora había que sumarlo a mano desde `xp_calibration.csv`,
+    # con el riesgo de hacerlo sobre la alineación recomendada de HOY en
+    # vez de la que se puso esa fecha. Ver gameweek_lab/lineups.py.
+    from gameweek_lab.lineups import SOURCE_REAL, lineup_points
+
+    modelo = lineup_points(last_gw)
+    real = lineup_points(last_gw, SOURCE_REAL)
+    if modelo:
+        lines += ["", f"### Puntaje del equipo en GW{last_gw}", ""]
+        if real and real["total"] != modelo["total"]:
+            lines += [
+                f"- **Tu alineación: {real['total']} puntos** "
+                f"(capitán {real['captain']}, {real['captain_points']} por la cinta)",
+                f"- La que recomendaba el modelo: {modelo['total']} puntos "
+                f"(capitán {modelo['captain']})",
+                f"- **Diferencia: {real['total'] - modelo['total']:+d}**",
+                "",
+                "Esta es la única medición que responde si hacerle caso al modelo da más "
+                "puntos. La calibración mide si ordena bien a los jugadores, que es otra "
+                "pregunta.",
+            ]
+        else:
+            lines += [
+                f"- **{modelo['total']} puntos**, con {modelo['captain']} de capitán "
+                f"({modelo['captain_points']} por la cinta).",
+            ]
+        subs = (real or modelo)["auto_subs"]
+        if subs:
+            lines.append(
+                "- Auto-suplencias que aplicó FPL: "
+                + ", ".join(f"{sale} → {entra}" for sale, entra in subs)
+            )
+
     lines += [
         "",
         "**Ojo al usar esto:** el modelo no estima bonus points, así que "

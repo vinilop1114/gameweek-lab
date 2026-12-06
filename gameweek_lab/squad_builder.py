@@ -512,6 +512,16 @@ def export_squads_for_tableau(
 
     projected_starters, projected_bench, _ = preview_base_transfers(players)
 
+    # Se graba la alineación recomendada de la fecha, refrescándola hasta
+    # el deadline. Antes el XI y el capitán se recalculaban en cada
+    # corrida y no se guardaban: para saber a quién había recomendado
+    # capitanear en GW14 hubo que buscar el briefing en el historial de
+    # git. Ver gameweek_lab/lineups.py.
+    from gameweek_lab.lineups import record_model_lineup
+
+    gameweek = int(players["next_gameweek"].dropna().mode().iloc[0])
+    print("  " + record_model_lineup(gameweek, base_starters, base_bench))
+
     combined = pd.concat([
         _team_to_rows(base_starters, base_bench, "Base"),
         _team_to_rows(projected_starters, projected_bench, "Base proyectado"),

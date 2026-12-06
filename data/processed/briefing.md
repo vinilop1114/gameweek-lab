@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW14
 
-Generado automáticamente: 2026-12-05 23:47 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-06 03:17 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -20,7 +20,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Mbeumo | Man Utd | MID | £7.7m | 4.4 | 12.0 | 16% | 13.2 | Coventry City (casa) | — |
 | Titular | Van Hecke | Spurs | DEF | £5.3m | 3.55 | 6.0 | 2% | 19.51 | Arsenal (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.4 | 6.0 | 0% | 13.2 | Hull City (casa) | — |
-| Banco 2 | Rogers | Chelsea | MID | £8.1m | 3.05 | 7.0 | 2% | 15.23 | Liverpool (casa) | — |
+| Banco 2 | Rogers | Chelsea | MID | £8.0m | 3.05 | 7.0 | 2% | 15.23 | Liverpool (casa) | — |
 | Banco 3 | Richards | Crystal Palace | DEF | £4.9m | 2.47 | 6.0 | 1% | 9.07 | Aston Villa (fuera) | — |
 | Banco 4 | Thiago | Brentford | FWD | £7.7m | 1.95 | 6.0 | 4% | 11.69 | Man City (casa) | Penales |
 
@@ -32,18 +32,18 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Capitán** | Vuskovic | Brighton | DEF | £5.4m | 7.6 | — | 5% | 26.59 | Nott'm Forest (fuera) | — |
 | Vice | Verbruggen | Brighton | GKP | £4.8m | 7.6 | — | 0% | 26.6 | Nott'm Forest (fuera) | — |
-| Titular | De Cuyper | Brighton | DEF | £5.6m | 7.29 | 11.0 | 12% | 25.52 | Nott'm Forest (fuera) | — |
+| Titular | De Cuyper | Brighton | DEF | £5.7m | 7.29 | 11.0 | 12% | 25.52 | Nott'm Forest (fuera) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.8m | 7.16 | 10.0 | 10% | 21.47 | Hull City (casa) | — |
 | Titular | Tavernier | Bournemouth | MID | £7.0m | 6.71 | 11.0 | 13% | 20.14 | Hull City (casa) | Tiros libres, Córners |
-| Titular | Barnes | Newcastle | MID | £6.3m | 6.66 | 9.0 | 10% | 19.98 | Sunderland (casa) | Penales |
+| Titular | Barnes | Newcastle | MID | £6.4m | 6.66 | 9.0 | 10% | 19.98 | Sunderland (casa) | Penales |
 | Titular | B.Fernandes | Man Utd | MID | £11.6m | 6.42 | 11.0 | 17% | 19.27 | Coventry City (casa) | Penales, Tiros libres, Córners |
 | Titular | Bogle | Leeds | DEF | £4.9m | 6.4 | 9.0 | 9% | 20.8 | Ipswich Town (casa) | — |
 | Titular | Muharemović | Leeds | DEF | £5.3m | 6.35 | — | 3% | 20.65 | Ipswich Town (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.2m | 6.3 | 10.0 | 14% | 20.46 | Ipswich Town (casa) | Penales |
 | Titular | Hill | Bournemouth | DEF | £5.8m | 5.81 | 6.0 | 2% | 17.43 | Hull City (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Arsenal (casa) | — |
-| Banco 2 | Yates | Nott'm Forest | MID | £4.3m | 0.4 | 2.0 | 0% | 2.22 | Brighton (casa) | — |
-| Banco 3 | Zirkzee | Man Utd | FWD | £5.3m | 0.3 | 2.0 | 1% | 0.9 | Coventry City (casa) | — |
+| Banco 2 | Isidor | Sunderland | FWD | £5.3m | 0.85 | 6.0 | 2% | 3.67 | Newcastle (fuera) | — |
+| Banco 3 | Yates | Nott'm Forest | MID | £4.3m | 0.4 | 2.0 | 0% | 2.22 | Brighton (casa) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.13 | 2.0 | 0% | 0.48 | Aston Villa (fuera) | — |
 
 ## Mejores opciones de capitanía
@@ -55,8 +55,8 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | De Cuyper | Brighton | DEF | 7.29 | 11.0 | 12% | 52.1% | Nott'm Forest |
 | Evanilson | Bournemouth | FWD | 7.16 | 10.0 | 10% | 32.2% | Hull City |
 | Groß | Brighton | MID | 6.78 | 8.0 | 7% | 48.3% | Nott'm Forest |
-| Tavernier | Bournemouth | MID | 6.71 | 11.0 | 13% | 38.5% | Hull City |
-| Barnes | Newcastle | MID | 6.66 | 9.0 | 10% | 20.3% | Sunderland |
+| Tavernier | Bournemouth | MID | 6.71 | 11.0 | 13% | 38.4% | Hull City |
+| Barnes | Newcastle | MID | 6.66 | 9.0 | 10% | 20.4% | Sunderland |
 | B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 19.8% | Coventry City |
 
 ## Diferenciales (propiedad ≤ 10%)
@@ -65,7 +65,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|---|
 | Hill | Bournemouth | DEF | £5.8m | 9.5% | 5.81 | 6.0 | 2% | Hull City |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.8% | 5.65 | 8.0 | 5% | Fulham |
-| Silva | Bournemouth | DEF | £5.2m | 6.4% | 5.48 | 8.0 | 7% | Hull City |
+| Silva | Bournemouth | DEF | £5.2m | 6.4% | 5.48 | 8.0 | 6% | Hull City |
 | Gomez | Brighton | MID | £5.1m | 4.2% | 5.38 | 8.0 | 6% | Nott'm Forest |
 | Justin | Leeds | DEF | £4.6m | 3.3% | 5.18 | 8.0 | 4% | Ipswich Town |
 | Mykolenko | Everton | DEF | £4.5m | 2.4% | 4.72 | 6.0 | 1% | Fulham |
@@ -129,6 +129,10 @@ Mejores puntajes reales de GW13:
 | Enzo | Man City | MID | 11 | 2.0 |
 | Wirtz | Liverpool | MID | 10 | 6.83 |
 | Verbruggen | Brighton | GKP | 10 | 3.4 |
+
+### Puntaje del equipo en GW13
+
+- **35 puntos**, con Van Hecke de capitán (0 por la cinta).
 
 **Ojo al usar esto:** el modelo no estima bonus points, así que subestimar es su sesgo esperado — sobre todo en mediocampistas y defensores, que son quienes más bonus reciben. Con pocas fechas acumuladas todavía es un vistazo, no una tendencia.
 

@@ -45,7 +45,7 @@ CALIBRATION_COLUMNS = [
     "xp_model_at_prediction", "xp_horizon_model_at_prediction",
     "ep_x_fixture_at_prediction",
     "ep_x_start_rate_at_prediction", "ep_x_availability_at_prediction",
-    "actual_points",
+    "actual_points", "actual_minutes",
 ]
 # Predictores contra los que se compara el modelo, además de él mismo.
 # Sin un baseline, un MAE de 1.44 no dice nada: lo que importa es si
@@ -237,11 +237,17 @@ def record_actual_points() -> str:
         if not live["elements"]:
             continue  # la fecha figura terminada pero el endpoint vino vacío — se reintenta después
         points_by_id = {e["id"]: e["stats"]["total_points"] for e in live["elements"]}
+        # Los minutos hacen falta para las auto-suplencias: FPL reemplaza a
+        # un titular que jugó 0 minutos, y sin eso el total de un plantel
+        # sale mal. Con `actual_points` solo no se distingue "jugó y no
+        # puntuó" de "no jugó" — ver gameweek_lab/lineups.py.
+        minutes_by_id = {e["id"]: e["stats"]["minutes"] for e in live["elements"]}
         rows = history.index[(history["gameweek"] == gw) & pending_mask]
         for idx in rows:
             player_id = history.loc[idx, "player_id"]
             if player_id in points_by_id:
                 history.loc[idx, "actual_points"] = points_by_id[player_id]
+                history.loc[idx, "actual_minutes"] = minutes_by_id.get(player_id)
                 filled += 1
 
     _save_history(history)
