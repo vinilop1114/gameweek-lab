@@ -119,6 +119,23 @@ def _transfer_section(squads: pd.DataFrame, proposed_log: list[str]) -> list[str
             "Al escribir, no lo presentes como el movimiento óptimo de la fecha.",
         ]
 
+    perdidas = state.get("gameweeks_missed") or []
+    if perdidas:
+        lines += [
+            "",
+            "## ⚠ Fechas que pasaron sin decisión del modelo",
+            "",
+            f"GW{', GW'.join(str(g) for g in perdidas)}. Ninguna corrida del Action cayó "
+            "dentro de la ventana de 3h previa al deadline, así que el modelo nunca "
+            "decidió y no había nada que replicar. La transferencia libre de esas fechas "
+            "no se pierde: queda acumulada y el modelo la cuenta.",
+            "",
+            "El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, "
+            "corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice "
+            "la configuración. Si ves que falta una decisión y el deadline se acerca, se "
+            "puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).",
+        ]
+
     applied = state.get("last_transfers")
     if applied:
         gameweek = state.get("last_transfer_gameweek", state.get("last_evaluated_gameweek"))

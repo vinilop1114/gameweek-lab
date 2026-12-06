@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW14
 
-Generado automáticamente: 2026-12-06 03:17 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-06 03:25 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -72,17 +72,11 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.7 | 5.0 | 1% | Ipswich Town |
 | Petrović | Bournemouth | GKP | £4.5m | 3.7% | 4.4 | 6.0 | 0% | Hull City |
 
-## Transferencia propuesta para esta fecha
+## ⚠ Fechas que pasaron sin decisión del modelo
 
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
+GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al deadline, así que el modelo nunca decidió y no había nada que replicar. La transferencia libre de esas fechas no se pierde: queda acumulada y el modelo la cuenta.
 
-- Richards → Bogle (+7.34 xP, transferencia libre, entra de titular)
-
-Sale: Richards · Entra: Bogle
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
+El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
 
 ## Movimientos ya ejecutados en GW13
 

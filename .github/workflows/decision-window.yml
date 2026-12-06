@@ -1,0 +1,71 @@
+name: Decision Window
+
+# Corre seguido en las horas donde caen los deadlines, con un solo
+# objetivo: que la ventana de decisión de 3h no se pierda.
+#
+# Existe porque el cron de GitHub Actions es best effort y se retrasa bajo
+# carga. Medido sobre 20 corridas reales de `0 */3 * * *`: intervalo
+# promedio 11.2h, máximo 26.3h. GW14 se perdió así — ninguna corrida cayó
+# entre las 08:00 y las 11:00 UTC y el modelo nunca decidió.
+#
+# A diferencia del refresco de datos, este workflow **casi nunca
+# commitea**: solo toca el estado, `my_team.csv` y las alineaciones, y
+# únicamente cuando el modelo de verdad decidió algo. Por eso puede correr
+# muchas veces sin llenar el historial de ruido.
+
+on:
+  schedule:
+    # Los 38 deadlines de la temporada están a las 10:00, 11:00, 12:30,
+    # 13:30, 17:30, 18:00 o 18:30 UTC, así que las ventanas de 3h viven
+    # entre las 07:00 y las 18:30. Dos corridas por hora en esa franja.
+    #
+    # Días: sábado concentra 23 de los 38 deadlines, viernes 8, y quedan
+    # sueltos en martes, miércoles y domingo. Lunes y jueves no tienen
+    # ninguno, así que no se corre.
+    - cron: "9,39 7-18 * * 0,2,3,5,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  decide:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Descargar datos frescos de la API de FPL
+        run: python scripts/run_fetch.py
+
+      # Los dos frenos siguen dentro de evolve_base_squad: decide una vez
+      # por fecha y solo en las últimas 3h antes del deadline. Este
+      # workflow no los relaja, solo se asegura de que alguien golpee la
+      # puerta mientras la ventana está abierta.
+      - name: Evaluar la decisión de la fecha
+        run: python scripts/run_squad.py
+
+      - name: Commitear solo si el modelo decidió algo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # A propósito NO se agregan players.csv ni los demás CSVs: los
+          # precios cambian en cada corrida y, con dos corridas por hora,
+          # commitearlos llenaría el historial de ruido. De eso se encarga
+          # daily-refresh.yml cada 3 horas.
+          git add my_team.csv data/processed/base_squad_state.json data/processed/lineups.csv
+          if git diff --cached --quiet; then
+            echo "Sin decisión nueva — no se commitea."
+          else
+            git commit -m "Decisión de la fecha - $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash
+            git push
+          fi

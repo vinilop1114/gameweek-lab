@@ -9,5 +9,8 @@
   "chips_used": [
     "wildcard:1",
     "free_hit:1"
+  ],
+  "gameweeks_missed": [
+    14
   ]
 }

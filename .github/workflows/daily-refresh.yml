@@ -2,14 +2,18 @@ name: Daily Data Refresh
 
 on:
   schedule:
-    # Cada 3 horas. No es por los datos (con una vez al día alcanzaría),
-    # sino por la ventana de decisión de transferencias: evolve_base_squad
-    # solo decide en las últimas 3h antes del deadline, y los deadlines de
-    # FPL caen a horas muy distintas (vie 17:30, sáb 10:00, sáb 12:30...).
-    # Corriendo cada 3h siempre cae al menos una ejecución dentro de la
-    # ventana, sin importar el horario del deadline.
-    - cron: "0 */3 * * *"
-  workflow_dispatch: # permite dispararlo a mano desde la pestaña Actions de GitHub
+    # Refresco de datos cada 3 horas. Alcanza para los CSVs, el briefing y
+    # el calendario: son cosas que se leen, no decisiones con deadline.
+    # El minuto es impar a propósito — el cron de GitHub se retrasa más en
+    # los minutos "redondos", cuando todo el mundo programa el suyo.
+    #
+    # La DECISIÓN de transferencias no vive acá: necesita caer dentro de
+    # una ventana de 3h y este cron no lo garantiza (medido sobre 20
+    # corridas: promedio 11.2h de intervalo, máximo 26.3h; así se perdió
+    # GW14). Está en decision-window.yml, que corre mucho más seguido pero
+    # casi nunca commitea.
+    - cron: "17 */3 * * *"
+  workflow_dispatch: # disparo manual, desde la pestaña Actions
 
 permissions:
   contents: write

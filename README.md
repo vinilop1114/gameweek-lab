@@ -741,6 +741,42 @@ sobre la parte más débil del sistema, y el horizonte todavía no tiene
 medición propia: empezó a grabarse en GW6 y la primera lectura es de
 mediados de noviembre.
 
+## Por qué hay dos workflows
+
+**El cron de GitHub Actions no cumple el intervalo que se le pide.** Es
+best effort y se retrasa bajo carga: medido sobre 20 corridas reales de
+`0 */3 * * *`, el intervalo promedio fue **11.2h** y el máximo **26.3h**.
+
+Eso rompió algo real. La decisión de transferencias solo se toma en las
+últimas 3h antes del deadline, y en GW14 **ninguna corrida cayó dentro de
+esa ventana** (08:00–11:00 UTC): la anterior fue a las 05:53 y la
+siguiente a las 15:09. El modelo nunca decidió, no había nada que
+replicar, y no quedó rastro de que hubiera pasado.
+
+- **`daily-refresh.yml`** — cada 3h. Datos, briefing, calibración,
+  calendario. Son cosas que se leen, no decisiones con deadline, así que
+  la impuntualidad del cron no las afecta. Commitea los CSVs.
+- **`decision-window.yml`** — dos corridas por hora entre las 07:00 y las
+  18:30 UTC, solo los días con deadlines (sábado concentra 23 de los 38;
+  viernes 8; sueltos en martes, miércoles y domingo). **Casi nunca
+  commitea**: solo toca el estado, `my_team.csv` y las alineaciones, y
+  únicamente cuando el modelo decidió algo.
+
+Esa separación es el punto. Meter los crons densos en el workflow de datos
+daba 56 corridas por sábado, cada una commiteando `players.csv` porque los
+precios cambian — el historial habría quedado inservible. Separados, se
+puede golpear la puerta muchas veces sin ruido.
+
+**Los minutos de los crons son impares** (`:17`, `:09`, `:39`) porque el
+retraso es peor en los minutos redondos, cuando todo el mundo programa el
+suyo.
+
+Y como ninguna densidad de crons *garantiza* nada con retrasos de hasta
+26h, queda el fallback: si una fecha pasa sin evaluarse se registra en
+`gameweeks_missed` y el briefing lo publica con un aviso, en vez de
+desaparecer en silencio. Desde ahí se puede disparar a mano con
+`workflow_dispatch`.
+
 ## Calendario de recordatorios (`scripts/export_calendar.py`)
 
 Genera `data/processed/fpl_deadlines.ics` para importar en cualquier

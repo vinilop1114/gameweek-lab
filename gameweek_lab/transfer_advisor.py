@@ -400,7 +400,12 @@ def _load_base_state() -> dict:
         return json.loads(BASE_STATE_PATH.read_text(encoding="utf-8"))
     # Antes de la primera evaluación: 0 transferencias acumuladas, para que
     # la primera fecha otorgue exactamente la 1 libre estándar de FPL.
-    return {"last_evaluated_gameweek": None, "banked_free_transfers": 0, "chips_used": []}
+    return {
+        "last_evaluated_gameweek": None,
+        "banked_free_transfers": 0,
+        "chips_used": [],
+        "gameweeks_missed": [],
+    }
 
 
 def _save_base_state(state: dict) -> None:
@@ -486,6 +491,22 @@ def preview_base_transfers(
     state = _load_base_state()
     squad = load_my_team(team_path, players)
     current_gw = _current_gameweek(players)
+
+    # Si el deadline ya pasó, la fecha está bloqueada en FPL y cualquier
+    # propuesta es inaplicable. `evolve_base_squad` tiene esta guarda
+    # desde septiembre y a la vista previa se me olvidó ponérsela: el
+    # motor correctamente no ejecutaba nada, pero el briefing seguía
+    # publicando "Transferencia propuesta para esta fecha" sobre GW14 con
+    # el deadline vencido hacía 16 horas. Parecía accionable y no lo era.
+    deadline = get_deadline_for_gameweek(current_gw)
+    if deadline is not None and datetime.now(timezone.utc) > deadline:
+        starters, bench = select_starting_xi(squad)
+        horas = (datetime.now(timezone.utc) - deadline).total_seconds() / 3600
+        return starters, bench, [
+            f"GW{current_gw} está bloqueado: el deadline pasó hace {horas:.0f}h. "
+            "Lo que se muestra es el equipo tal como quedó, sin propuestas — "
+            "cualquier cambio recién aplica desde la fecha siguiente."
+        ]
 
     # Si la fecha ya se evaluó, `my_team.csv` YA tiene las transferencias
     # aplicadas: proponer más sería inventar movimientos que no existen.
@@ -631,6 +652,20 @@ def evolve_base_squad(
                 f"El deadline de GW{current_gw} pasó hace {-hours_left:.1f}h — el equipo ya "
                 "está bloqueado en FPL. La transferencia queda acumulada para la próxima fecha."
             )
+            # Queda ANOTADO que esta fecha pasó sin decidirse. GW14 se
+            # perdió así —ninguna corrida del Action cayó en su ventana de
+            # 3h— y no quedó rastro: ni el estado ni el briefing lo
+            # mencionaban, así que costó horas entender qué había pasado.
+            # Una fecha sin decisión es información, no silencio.
+            if state["last_evaluated_gameweek"] != current_gw:
+                perdidas = state.setdefault("gameweeks_missed", [])
+                if current_gw not in perdidas:
+                    perdidas.append(current_gw)
+                    _save_base_state(state)
+                log.append(
+                    f"GW{current_gw} quedó SIN EVALUAR: ninguna corrida cayó dentro de su "
+                    "ventana de decisión. Registrado en `gameweeks_missed`."
+                )
             starters, bench = select_starting_xi(squad)
             return starters, bench, log
 
