@@ -44,3 +44,18 @@ gameweek,source,player_id,web_name,position,role,bench_order,is_captain,is_vice
 13,modelo,202,Richards,DEF,Banco,2,False,False
 13,modelo,106,Thiago,FWD,Banco,3,False,False
 13,modelo,332,Justin,DEF,Banco,4,False,False
+15,modelo,112,Van Hecke,DEF,Titular,0,True,False
+15,modelo,109,Verbruggen,GKP,Titular,0,False,True
+15,modelo,504,Vuskovic,DEF,Titular,0,False,False
+15,modelo,4,Gabriel,DEF,Titular,0,False,False
+15,modelo,427,Mbeumo,MID,Titular,0,False,False
+15,modelo,127,Gomez,MID,Titular,0,False,False
+15,modelo,236,Dewsbury-Hall,MID,Titular,0,False,False
+15,modelo,249,Barry,FWD,Titular,0,False,False
+15,modelo,106,Thiago,FWD,Titular,0,False,False
+15,modelo,332,Justin,DEF,Titular,0,False,False
+15,modelo,202,Richards,DEF,Titular,0,False,False
+15,modelo,57,Petrović,GKP,Banco,1,False,False
+15,modelo,79,Evanilson,FWD,Banco,2,False,False
+15,modelo,68,Tavernier,MID,Banco,3,False,False
+15,modelo,40,Rogers,MID,Banco,4,False,False
