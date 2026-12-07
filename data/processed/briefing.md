@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW14
 
-Generado automáticamente: 2026-12-07 00:15 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-07 08:30 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -54,9 +54,9 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vuskovic | Brighton | DEF | 7.6 | — | 5% | 12.0% | Nott'm Forest |
 | De Cuyper | Brighton | DEF | 7.29 | 11.0 | 12% | 52.3% | Nott'm Forest |
 | Evanilson | Bournemouth | FWD | 7.16 | 10.0 | 10% | 31.9% | Hull City |
-| Groß | Brighton | MID | 6.78 | 8.0 | 7% | 48.2% | Nott'm Forest |
-| Tavernier | Bournemouth | MID | 6.71 | 11.0 | 13% | 38.2% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.2% | Coventry City |
+| Groß | Brighton | MID | 6.78 | 8.0 | 7% | 48.1% | Nott'm Forest |
+| Tavernier | Bournemouth | MID | 6.71 | 11.0 | 13% | 38.1% | Hull City |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.3% | Coventry City |
 | Bogle | Leeds | DEF | 6.4 | 9.0 | 9% | 11.8% | Ipswich Town |
 
 ## Diferenciales (propiedad ≤ 10%)
@@ -70,7 +70,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Justin | Leeds | DEF | £4.6m | 3.3% | 5.18 | 8.0 | 4% | Ipswich Town |
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.7 | 5.0 | 1% | Ipswich Town |
 | Mykolenko | Everton | DEF | £4.5m | 2.3% | 4.5 | 6.0 | 1% | Fulham |
-| Petrović | Bournemouth | GKP | £4.5m | 3.7% | 4.4 | 6.0 | 0% | Hull City |
+| Branthwaite | Everton | DEF | £5.5m | 2.3% | 4.4 | 6.0 | 3% | Fulham |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -101,32 +101,36 @@ Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se 
 
 **Wildcard del set 1: ya jugado.** El de la otra mitad sigue intacto.
 
-## Repaso de GW13 (fecha cerrada)
+## Repaso de GW14 (fecha cerrada)
 
-Sesgo del modelo: +0.56 pts por jugador (subestimó en promedio). Error absoluto medio: 1.40 pts.
+Sesgo del modelo: +0.45 pts por jugador (subestimó en promedio). Error absoluto medio: 1.52 pts.
 
 Sesgo por posición (positivo = el modelo se quedó corto):
 
 | Posición | Sesgo | Jugadores |
 |---|---|---|
-| DEF | +0.68 | 153 |
-| FWD | +0.78 | 48 |
-| GKP | +0.01 | 60 |
-| MID | +0.59 | 215 |
+| DEF | +0.31 | 154 |
+| FWD | +0.81 | 47 |
+| GKP | +0.17 | 61 |
+| MID | +0.56 | 216 |
 
-Mejores puntajes reales de GW13:
+Mejores puntajes reales de GW14:
 
 | Jugador | Equipo | Pos | Puntos reales | xP previsto |
 |---|---|---|---|---|
-| Barnes | Newcastle | MID | 15 | 4.26 |
-| Thomas-Asante | Coventry City | FWD | 13 | 1.58 |
-| Enzo | Man City | MID | 11 | 2.0 |
-| Wirtz | Liverpool | MID | 10 | 6.83 |
-| Verbruggen | Brighton | GKP | 10 | 3.4 |
+| B.Fernandes | Man Utd | MID | 16 | 5.29 |
+| Caicedo | Chelsea | MID | 16 | 1.09 |
+| Cunha | Man Utd | MID | 14 | 3.51 |
+| Hume | Sunderland | DEF | 14 | 2.41 |
+| Calvert-Lewin | Leeds | FWD | 13 | 5.52 |
 
-### Puntaje del equipo en GW13
+### Puntaje del equipo en GW14
 
-- **35 puntos**, con Van Hecke de capitán (0 por la cinta).
+- **Tu alineación: 62 puntos** (capitán Van Hecke, 2 por la cinta)
+- La que recomendaba el modelo: 67 puntos (capitán Verbruggen)
+- **Diferencia: -5**
+
+Esta es la única medición que responde si hacerle caso al modelo da más puntos. La calibración mide si ordena bien a los jugadores, que es otra pregunta.
 
 **Ojo al usar esto:** el modelo no estima bonus points, así que subestimar es su sesgo esperado — sobre todo en mediocampistas y defensores, que son quienes más bonus reciben. Con pocas fechas acumuladas todavía es un vistazo, no una tendencia.
 
