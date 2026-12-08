@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-08 10:57 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-08 23:35 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -42,7 +42,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Wirtz | Liverpool | MID | £8.0m | 5.17 | 8.0 | 6% | 22.42 | Leeds (casa) | — |
 | Titular | Gibbs-White | Nott'm Forest | MID | £8.0m | 4.63 | 8.0 | 8% | 18.53 | Sunderland (fuera) | Penales, Tiros libres |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Hull City (fuera) | — |
-| Banco 2 | Delap | Nott'm Forest | FWD | £5.3m | 1.92 | 6.0 | 3% | 7.68 | Sunderland (fuera) | — |
+| Banco 2 | Zirkzee | Man Utd | FWD | £5.3m | 0.3 | 2.0 | 1% | 0.9 | Crystal Palace (fuera) | — |
 | Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.13 | 2.0 | 1% | 0.84 | Liverpool (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.13 | 2.0 | 0% | 0.48 | Man Utd (casa) | — |
 
@@ -52,11 +52,11 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|
 | Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.2% | Hull City |
 | B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.6% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.5% | Ipswich Town |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.7% | Ipswich Town |
 | Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.2% | Everton |
-| Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.7% | Everton |
-| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.2% | Coventry City |
-| De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.3% | Everton |
+| Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.8% | Everton |
+| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.1% | Coventry City |
+| De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.4% | Everton |
 | Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.4% | Bournemouth |
 
 ## Diferenciales (propiedad ≤ 10%)
@@ -64,10 +64,10 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | McBurnie | Hull City | FWD | £5.6m | 3.2% | 4.67 | 6.0 | 1% | Spurs |
-| Rudoni | Coventry City | MID | £5.1m | 3.8% | 4.32 | 7.0 | 2% | Aston Villa |
-| Cunha | Man Utd | MID | £7.7m | 5.8% | 4.27 | 8.0 | 6% | Crystal Palace |
+| Rudoni | Coventry City | MID | £5.1m | 3.9% | 4.32 | 7.0 | 2% | Aston Villa |
+| Cunha | Man Utd | MID | £7.7m | 5.9% | 4.27 | 8.0 | 6% | Crystal Palace |
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.11 | 6.0 | 0% | Ipswich Town |
-| Ajer | Brentford | DEF | £4.6m | 5.2% | 4.11 | 6.0 | 1% | Fulham |
+| Ajer | Brentford | DEF | £4.6m | 5.3% | 4.11 | 6.0 | 1% | Fulham |
 | Belloumi | Hull City | MID | £5.1m | 8.0% | 4.04 | 7.0 | 2% | Spurs |
 | Gomez | Brighton | MID | £5.1m | 4.2% | 4.03 | 7.0 | 4% | Everton |
 | Kelleher | Brentford | GKP | £5.0m | 5.9% | 3.97 | 6.0 | 0% | Fulham |
