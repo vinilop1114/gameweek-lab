@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-07 22:54 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-08 10:57 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -40,9 +40,9 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Gabriel | Arsenal | DEF | £8.2m | 5.38 | 8.0 | 6% | 23.33 | Bournemouth (casa) | — |
 | Titular | Hall | Newcastle | DEF | £5.2m | 5.3 | 6.0 | 2% | 14.57 | Ipswich Town (fuera) | Tiros libres, Córners |
 | Titular | Wirtz | Liverpool | MID | £8.0m | 5.17 | 8.0 | 6% | 22.42 | Leeds (casa) | — |
-| Titular | Gibbs-White | Nott'm Forest | MID | £7.9m | 4.63 | 8.0 | 8% | 18.53 | Sunderland (fuera) | Penales, Tiros libres |
+| Titular | Gibbs-White | Nott'm Forest | MID | £8.0m | 4.63 | 8.0 | 8% | 18.53 | Sunderland (fuera) | Penales, Tiros libres |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Hull City (fuera) | — |
-| Banco 2 | Isidor | Sunderland | FWD | £5.3m | 1.02 | 6.0 | 2% | 4.41 | Nott'm Forest (casa) | — |
+| Banco 2 | Delap | Nott'm Forest | FWD | £5.3m | 1.92 | 6.0 | 3% | 7.68 | Sunderland (fuera) | — |
 | Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.13 | 2.0 | 1% | 0.84 | Liverpool (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.13 | 2.0 | 0% | 0.48 | Man Utd (casa) | — |
 
@@ -51,13 +51,13 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
 | Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.2% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.5% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.4% | Ipswich Town |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.6% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.5% | Ipswich Town |
+| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.2% | Everton |
 | Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.7% | Everton |
-| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.1% | Everton |
-| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.3% | Coventry City |
+| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.2% | Coventry City |
 | De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.3% | Everton |
-| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.3% | Bournemouth |
+| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.4% | Bournemouth |
 
 ## Diferenciales (propiedad ≤ 10%)
 
