@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-08 23:35 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-09 11:27 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -51,9 +51,9 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
 | Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.2% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.6% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.7% | Ipswich Town |
-| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.2% | Everton |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.7% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.8% | Ipswich Town |
+| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.3% | Everton |
 | Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.8% | Everton |
 | N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.1% | Coventry City |
 | De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.4% | Everton |
@@ -69,7 +69,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.11 | 6.0 | 0% | Ipswich Town |
 | Ajer | Brentford | DEF | £4.6m | 5.3% | 4.11 | 6.0 | 1% | Fulham |
 | Belloumi | Hull City | MID | £5.1m | 8.0% | 4.04 | 7.0 | 2% | Spurs |
-| Gomez | Brighton | MID | £5.1m | 4.2% | 4.03 | 7.0 | 4% | Everton |
+| Gomez | Brighton | MID | £5.1m | 4.1% | 4.03 | 7.0 | 4% | Everton |
 | Kelleher | Brentford | GKP | £5.0m | 5.9% | 3.97 | 6.0 | 0% | Fulham |
 
 ## Transferencia propuesta para esta fecha
