@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-09 11:27 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-10 03:05 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -50,24 +50,24 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.2% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.7% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.8% | Ipswich Town |
+| Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.3% | Hull City |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.8% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 21.9% | Ipswich Town |
 | Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.3% | Everton |
 | Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.8% | Everton |
-| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.1% | Coventry City |
+| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 33.0% | Coventry City |
 | De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.4% | Everton |
-| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.4% | Bournemouth |
+| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.5% | Bournemouth |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| McBurnie | Hull City | FWD | £5.6m | 3.2% | 4.67 | 6.0 | 1% | Spurs |
-| Rudoni | Coventry City | MID | £5.1m | 3.9% | 4.32 | 7.0 | 2% | Aston Villa |
-| Cunha | Man Utd | MID | £7.7m | 5.9% | 4.27 | 8.0 | 6% | Crystal Palace |
+| McBurnie | Hull City | FWD | £5.6m | 3.3% | 4.67 | 6.0 | 1% | Spurs |
+| Rudoni | Coventry City | MID | £5.1m | 4.0% | 4.32 | 7.0 | 2% | Aston Villa |
+| Cunha | Man Utd | MID | £7.7m | 6.0% | 4.27 | 8.0 | 6% | Crystal Palace |
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.11 | 6.0 | 0% | Ipswich Town |
-| Ajer | Brentford | DEF | £4.6m | 5.3% | 4.11 | 6.0 | 1% | Fulham |
+| Ajer | Brentford | DEF | £4.6m | 5.4% | 4.11 | 6.0 | 1% | Fulham |
 | Belloumi | Hull City | MID | £5.1m | 8.0% | 4.04 | 7.0 | 2% | Spurs |
 | Gomez | Brighton | MID | £5.1m | 4.1% | 4.03 | 7.0 | 4% | Everton |
 | Kelleher | Brentford | GKP | £5.0m | 5.9% | 3.97 | 6.0 | 0% | Fulham |
