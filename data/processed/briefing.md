@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-10 18:15 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-11 09:18 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -18,7 +18,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Barry | Everton | FWD | £5.7m | 3.0 | 6.0 | 5% | 18.0 | Brighton (fuera) | Penales |
 | Titular | Thiago | Brentford | FWD | £7.7m | 2.92 | 9.0 | 9% | 13.64 | Fulham (fuera) | Penales |
 | Titular | Justin | Leeds | DEF | £4.6m | 2.59 | 6.0 | 1% | 16.82 | Liverpool (fuera) | — |
-| Titular | Richards | Crystal Palace | DEF | £4.9m | 2.47 | 6.0 | 1% | 9.07 | Man Utd (casa) | — |
+| Titular | Richards | Crystal Palace | DEF | £4.8m | 2.47 | 6.0 | 1% | 9.07 | Man Utd (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 1.1 | 2.0 | 0% | 13.2 | Arsenal (fuera) | — |
 | Banco 2 | Evanilson | Bournemouth | FWD | £6.8m | 1.79 | 6.0 | 1% | 21.47 | Arsenal (fuera) | — |
 | Banco 3 | Tavernier | Bournemouth | MID | £7.0m | 1.68 | 7.0 | 1% | 20.14 | Arsenal (fuera) | Tiros libres, Córners |
@@ -42,7 +42,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Wirtz | Liverpool | MID | £8.0m | 5.17 | 8.0 | 6% | 22.42 | Leeds (casa) | — |
 | Titular | Gibbs-White | Nott'm Forest | MID | £8.0m | 4.63 | 8.0 | 8% | 18.53 | Sunderland (fuera) | Penales, Tiros libres |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Hull City (fuera) | — |
-| Banco 2 | Delap | Nott'm Forest | FWD | £5.3m | 1.92 | 6.0 | 3% | 7.68 | Sunderland (fuera) | — |
+| Banco 2 | Zirkzee | Man Utd | FWD | £5.3m | 0.3 | 2.0 | 1% | 0.9 | Crystal Palace (fuera) | — |
 | Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.13 | 2.0 | 1% | 0.84 | Liverpool (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.13 | 2.0 | 0% | 0.48 | Man Utd (casa) | — |
 
@@ -51,35 +51,35 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
 | Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.3% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 20.9% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 22.1% | Ipswich Town |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 21.0% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 22.4% | Ipswich Town |
+| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.5% | Everton |
 | Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 26.9% | Everton |
-| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.4% | Everton |
-| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 32.9% | Coventry City |
+| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 32.7% | Coventry City |
 | De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.5% | Everton |
-| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.6% | Bournemouth |
+| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 28.7% | Bournemouth |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | McBurnie | Hull City | FWD | £5.6m | 3.3% | 4.67 | 6.0 | 1% | Spurs |
-| Rudoni | Coventry City | MID | £5.1m | 4.0% | 4.32 | 7.0 | 2% | Aston Villa |
-| Cunha | Man Utd | MID | £7.7m | 6.1% | 4.27 | 8.0 | 6% | Crystal Palace |
+| Rudoni | Coventry City | MID | £5.1m | 4.1% | 4.32 | 7.0 | 2% | Aston Villa |
+| Cunha | Man Utd | MID | £7.7m | 6.2% | 4.27 | 8.0 | 6% | Crystal Palace |
+| Ajer | Brentford | DEF | £4.6m | 5.6% | 4.11 | 6.0 | 1% | Fulham |
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.11 | 6.0 | 0% | Ipswich Town |
-| Ajer | Brentford | DEF | £4.6m | 5.5% | 4.11 | 6.0 | 1% | Fulham |
 | Belloumi | Hull City | MID | £5.1m | 7.9% | 4.04 | 7.0 | 2% | Spurs |
 | Gomez | Brighton | MID | £5.1m | 4.1% | 4.03 | 7.0 | 4% | Everton |
-| Kelleher | Brentford | GKP | £5.0m | 5.9% | 3.97 | 6.0 | 0% | Fulham |
+| Kelleher | Brentford | GKP | £5.0m | 6.0% | 3.97 | 6.0 | 0% | Fulham |
 
 ## Transferencia propuesta para esta fecha
 
 Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
 
-- Richards → Bogle (+7.73 xP, transferencia libre, entra de titular)
-- Thiago → Calvert-Lewin (+5.04 xP, transferencia libre, entra de titular)
+- Thiago → Calvert-Lewin (+6.39 xP, transferencia libre, entra de titular)
+- Richards → Ajer (+5.22 xP, transferencia libre, entra de titular)
 
-Sale: Richards, Thiago · Entra: Bogle, Calvert-Lewin
+Sale: Richards, Thiago · Entra: Ajer, Calvert-Lewin
 
 El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
 
