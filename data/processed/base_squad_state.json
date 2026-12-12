@@ -1,10 +1,10 @@
 {
-  "last_evaluated_gameweek": 13,
+  "last_evaluated_gameweek": 15,
   "banked_free_transfers": 0,
-  "last_transfer_gameweek": 13,
+  "last_transfer_gameweek": 15,
   "last_transfers": [
-    "E.Le F\u00e9e \u2192 Gomez (+11.26 xP, transferencia libre, entra de titular)",
-    "Bogle \u2192 Justin (+6.90 xP, HIT -4 aplicado, entra de banco)"
+    "Thiago \u2192 Calvert-Lewin (+6.39 xP, transferencia libre, entra de titular)",
+    "Richards \u2192 Ajer (+5.22 xP, transferencia libre, entra de titular)"
   ],
   "chips_used": [
     "wildcard:1",

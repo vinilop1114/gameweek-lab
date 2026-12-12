@@ -1,16 +1,16 @@
 position,GW15,GW16,GW17,GW18
 DEF,Gabriel,Gabriel,Gabriel,Gabriel
 MID,Tavernier,Tavernier,Tavernier,Tavernier
-MID,Mbeumo,Mbeumo,Mbeumo,Barnes
+MID,Mbeumo,Mbeumo,Barnes,Barnes
 FWD,Evanilson,Evanilson,Evanilson,Evanilson
-MID,Rogers,Rogers,Wirtz,Wirtz
+MID,Rogers,Wirtz,Wirtz,Wirtz
 DEF,Van Hecke,Van Hecke,Van Hecke,Van Hecke
 MID,Dewsbury-Hall,Dewsbury-Hall,Dewsbury-Hall,Dewsbury-Hall
-FWD,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin
-DEF,Richards,Ajer,Ajer,Ajer
 GKP,Petrović,Petrović,Petrović,Petrović
 FWD,Barry,Barry,Barry,Barry
 DEF,Vuskovic,Vuskovic,Vuskovic,Vuskovic
 GKP,Verbruggen,Verbruggen,Verbruggen,Verbruggen
 MID,Gomez,Gomez,Gomez,Gomez
 DEF,Justin,Justin,Justin,Justin
+FWD,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin
+DEF,Ajer,Ajer,Ajer,Ajer

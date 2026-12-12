@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-12 05:53 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-12 12:18 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -13,12 +13,12 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Vuskovic | Brighton | DEF | £5.5m | 5.7 | 6.0 | 3% | 24.69 | Everton (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.2m | 5.38 | 8.0 | 6% | 23.33 | Bournemouth (casa) | — |
 | Titular | Mbeumo | Man Utd | MID | £7.6m | 4.4 | 12.0 | 16% | 13.2 | Crystal Palace (fuera) | — |
+| Titular | Ajer | Brentford | DEF | £4.6m | 4.11 | 6.0 | 1% | 19.2 | Fulham (fuera) | — |
 | Titular | Gomez | Brighton | MID | £5.1m | 4.03 | 7.0 | 4% | 17.48 | Everton (casa) | — |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.3m | 3.15 | 6.0 | 4% | 20.46 | Liverpool (fuera) | Penales |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 3.09 | 7.0 | 2% | 18.51 | Brighton (fuera) | — |
 | Titular | Barry | Everton | FWD | £5.7m | 3.0 | 6.0 | 5% | 18.0 | Brighton (fuera) | Penales |
-| Titular | Thiago | Brentford | FWD | £7.7m | 2.92 | 9.0 | 9% | 13.64 | Fulham (fuera) | Penales |
 | Titular | Justin | Leeds | DEF | £4.6m | 2.59 | 6.0 | 1% | 16.82 | Liverpool (fuera) | — |
-| Titular | Richards | Crystal Palace | DEF | £4.8m | 2.47 | 6.0 | 1% | 9.07 | Man Utd (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 1.1 | 2.0 | 0% | 13.2 | Arsenal (fuera) | — |
 | Banco 2 | Evanilson | Bournemouth | FWD | £6.8m | 1.79 | 6.0 | 1% | 21.47 | Arsenal (fuera) | — |
 | Banco 3 | Tavernier | Bournemouth | MID | £7.0m | 1.68 | 7.0 | 1% | 20.14 | Arsenal (fuera) | Tiros libres, Córners |
@@ -50,40 +50,27 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.5% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 21.8% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 23.8% | Ipswich Town |
-| Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 27.1% | Everton |
-| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 12.9% | Everton |
-| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 32.0% | Coventry City |
-| De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 52.8% | Everton |
-| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 29.0% | Bournemouth |
+| Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.7% | Hull City |
+| B.Fernandes | Man Utd | MID | 6.42 | 11.0 | 17% | 22.3% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.37 | 9.0 | 10% | 24.8% | Ipswich Town |
+| Verbruggen | Brighton | GKP | 5.7 | 6.0 | 0% | 27.3% | Everton |
+| Vuskovic | Brighton | DEF | 5.7 | 6.0 | 3% | 13.2% | Everton |
+| N.Jackson | Aston Villa | FWD | 5.52 | 6.0 | 3% | 31.6% | Coventry City |
+| De Cuyper | Brighton | DEF | 5.47 | 9.0 | 7% | 53.1% | Everton |
+| Gabriel | Arsenal | DEF | 5.38 | 8.0 | 6% | 29.3% | Bournemouth |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| McBurnie | Hull City | FWD | £5.6m | 3.5% | 4.67 | 6.0 | 1% | Spurs |
-| Rudoni | Coventry City | MID | £5.1m | 4.6% | 4.32 | 7.0 | 2% | Aston Villa |
-| Cunha | Man Utd | MID | £7.8m | 6.7% | 4.27 | 8.0 | 6% | Crystal Palace |
-| Ajer | Brentford | DEF | £4.6m | 6.1% | 4.11 | 6.0 | 1% | Fulham |
+| McBurnie | Hull City | FWD | £5.6m | 3.6% | 4.67 | 6.0 | 1% | Spurs |
+| Rudoni | Coventry City | MID | £5.1m | 4.9% | 4.32 | 7.0 | 2% | Aston Villa |
+| Cunha | Man Utd | MID | £7.8m | 7.0% | 4.27 | 8.0 | 6% | Crystal Palace |
+| Ajer | Brentford | DEF | £4.6m | 6.4% | 4.11 | 6.0 | 1% | Fulham |
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.11 | 6.0 | 0% | Ipswich Town |
-| Belloumi | Hull City | MID | £5.1m | 7.9% | 4.04 | 7.0 | 2% | Spurs |
-| Gomez | Brighton | MID | £5.1m | 4.1% | 4.03 | 7.0 | 4% | Everton |
-| Kelleher | Brentford | GKP | £5.0m | 6.0% | 3.97 | 6.0 | 0% | Fulham |
-
-## Transferencia propuesta para esta fecha
-
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
-
-- Thiago → Calvert-Lewin (+6.39 xP, transferencia libre, entra de titular)
-- Richards → Ajer (+5.22 xP, transferencia libre, entra de titular)
-
-Sale: Richards, Thiago · Entra: Ajer, Calvert-Lewin
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
+| Belloumi | Hull City | MID | £5.1m | 7.8% | 4.04 | 7.0 | 2% | Spurs |
+| Gomez | Brighton | MID | £5.1m | 4.0% | 4.03 | 7.0 | 4% | Everton |
+| Kelleher | Brentford | GKP | £5.0m | 6.1% | 3.97 | 6.0 | 0% | Fulham |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -91,14 +78,12 @@ GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al dead
 
 El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
 
-## Movimientos ya ejecutados en GW13
+## Movimientos ya ejecutados en GW15
 
-- E.Le Fée → Gomez (+11.26 xP, transferencia libre, entra de titular)
-- Bogle → Justin (+6.90 xP, HIT -4 aplicado, entra de banco)
+- Thiago → Calvert-Lewin (+6.39 xP, transferencia libre, entra de titular)
+- Richards → Ajer (+5.22 xP, transferencia libre, entra de titular)
 
 Transferencias libres disponibles tras esa fecha: 0.
-
-**Por qué pagó 4 puntos.** El modelo solo acepta un hit si el cambio gana más de 4.0 + 2.0 puntos proyectados en 4 fechas: pagar puntos ciertos por una proyección exige margen, no empate técnico. Acá proyecta +6.90, así que el neto es **+2.90**.
 
 ## Chips
 
