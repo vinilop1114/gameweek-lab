@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW15
 
-Generado automáticamente: 2026-12-14 05:41 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-15 01:48 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -8,17 +8,17 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Capitán** | Van Hecke | Spurs | DEF | £5.3m | 6.71 | 8.0 | 7% | 18.44 | Hull City (fuera) | — |
-| Vice | Vuskovic | Brighton | DEF | £5.5m | 5.53 | 6.0 | 3% | 23.97 | Everton (casa) | — |
-| Titular | Verbruggen | Brighton | GKP | £4.9m | 5.5 | 6.0 | 0% | 23.83 | Everton (casa) | — |
-| Titular | Gabriel | Arsenal | DEF | £8.3m | 5.21 | 8.0 | 5% | 22.58 | Bournemouth (casa) | — |
-| Titular | Mbeumo | Man Utd | MID | £7.6m | 4.55 | 12.0 | 17% | 13.66 | Crystal Palace (fuera) | — |
-| Titular | Gomez | Brighton | MID | £5.0m | 4.51 | 7.0 | 4% | 19.56 | Everton (casa) | — |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 3.03 | 6.0 | 4% | 19.7 | Liverpool (fuera) | Penales |
-| Titular | Dewsbury-Hall | Everton | MID | £6.7m | 2.97 | 7.0 | 2% | 17.81 | Brighton (fuera) | — |
-| Titular | Ajer | Brentford | DEF | £4.7m | 2.93 | 6.0 | 1% | 13.68 | Fulham (fuera) | — |
-| Titular | Barry | Everton | FWD | £5.7m | 2.9 | 6.0 | 5% | 17.41 | Brighton (fuera) | Penales |
-| Titular | Justin | Leeds | DEF | £4.6m | 2.66 | 6.0 | 1% | 17.32 | Liverpool (fuera) | — |
+| **Capitán** | Vuskovic | Brighton | DEF | £5.5m | 5.53 | 6.0 | 3% | 25.81 | Everton (casa) | — |
+| Vice | Verbruggen | Brighton | GKP | £4.9m | 5.5 | 6.0 | 0% | 25.67 | Everton (casa) | — |
+| Titular | Gabriel | Arsenal | DEF | £8.3m | 5.21 | 8.0 | 5% | 26.05 | Bournemouth (casa) | — |
+| Titular | Mbeumo | Man Utd | MID | £7.6m | 4.55 | 12.0 | 17% | 14.8 | Crystal Palace (fuera) | — |
+| Titular | Gomez | Brighton | MID | £5.0m | 4.51 | 7.0 | 4% | 21.06 | Everton (casa) | — |
+| Titular | Ajer | Brentford | DEF | £4.7m | 3.91 | 6.0 | 2% | 14.66 | Fulham (fuera) | — |
+| Titular | Van Hecke | Spurs | DEF | £5.3m | 3.58 | 6.0 | 3% | 11.94 | Hull City (fuera) | — |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 3.03 | 6.0 | 4% | 18.19 | Liverpool (fuera) | Penales |
+| Titular | Dewsbury-Hall | Everton | MID | £6.7m | 2.97 | 7.0 | 2% | 16.32 | Brighton (fuera) | — |
+| Titular | Barry | Everton | FWD | £5.7m | 2.9 | 6.0 | 5% | 15.96 | Brighton (fuera) | Penales |
+| Titular | Justin | Leeds | DEF | £4.6m | 2.66 | 6.0 | 1% | 15.99 | Liverpool (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 1.03 | 2.0 | 0% | 12.4 | Arsenal (fuera) | — |
 | Banco 2 | Evanilson | Bournemouth | FWD | £6.7m | 1.7 | 6.0 | 1% | 20.36 | Arsenal (fuera) | — |
 | Banco 3 | Tavernier | Bournemouth | MID | £6.9m | 1.63 | 6.0 | 1% | 19.53 | Arsenal (fuera) | Tiros libres, Córners |
@@ -31,46 +31,46 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Capitán** | N.Jackson | Aston Villa | FWD | £7.1m | 6.86 | — | 5% | 18.87 | Coventry City (fuera) | — |
-| Vice | Van Hecke | Spurs | DEF | £5.3m | 6.71 | 8.0 | 7% | 18.44 | Hull City (fuera) | — |
-| Titular | B.Fernandes | Man Utd | MID | £11.7m | 6.33 | 11.0 | 17% | 18.98 | Crystal Palace (fuera) | Penales, Tiros libres, Córners |
-| Titular | Barnes | Newcastle | MID | £6.5m | 6.18 | 8.0 | 10% | 17.0 | Ipswich Town (fuera) | Penales |
-| Titular | Hall | Newcastle | DEF | £5.2m | 5.69 | 6.0 | 2% | 15.65 | Ipswich Town (fuera) | Tiros libres, Córners |
-| Titular | Vuskovic | Brighton | DEF | £5.5m | 5.53 | 6.0 | 3% | 23.97 | Everton (casa) | — |
-| Titular | Groß | Brighton | MID | £6.3m | 5.3 | 8.0 | 5% | 22.96 | Everton (casa) | Penales, Tiros libres, Córners |
-| Titular | De Cuyper | Brighton | DEF | £5.7m | 5.26 | 9.0 | 7% | 22.78 | Everton (casa) | — |
-| Titular | Gabriel | Arsenal | DEF | £8.3m | 5.21 | 8.0 | 5% | 22.58 | Bournemouth (casa) | — |
-| Titular | Wirtz | Liverpool | MID | £8.0m | 5.1 | 8.0 | 6% | 22.11 | Leeds (casa) | — |
-| Titular | Tzolakis | Hull City | GKP | £4.7m | 4.95 | 6.0 | 0% | 14.85 | Spurs (casa) | — |
+| Vice | Haaland | Man City | FWD | £15.8m | 6.52 | 10.0 | 18% | 26.1 | Chelsea (casa) | Penales |
+| Titular | B.Fernandes | Man Utd | MID | £11.7m | 6.33 | 11.0 | 17% | 20.56 | Crystal Palace (fuera) | Penales, Tiros libres, Córners |
+| Titular | Barnes | Newcastle | MID | £6.5m | 6.18 | 8.0 | 10% | 18.55 | Ipswich Town (fuera) | Penales |
+| Titular | Kelleher | Brentford | GKP | £5.0m | 5.96 | 6.0 | 0% | 22.35 | Fulham (fuera) | — |
+| Titular | Hall | Newcastle | DEF | £5.2m | 5.69 | 6.0 | 2% | 17.07 | Ipswich Town (fuera) | Tiros libres, Córners |
+| Titular | Lewis-Potter | Brentford | MID | £5.6m | 5.61 | 7.0 | 5% | 21.03 | Fulham (fuera) | Tiros libres |
+| Titular | Vuskovic | Brighton | DEF | £5.5m | 5.53 | 6.0 | 3% | 25.81 | Everton (casa) | — |
+| Titular | Groß | Brighton | MID | £6.3m | 5.3 | 8.0 | 5% | 24.72 | Everton (casa) | Penales, Tiros libres, Córners |
+| Titular | De Cuyper | Brighton | DEF | £5.7m | 5.26 | 9.0 | 7% | 24.53 | Everton (casa) | — |
+| Titular | Gabriel | Arsenal | DEF | £8.3m | 5.21 | 8.0 | 5% | 26.05 | Bournemouth (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Hull City (fuera) | — |
-| Banco 2 | Muniz | Fulham | FWD | £5.3m | 1.01 | 5.0 | 2% | 3.37 | Brentford (casa) | Penales |
-| Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.12 | 2.0 | 1% | 0.75 | Liverpool (fuera) | — |
-| Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.12 | 2.0 | 0% | 0.46 | Man Utd (casa) | — |
+| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.36 | 6.0 | 1% | 5.0 | Newcastle (casa) | — |
+| Banco 3 | Hughes | Crystal Palace | MID | £4.2m | 0.17 | 2.0 | 0% | 0.5 | Man Utd (casa) | — |
+| Banco 4 | Nmecha | Leeds | FWD | £5.2m | 0.12 | 2.0 | 1% | 0.69 | Liverpool (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| N.Jackson | Aston Villa | FWD | 6.86 | — | 5% | 31.4% | Coventry City |
-| Van Hecke | Spurs | DEF | 6.71 | 8.0 | 7% | 24.4% | Hull City |
-| B.Fernandes | Man Utd | MID | 6.33 | 11.0 | 17% | 21.2% | Crystal Palace |
-| Barnes | Newcastle | MID | 6.18 | 8.0 | 10% | 24.4% | Ipswich Town |
-| Hall | Newcastle | DEF | 5.69 | 6.0 | 2% | 17.5% | Ipswich Town |
-| Vuskovic | Brighton | DEF | 5.53 | 6.0 | 3% | 13.3% | Everton |
-| Verbruggen | Brighton | GKP | 5.5 | 6.0 | 0% | 27.5% | Everton |
-| Groß | Brighton | MID | 5.3 | 8.0 | 5% | 48.1% | Everton |
+| N.Jackson | Aston Villa | FWD | 6.86 | — | 5% | 31.5% | Coventry City |
+| Haaland | Man City | FWD | 6.52 | 10.0 | 18% | 77.9% | Chelsea |
+| B.Fernandes | Man Utd | MID | 6.33 | 11.0 | 17% | 21.0% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.18 | 8.0 | 10% | 24.3% | Ipswich Town |
+| Kelleher | Brentford | GKP | 5.96 | 6.0 | 0% | 6.3% | Fulham |
+| Hall | Newcastle | DEF | 5.69 | 6.0 | 2% | 17.6% | Ipswich Town |
+| Lewis-Potter | Brentford | MID | 5.61 | 7.0 | 5% | 3.2% | Fulham |
+| Vuskovic | Brighton | DEF | 5.53 | 6.0 | 3% | 13.5% | Everton |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| McBurnie | Hull City | FWD | £5.6m | 3.5% | 4.67 | 6.0 | 1% | Spurs |
+| Kelleher | Brentford | GKP | £5.0m | 6.3% | 5.96 | 6.0 | 0% | Fulham |
+| Lewis-Potter | Brentford | MID | £5.6m | 3.2% | 5.61 | 7.0 | 5% | Fulham |
+| Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Nott'm Forest |
+| Kayode | Brentford | DEF | £4.5m | 6.7% | 4.91 | 8.0 | 3% | Fulham |
+| Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Nott'm Forest |
 | Gomez | Brighton | MID | £5.0m | 4.2% | 4.51 | 7.0 | 4% | Everton |
-| Kelleher | Brentford | GKP | £5.0m | 6.2% | 4.47 | 6.0 | 0% | Fulham |
+| Yeremy | Crystal Palace | MID | £5.5m | 0.5% | 4.49 | 8.0 | 7% | Man Utd |
 | Horníček | Newcastle | GKP | £5.0m | 1.3% | 4.38 | 6.0 | 0% | Ipswich Town |
-| Jacquet | Liverpool | DEF | £5.2m | 7.8% | 4.22 | 6.0 | 2% | Leeds |
-| Lewis-Potter | Brentford | MID | £5.6m | 3.0% | 4.21 | 7.0 | 3% | Fulham |
-| Rudoni | Coventry City | MID | £5.1m | 4.6% | 4.17 | 7.0 | 2% | Aston Villa |
-| McGinn | Aston Villa | MID | £5.4m | 3.8% | 4.12 | 8.0 | 6% | Coventry City |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -91,7 +91,7 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
-| Triple Captain | +6.71 | 9.0 | no | Capitán triple: Van Hecke (Spurs) vs Hull City. |
+| Triple Captain | +5.53 | 9.0 | no | Capitán triple: Vuskovic (Brighton) vs Everton. |
 | Bench Boost | +5.98 | 14.0 | no | Banco: Petrović 1.03, Evanilson 1.7, Tavernier 1.63, Rogers 1.62 |
 | Free Hit | — | — | ya usado | — |
 
