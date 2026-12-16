@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-15 23:10 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-16 11:45 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -50,13 +50,13 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 13.7% | Ipswich Town |
+| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 13.8% | Ipswich Town |
 | Verbruggen | Brighton | GKP | 7.33 | — | 0% | 27.7% | Ipswich Town |
 | Groß | Brighton | MID | 7.06 | 8.0 | 8% | 48.6% | Ipswich Town |
-| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.4% | Ipswich Town |
-| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 29.6% | Man Utd |
+| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.5% | Ipswich Town |
+| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 29.7% | Man Utd |
 | Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 31.3% | Coventry City |
-| Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.1% | Fulham |
+| Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.2% | Fulham |
 | Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 11.8% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
