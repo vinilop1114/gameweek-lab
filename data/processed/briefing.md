@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-17 09:53 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-17 17:56 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -13,12 +13,12 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.95 | 9.0 | 9% | 27.79 | Man Utd (casa) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.7m | 6.79 | 9.0 | 10% | 23.76 | Coventry City (casa) | — |
 | Titular | Tavernier | Bournemouth | MID | £6.9m | 6.51 | 10.0 | 12% | 22.78 | Coventry City (casa) | Tiros libres, Córners |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.06 | 10.0 | 14% | 19.7 | Fulham (casa) | Penales |
 | Titular | Gomez | Brighton | MID | £5.0m | 6.02 | 8.0 | 6% | 22.56 | Ipswich Town (casa) | — |
-| Titular | Justin | Leeds | DEF | £4.6m | 5.33 | 8.0 | 4% | 17.32 | Fulham (casa) | — |
 | Titular | Rogers | Chelsea | MID | £8.0m | 4.87 | 7.0 | 5% | 22.72 | Aston Villa (casa) | — |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 4.55 | 10.0 | 11% | 14.78 | Fulham (casa) | Penales |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 4.45 | 7.0 | 4% | 16.32 | Nott'm Forest (fuera) | — |
 | Titular | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
+| Titular | Justin | Leeds | DEF | £4.6m | 4.0 | 6.0 | 3% | 12.99 | Fulham (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
 | Banco 2 | Ajer | Brentford | DEF | £4.7m | 2.93 | 6.0 | 1% | 14.66 | Newcastle (casa) | — |
 | Banco 3 | Van Hecke | Spurs | DEF | £5.3m | 2.39 | 6.0 | 1% | 9.55 | Liverpool (fuera) | — |
@@ -40,10 +40,10 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Haaland | Man City | FWD | £15.8m | 6.52 | 10.0 | 18% | 26.1 | Hull City (casa) | Penales |
 | Titular | Tavernier | Bournemouth | MID | £6.9m | 6.51 | 10.0 | 12% | 22.78 | Coventry City (casa) | Tiros libres, Córners |
 | Titular | Hill | Bournemouth | DEF | £5.9m | 6.08 | — | 3% | 21.3 | Coventry City (casa) | — |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.06 | 10.0 | 14% | 19.7 | Fulham (casa) | Penales |
+| Titular | Ødegaard | Arsenal | MID | £6.7m | 5.7 | 8.0 | 8% | 22.81 | Man Utd (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Liverpool (fuera) | — |
-| Banco 2 | Slater | Hull City | MID | £4.5m | 1.0 | 3.0 | 0% | 9.0 | Man City (fuera) | — |
-| Banco 3 | Yates | Nott'm Forest | MID | £4.3m | 0.68 | 2.0 | 0% | 2.97 | Everton (casa) | — |
+| Banco 2 | Yates | Nott'm Forest | MID | £4.3m | 0.68 | 2.0 | 0% | 2.97 | Everton (casa) | — |
+| Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.23 | 2.0 | 2% | 0.75 | Fulham (casa) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.12 | 2.0 | 0% | 0.42 | Sunderland (fuera) | — |
 
 ## Mejores opciones de capitanía
@@ -52,11 +52,11 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|
 | Vuskovic | Brighton | DEF | 7.38 | — | 5% | 13.9% | Ipswich Town |
 | Verbruggen | Brighton | GKP | 7.33 | — | 0% | 27.7% | Ipswich Town |
-| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 48.7% | Ipswich Town |
-| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.5% | Ipswich Town |
+| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 48.8% | Ipswich Town |
+| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.6% | Ipswich Town |
 | Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 29.8% | Man Utd |
-| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 31.5% | Coventry City |
-| Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.4% | Fulham |
+| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 31.6% | Coventry City |
+| Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.5% | Fulham |
 | Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 11.9% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
@@ -64,19 +64,19 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.0m | 4.4% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 6.5% | 5.38 | 8.0 | 6% | Coventry City |
-| Justin | Leeds | DEF | £4.6m | 3.3% | 5.33 | 8.0 | 4% | Fulham |
+| Silva | Bournemouth | DEF | £5.2m | 6.6% | 5.38 | 8.0 | 6% | Coventry City |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.84 | 5.0 | 1% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
-| Gudmundsson | Leeds | DEF | £4.5m | 0.2% | 4.5 | 6.0 | 2% | Fulham |
 | Kelleher | Brentford | GKP | £5.0m | 6.4% | 4.47 | 6.0 | 0% | Newcastle |
+| Dewsbury-Hall | Everton | MID | £6.7m | 7.0% | 4.45 | 7.0 | 4% | Nott'm Forest |
+| Elvedi | Leeds | DEF | £4.5m | 0.5% | 4.3 | 6.0 | 2% | Fulham |
 
 ## Transferencia propuesta para esta fecha
 
 Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
 
-- Van Hecke → Konsa (+6.23 xP, transferencia libre, entra de titular)
+- Van Hecke → Konsa (+7.59 xP, transferencia libre, entra de titular)
 - TRIPLE CAPTAIN (set 1) JUGADO en GW16: +7.38 xP (umbral 6.75).
 - Capitán triple: Vuskovic (Brighton) vs Ipswich Town.
 - No cambia el plantel — se activa el chip en la app y nada más.
