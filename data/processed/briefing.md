@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-18 12:49 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-18 19:46 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -20,8 +20,8 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
 | Titular | Justin | Leeds | DEF | £4.6m | 4.0 | 6.0 | 3% | 12.99 | Fulham (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
-| Banco 2 | Ajer | Brentford | DEF | £4.7m | 2.93 | 6.0 | 1% | 14.66 | Newcastle (casa) | — |
-| Banco 3 | Van Hecke | Spurs | DEF | £5.3m | 2.39 | 6.0 | 1% | 9.55 | Liverpool (fuera) | — |
+| Banco 2 | Ajer | Brentford | DEF | £4.7m | 3.91 | 6.0 | 1% | 19.54 | Newcastle (casa) | — |
+| Banco 3 | Van Hecke | Spurs | DEF | £5.3m | 3.18 | 6.0 | 2% | 12.74 | Liverpool (fuera) | — |
 | Banco 4 | Mbeumo | Man Utd | MID | £7.6m | 1.14 | 7.0 | 2% | 12.53 | Arsenal (fuera) | — |
 
 ## Equipo Wildcard
@@ -50,38 +50,39 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.1% | Ipswich Town |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 27.8% | Ipswich Town |
-| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.0% | Ipswich Town |
-| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.7% | Ipswich Town |
-| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 29.9% | Man Utd |
-| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 32.0% | Coventry City |
-| Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.8% | Fulham |
+| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.3% | Ipswich Town |
+| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 27.9% | Ipswich Town |
+| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.2% | Ipswich Town |
+| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.9% | Ipswich Town |
+| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.1% | Man Utd |
+| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 32.5% | Coventry City |
+| Muharemović | Leeds | DEF | 6.62 | — | 4% | 14.1% | Fulham |
 | Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 12.0% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.0m | 4.5% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 6.7% | 5.38 | 8.0 | 6% | Coventry City |
+| Gomez | Brighton | MID | £5.0m | 4.6% | 6.02 | 8.0 | 6% | Ipswich Town |
+| Silva | Bournemouth | DEF | £5.2m | 6.9% | 5.38 | 8.0 | 6% | Coventry City |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.84 | 5.0 | 1% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
-| Kelleher | Brentford | GKP | £5.0m | 6.5% | 4.47 | 6.0 | 0% | Newcastle |
+| Kelleher | Brentford | GKP | £5.0m | 6.6% | 4.47 | 6.0 | 0% | Newcastle |
 | Dewsbury-Hall | Everton | MID | £6.7m | 7.0% | 4.45 | 7.0 | 4% | Nott'm Forest |
-| Elvedi | Leeds | DEF | £4.5m | 0.5% | 4.3 | 6.0 | 2% | Fulham |
+| Elvedi | Leeds | DEF | £4.5m | 0.6% | 4.3 | 6.0 | 2% | Fulham |
 
 ## Transferencia propuesta para esta fecha
 
 Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
 
-- Van Hecke → Konsa (+7.59 xP, transferencia libre, entra de titular)
-- TRIPLE CAPTAIN (set 1) JUGADO en GW16: +7.38 xP (umbral 6.75).
-- Capitán triple: Vuskovic (Brighton) vs Ipswich Town.
+- Justin → Konsa (+6.50 xP, transferencia libre, entra de titular)
+- Mbeumo → Ødegaard (+6.05 xP, HIT -4 aplicado, entra de titular)
+- BENCH BOOST (set 1) JUGADO en GW16: +12.36 xP (umbral 10.5).
+- Banco: Petrović 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14
 - No cambia el plantel — se activa el chip en la app y nada más.
 
-Sale: Van Hecke · Entra: Konsa
+Sale: Justin, Mbeumo · Entra: Konsa, Ødegaard
 
 El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
 
@@ -107,7 +108,7 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
 | Triple Captain | +7.38 | 6.75 | **SÍ** | Capitán triple: Vuskovic (Brighton) vs Ipswich Town. |
-| Bench Boost | +10.59 | 10.5 | **SÍ** | Banco: Petrović 4.13, Ajer 2.93, Van Hecke 2.39, Mbeumo 1.14 |
+| Bench Boost | +12.36 | 10.5 | **SÍ** | Banco: Petrović 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14 |
 | Free Hit | — | — | ya usado | — |
 
 Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
