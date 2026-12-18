@@ -291,6 +291,7 @@ def build_calibration_report() -> str:
 
     lines += _availability_vs_scoring_section(complete)
     lines += _ranking_power_section(complete)
+    lines += _decision_power_section(complete)
 
     played = complete[complete["actual_points"] > 0]
     by_position = played.groupby("position")["error"].agg(["mean", "count"]).round(2)
@@ -353,13 +354,127 @@ def _availability_vs_scoring_section(complete: pd.DataFrame) -> list[str]:
     return lines
 
 
+def _best_legal_xi(group: pd.DataFrame, column: str) -> pd.DataFrame:
+    """Los 11 mejores según `column` que forman una alineación LEGAL.
+
+    Sin la restricción de formación el número miente: `nlargest(11)` puede
+    devolver once defensores, y entonces el predictor que más infla una
+    posición gana la comparación sin ordenar mejor a nadie. Medido: el
+    motor propio parecía sacarle 4.8 pts/fecha a `xp_next` con el top-11
+    libre; con formación legal la diferencia baja a 2.1 y el IC95% pasa a
+    incluir el cero.
+    """
+    group = group.sort_values(column, ascending=False)
+    minimos = {"GKP": 1, "DEF": 3, "MID": 2, "FWD": 1}
+    topes = {"GKP": 1, "DEF": 5, "MID": 5, "FWD": 3}
+    elegidos: list = []
+    cuenta = {pos: 0 for pos in topes}
+    for pos, minimo in minimos.items():
+        for idx in group[group["position"] == pos].head(minimo).index:
+            elegidos.append(idx)
+            cuenta[pos] += 1
+    for idx, row in group.drop(index=elegidos).iterrows():
+        if len(elegidos) >= 11:
+            break
+        if cuenta.get(row["position"], 0) < topes.get(row["position"], 0):
+            elegidos.append(idx)
+            cuenta[row["position"]] += 1
+    return group.loc[elegidos]
+
+
+# Cuántos jugadores entran en la medición "donde se decide". El ILP elige
+# 15 de ~480 y la capitanía 1; medir el orden de los 480 reparte el peso
+# sobre jugadores que jamás van a entrar. 30 es el pool realista de
+# candidatos de cada fecha (medido: 72 filas por fecha con xP >= 3).
+DECISION_POOL = 30
+
+
+def _decision_power_section(complete: pd.DataFrame) -> list[str]:
+    """Poder de ordenamiento DONDE SE DECIDE, no sobre el pool entero.
+
+    Esta sección existe por lo que se midió el 18/12/2026 al evaluar si
+    convenía pasar a Machine Learning (ver `docs/ml-decision.md`). Un
+    gradient boosting entrenado fecha a fecha le ganaba al modelo vigente
+    en Spearman global por +0.029, con IC95% [+0.014, +0.034] que excluye
+    el cero —y aun así armaba un XI PEOR en 15 de 15 configuraciones.
+
+    La contradicción no era del modelo, era de la métrica. Spearman global
+    pondera igual a los ~480 jugadores de la fecha, y de esos el 55% tiene
+    xP < 1.0: nunca van a ser elegidos. Mejorar su orden sube el número y
+    no cambia ninguna decisión. Peor: el 37% no jugó ni un minuto, así que
+    buena parte de lo que Spearman premia es acertar quién NO juega, un
+    problema ya resuelto por `start_rate`.
+
+    Por eso acá se miden dos cosas que sí se parecen a una decisión:
+
+    - **Spearman en el top 30** de cada predictor: ¿ordena bien a los que
+      de verdad compiten por un puesto?
+    - **Puntos reales del mejor XI** que ese predictor habría elegido: la
+      traducción más directa al objetivo real, que es puntos totales.
+
+    El segundo es ruidoso —11 jugadores por fecha— y por sí solo no
+    concluye nada; se publica igual porque es lo único que está en las
+    unidades que importan. El primero es la métrica con la que conviene
+    juzgar el próximo cambio de modelo.
+    """
+    lines = ["\n-- Donde se decide: top 30 y XI (no el pool de 480) --"]
+    available = {
+        column: label for column, label in BASELINE_COLUMNS.items()
+        if column in complete.columns and complete[column].notna().any()
+    }
+    common = complete.dropna(subset=list(available)) if available else complete
+    if len(common) <= 10 or common["gameweek"].nunique() < 2:
+        lines.append("Todavía no hay fechas suficientes para medir el top 30.")
+        return lines
+
+    lines.append(
+        f"Spearman calculado SOLO sobre los {DECISION_POOL} mejores de cada predictor, "
+        "y puntos reales del XI que habría elegido. Promedios por fecha."
+    )
+    lines.append("")
+
+    filas = []
+    for column, label in available.items():
+        rhos, puntos = [], []
+        for _, group in common.groupby("gameweek"):
+            top = group.nlargest(DECISION_POOL, column)
+            if len(top) >= 3:
+                rhos.append(top[column].rank().corr(top["actual_points"].rank()))
+            puntos.append(_best_legal_xi(group, column)["actual_points"].sum())
+        if rhos:
+            serie = pd.Series(rhos).dropna()
+            filas.append((label, serie.mean() if len(serie) else float("nan"),
+                          pd.Series(puntos).mean()))
+
+    lines.append(f"{'Predictor':<44}{'ρ top30':>9}{'XI pts/fecha':>14}")
+    for label, rho, pts in sorted(filas, key=lambda item: item[2], reverse=True):
+        marker = "  <-- lo que se usó" if label.startswith("xp_next") else ""
+        lines.append(f"{label:<44}{rho:>9.3f}{pts:>14.1f}{marker}")
+
+    return lines
+
+
 def _ranking_power_section(complete: pd.DataFrame) -> list[str]:
     """Poder de ORDENAMIENTO del modelo frente a predictores triviales.
 
-    El sesgo es una constante que se puede corregir sumando; lo que el
-    modelo realmente vende es el ranking — a quién capitanear, a quién
-    transferir. Un modelo perfectamente insesgado puede ser inútil para
-    elegir jugadores, y uno sesgado puede ordenar perfecto.
+    Lo que el modelo realmente vende es el ranking — a quién capitanear,
+    a quién transferir. Un modelo perfectamente insesgado puede ser inútil
+    para elegir jugadores, y uno sesgado puede ordenar perfecto.
+
+    Acá decía que el sesgo "es una constante que se puede corregir
+    sumando". Medido el 18/12/2026: no lo es, y corregirlo EMPEORA. La
+    recta `real = a + b·xP` da b=0.74 en las tres ventanas de la
+    temporada (GW1-5, GW6-10, GW11-15), estable a tres decimales pese a
+    dos rondas de ajuste manual. Aplicar esa recta fuera de muestra sube
+    el MAE un 9%, porque su intercepto (+0.87) le regala casi un punto a
+    cada jugador que no jugó, y esos son el 37% de las filas. El "sesgo"
+    no es un defecto: es la aritmética de predecir un valor esperado
+    sobre una distribución con exceso de ceros. Ver `docs/ml-decision.md`.
+
+    ATENCIÓN a la métrica: este Spearman es GLOBAL, sobre los ~480
+    jugadores de la fecha. Sirve para comparar predictores entre sí, pero
+    NO para decidir un cambio de modelo — un predictor puede ganar acá y
+    elegir un XI peor. Para eso está `_decision_power_section`.
 
     Se usa Spearman (correlación de rangos) porque mide exactamente eso:
     si el orden propuesto coincide con el orden real, sin importar la
