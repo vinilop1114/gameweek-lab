@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-17 22:07 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-18 05:26 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -55,7 +55,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Groß | Brighton | MID | 7.06 | 8.0 | 8% | 48.9% | Ipswich Town |
 | De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 53.6% | Ipswich Town |
 | Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 29.9% | Man Utd |
-| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 31.7% | Coventry City |
+| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 31.8% | Coventry City |
 | Muharemović | Leeds | DEF | 6.62 | — | 4% | 13.6% | Fulham |
 | Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 11.9% | Fulham |
 
@@ -64,7 +64,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.0m | 4.4% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 6.6% | 5.38 | 8.0 | 6% | Coventry City |
+| Silva | Bournemouth | DEF | £5.2m | 6.7% | 5.38 | 8.0 | 6% | Coventry City |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.84 | 5.0 | 1% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
