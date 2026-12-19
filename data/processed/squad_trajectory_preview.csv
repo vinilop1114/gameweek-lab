@@ -1,7 +1,6 @@
 position,GW16,GW17,GW18,GW19
 DEF,Gabriel,Gabriel,Gabriel,Gabriel
 MID,Tavernier,Tavernier,Tavernier,Tavernier
-MID,Ødegaard,Ødegaard,Ødegaard,Ødegaard
 FWD,Evanilson,Evanilson,Evanilson,Evanilson
 MID,Rogers,Rogers,Rogers,Rogers
 DEF,Van Hecke,Bogle,Bogle,Bogle
@@ -11,6 +10,7 @@ FWD,Barry,Barry,Barry,Barry
 DEF,Vuskovic,Vuskovic,Vuskovic,Vuskovic
 GKP,Verbruggen,Verbruggen,Verbruggen,Verbruggen
 MID,Gomez,Gomez,Gomez,Gomez
-DEF,Konsa,Konsa,Konsa,Konsa
 FWD,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin,Calvert-Lewin
 DEF,Ajer,Ajer,Ajer,Ajer
+DEF,Konsa,Konsa,Konsa,Konsa
+MID,Ødegaard,Ødegaard,Ødegaard,Ødegaard

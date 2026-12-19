@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-19 00:31 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-19 09:16 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -14,15 +14,15 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Evanilson | Bournemouth | FWD | £6.8m | 6.79 | 9.0 | 10% | 23.76 | Coventry City (casa) | — |
 | Titular | Tavernier | Bournemouth | MID | £6.9m | 6.51 | 10.0 | 12% | 22.78 | Coventry City (casa) | Tiros libres, Córners |
 | Titular | Gomez | Brighton | MID | £5.0m | 6.02 | 8.0 | 6% | 22.56 | Ipswich Town (casa) | — |
+| Titular | Ødegaard | Arsenal | MID | £6.7m | 5.7 | 8.0 | 8% | 22.81 | Man Utd (casa) | — |
+| Titular | Konsa | Arsenal | DEF | £4.6m | 5.36 | 6.0 | 2% | 21.46 | Man Utd (casa) | — |
 | Titular | Rogers | Chelsea | MID | £8.0m | 4.87 | 7.0 | 5% | 22.72 | Aston Villa (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 4.55 | 10.0 | 11% | 14.78 | Fulham (casa) | Penales |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 4.45 | 7.0 | 4% | 16.32 | Nott'm Forest (fuera) | — |
-| Titular | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
-| Titular | Justin | Leeds | DEF | £4.6m | 4.0 | 6.0 | 3% | 12.99 | Fulham (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
-| Banco 2 | Ajer | Brentford | DEF | £4.7m | 3.91 | 6.0 | 1% | 19.54 | Newcastle (casa) | — |
-| Banco 3 | Van Hecke | Spurs | DEF | £5.2m | 3.18 | 6.0 | 2% | 12.74 | Liverpool (fuera) | — |
-| Banco 4 | Mbeumo | Man Utd | MID | £7.6m | 1.14 | 7.0 | 2% | 12.53 | Arsenal (fuera) | — |
+| Banco 2 | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
+| Banco 3 | Ajer | Brentford | DEF | £4.7m | 3.91 | 6.0 | 1% | 19.54 | Newcastle (casa) | — |
+| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 3.18 | 6.0 | 2% | 12.74 | Liverpool (fuera) | — |
 
 ## Equipo Wildcard
 
@@ -50,21 +50,21 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.4% | Ipswich Town |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 27.9% | Ipswich Town |
-| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.4% | Ipswich Town |
-| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 54.0% | Ipswich Town |
-| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.2% | Man Utd |
-| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 32.8% | Coventry City |
-| Muharemović | Leeds | DEF | 6.62 | — | 4% | 14.3% | Fulham |
-| Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 12.1% | Fulham |
+| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.5% | Ipswich Town |
+| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 28.0% | Ipswich Town |
+| Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.7% | Ipswich Town |
+| De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 54.1% | Ipswich Town |
+| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.3% | Man Utd |
+| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 33.4% | Coventry City |
+| Muharemović | Leeds | DEF | 6.62 | — | 4% | 14.5% | Fulham |
+| Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 12.2% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.0m | 4.6% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 7.0% | 5.38 | 8.0 | 6% | Coventry City |
+| Gomez | Brighton | MID | £5.0m | 4.7% | 6.02 | 8.0 | 6% | Ipswich Town |
+| Silva | Bournemouth | DEF | £5.2m | 7.2% | 5.38 | 8.0 | 6% | Coventry City |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
 | Ampadu | Leeds | MID | £5.3m | 0.8% | 4.84 | 5.0 | 1% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
@@ -72,9 +72,13 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.9% | 4.45 | 7.0 | 4% | Nott'm Forest |
 | Elvedi | Leeds | DEF | £4.5m | 0.6% | 4.3 | 6.0 | 2% | Fulham |
 
-## Transferencia propuesta para esta fecha
+## ⚠ Fechas que pasaron sin decisión del modelo
 
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
+GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al deadline, así que el modelo nunca decidió y no había nada que replicar. La transferencia libre de esas fechas no se pierde: queda acumulada y el modelo la cuenta.
+
+El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
+
+## Movimientos ya ejecutados en GW16
 
 - Justin → Konsa (+6.50 xP, transferencia libre, entra de titular)
 - Mbeumo → Ødegaard (+6.05 xP, HIT -4 aplicado, entra de titular)
@@ -82,24 +86,9 @@ Todavía **no está aplicada**: la decisión definitiva se toma en las últimas 
 - Banco: Petrović 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14
 - No cambia el plantel — se activa el chip en la app y nada más.
 
-Sale: Justin, Mbeumo · Entra: Konsa, Ødegaard
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
-
-## ⚠ Fechas que pasaron sin decisión del modelo
-
-GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al deadline, así que el modelo nunca decidió y no había nada que replicar. La transferencia libre de esas fechas no se pierde: queda acumulada y el modelo la cuenta.
-
-El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
-
-## Movimientos ya ejecutados en GW15
-
-- Thiago → Calvert-Lewin (+6.39 xP, transferencia libre, entra de titular)
-- Richards → Ajer (+5.22 xP, transferencia libre, entra de titular)
-
 Transferencias libres disponibles tras esa fecha: 0.
+
+**Por qué pagó 4 puntos.** El modelo solo acepta un hit si el cambio gana más de 4.0 + 2.0 puntos proyectados en 4 fechas: pagar puntos ciertos por una proyección exige margen, no empate técnico. Acá proyecta +6.05, así que el neto es **+2.05**.
 
 ## Chips
 
@@ -108,7 +97,7 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
 | Triple Captain | +7.38 | 6.75 | **SÍ** | Capitán triple: Vuskovic (Brighton) vs Ipswich Town. |
-| Bench Boost | +12.36 | 10.5 | **SÍ** | Banco: Petrović 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14 |
+| Bench Boost | — | — | ya usado | — |
 | Free Hit | — | — | ya usado | — |
 
 Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
