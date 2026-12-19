@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-19 19:07 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-19 23:53 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -22,7 +22,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
 | Banco 2 | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
 | Banco 3 | Ajer | Brentford | DEF | £4.7m | 3.78 | 6.0 | 1% | 18.89 | Newcastle (casa) | — |
-| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 3.2 | 6.0 | 2% | 12.78 | Liverpool (fuera) | — |
+| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 3.13 | 6.0 | 2% | 12.53 | Liverpool (fuera) | — |
 
 ## Equipo Wildcard
 
@@ -57,7 +57,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.2% | Man Utd |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.6% | Hull City |
 | Bogle | Leeds | DEF | 6.71 | 9.0 | 10% | 12.2% | Fulham |
-| Muharemović | Leeds | DEF | 6.65 | — | 4% | 14.5% | Fulham |
+| Muharemović | Leeds | DEF | 6.65 | — | 4% | 14.6% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
 
@@ -70,7 +70,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
 | Gudmundsson | Leeds | DEF | £4.5m | 0.2% | 4.66 | 6.0 | 2% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.9% | 4.45 | 7.0 | 4% | Nott'm Forest |
-| Elvedi | Leeds | DEF | £4.5m | 0.6% | 4.36 | 6.0 | 2% | Fulham |
+| Elvedi | Leeds | DEF | £4.5m | 0.6% | 4.36 | 6.0 | 3% | Fulham |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
