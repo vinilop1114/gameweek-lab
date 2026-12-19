@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-19 15:03 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-19 19:07 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -11,9 +11,9 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | **Capitán** | Vuskovic | Brighton | DEF | £5.6m | 7.38 | — | 5% | 27.66 | Ipswich Town (casa) | — |
 | Vice | Verbruggen | Brighton | GKP | £4.9m | 7.33 | — | 0% | 27.5 | Ipswich Town (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.95 | 9.0 | 9% | 27.79 | Man Utd (casa) | — |
-| Titular | Evanilson | Bournemouth | FWD | £6.8m | 6.79 | 9.0 | 10% | 23.76 | Coventry City (casa) | — |
-| Titular | Tavernier | Bournemouth | MID | £6.9m | 6.51 | 10.0 | 12% | 22.78 | Coventry City (casa) | Tiros libres, Córners |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.06 | 10.0 | 14% | 19.7 | Fulham (casa) | Penales |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.59 | 10.0 | 18% | 21.4 | Fulham (casa) | Penales |
+| Titular | Evanilson | Bournemouth | FWD | £6.8m | 6.54 | 9.0 | 10% | 22.9 | Coventry City (casa) | — |
+| Titular | Tavernier | Bournemouth | MID | £6.9m | 6.3 | 10.0 | 12% | 22.05 | Coventry City (casa) | Tiros libres, Córners |
 | Titular | Gomez | Brighton | MID | £5.0m | 6.02 | 8.0 | 6% | 22.56 | Ipswich Town (casa) | — |
 | Titular | Ødegaard | Arsenal | MID | £6.7m | 5.7 | 8.0 | 8% | 22.81 | Man Utd (casa) | — |
 | Titular | Konsa | Arsenal | DEF | £4.6m | 5.36 | 6.0 | 2% | 21.46 | Man Utd (casa) | — |
@@ -21,8 +21,8 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 4.45 | 7.0 | 4% | 16.32 | Nott'm Forest (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
 | Banco 2 | Barry | Everton | FWD | £5.7m | 4.35 | 9.0 | 10% | 15.96 | Nott'm Forest (fuera) | Penales |
-| Banco 3 | Ajer | Brentford | DEF | £4.7m | 3.78 | 6.0 | 2% | 18.89 | Newcastle (casa) | — |
-| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 3.18 | 6.0 | 2% | 12.74 | Liverpool (fuera) | — |
+| Banco 3 | Ajer | Brentford | DEF | £4.7m | 3.78 | 6.0 | 1% | 18.89 | Newcastle (casa) | — |
+| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 3.2 | 6.0 | 2% | 12.78 | Liverpool (fuera) | — |
 
 ## Equipo Wildcard
 
@@ -34,15 +34,15 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vice | Verbruggen | Brighton | GKP | £4.9m | 7.33 | — | 0% | 27.5 | Ipswich Town (casa) | — |
 | Titular | Groß | Brighton | MID | £6.4m | 7.06 | 8.0 | 8% | 26.49 | Ipswich Town (casa) | Penales, Tiros libres, Córners |
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.95 | 9.0 | 9% | 27.79 | Man Utd (casa) | — |
-| Titular | Evanilson | Bournemouth | FWD | £6.8m | 6.79 | 9.0 | 10% | 23.76 | Coventry City (casa) | — |
-| Titular | Muharemović | Leeds | DEF | £5.4m | 6.62 | — | 4% | 21.53 | Fulham (casa) | — |
-| Titular | Bogle | Leeds | DEF | £4.9m | 6.56 | 9.0 | 9% | 21.31 | Fulham (casa) | — |
-| Titular | Haaland | Man City | FWD | £15.8m | 6.52 | 10.0 | 18% | 26.1 | Hull City (casa) | Penales |
-| Titular | Tavernier | Bournemouth | MID | £6.9m | 6.51 | 10.0 | 12% | 22.78 | Coventry City (casa) | Tiros libres, Córners |
-| Titular | Hill | Bournemouth | DEF | £5.9m | 6.08 | — | 3% | 21.3 | Coventry City (casa) | — |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.06 | 10.0 | 14% | 19.7 | Fulham (casa) | Penales |
+| Titular | Haaland | Man City | FWD | £15.8m | 6.92 | 10.0 | 18% | 27.69 | Hull City (casa) | Penales |
+| Titular | Bogle | Leeds | DEF | £4.9m | 6.71 | 9.0 | 10% | 21.8 | Fulham (casa) | — |
+| Titular | Muharemović | Leeds | DEF | £5.4m | 6.65 | — | 4% | 21.6 | Fulham (casa) | — |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.59 | 10.0 | 18% | 21.4 | Fulham (casa) | Penales |
+| Titular | Evanilson | Bournemouth | FWD | £6.8m | 6.54 | 9.0 | 10% | 22.9 | Coventry City (casa) | — |
+| Titular | Tavernier | Bournemouth | MID | £6.9m | 6.3 | 10.0 | 12% | 22.05 | Coventry City (casa) | Tiros libres, Córners |
+| Titular | Hill | Bournemouth | DEF | £5.9m | 6.12 | — | 3% | 21.41 | Coventry City (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Liverpool (fuera) | — |
-| Banco 2 | Slater | Hull City | MID | £4.5m | 1.0 | 3.0 | 0% | 9.0 | Man City (fuera) | — |
+| Banco 2 | Slater | Hull City | MID | £4.5m | 0.97 | 3.0 | 0% | 8.75 | Man City (fuera) | — |
 | Banco 3 | Yates | Nott'm Forest | MID | £4.3m | 0.68 | 2.0 | 0% | 2.97 | Everton (casa) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.12 | 2.0 | 0% | 0.42 | Sunderland (fuera) | — |
 
@@ -55,22 +55,22 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.6% | Ipswich Town |
 | De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 54.2% | Ipswich Town |
 | Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.2% | Man Utd |
-| Evanilson | Bournemouth | FWD | 6.79 | 9.0 | 10% | 33.4% | Coventry City |
-| Muharemović | Leeds | DEF | 6.62 | — | 4% | 14.5% | Fulham |
-| Bogle | Leeds | DEF | 6.56 | 9.0 | 9% | 12.2% | Fulham |
+| Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.6% | Hull City |
+| Bogle | Leeds | DEF | 6.71 | 9.0 | 10% | 12.2% | Fulham |
+| Muharemović | Leeds | DEF | 6.65 | — | 4% | 14.5% | Fulham |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.0m | 4.7% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 7.3% | 5.38 | 8.0 | 6% | Coventry City |
-| Justin | Leeds | DEF | £4.6m | 3.1% | 5.33 | 8.0 | 4% | Fulham |
+| Silva | Bournemouth | DEF | £5.2m | 7.4% | 5.77 | 8.0 | 8% | Coventry City |
+| Justin | Leeds | DEF | £4.6m | 3.1% | 5.48 | 8.0 | 4% | Fulham |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
-| Ampadu | Leeds | MID | £5.3m | 0.8% | 4.84 | 5.0 | 1% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
-| Gudmundsson | Leeds | DEF | £4.5m | 0.2% | 4.5 | 6.0 | 2% | Fulham |
+| Gudmundsson | Leeds | DEF | £4.5m | 0.2% | 4.66 | 6.0 | 2% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.9% | 4.45 | 7.0 | 4% | Nott'm Forest |
+| Elvedi | Leeds | DEF | £4.5m | 0.6% | 4.36 | 6.0 | 2% | Fulham |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
