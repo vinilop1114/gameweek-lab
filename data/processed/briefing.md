@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-19 23:53 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-20 04:37 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -34,7 +34,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vice | Verbruggen | Brighton | GKP | £4.9m | 7.33 | — | 0% | 27.5 | Ipswich Town (casa) | — |
 | Titular | Groß | Brighton | MID | £6.4m | 7.06 | 8.0 | 8% | 26.49 | Ipswich Town (casa) | Penales, Tiros libres, Córners |
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.95 | 9.0 | 9% | 27.79 | Man Utd (casa) | — |
-| Titular | Haaland | Man City | FWD | £15.8m | 6.92 | 10.0 | 18% | 27.69 | Hull City (casa) | Penales |
+| Titular | Haaland | Man City | FWD | £15.9m | 6.92 | 10.0 | 18% | 27.69 | Hull City (casa) | Penales |
 | Titular | Bogle | Leeds | DEF | £4.9m | 6.71 | 9.0 | 10% | 21.8 | Fulham (casa) | — |
 | Titular | Muharemović | Leeds | DEF | £5.4m | 6.65 | — | 4% | 21.6 | Fulham (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.4m | 6.59 | 10.0 | 18% | 21.4 | Fulham (casa) | Penales |
@@ -64,7 +64,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.0m | 4.7% | 6.02 | 8.0 | 6% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.2m | 7.4% | 5.77 | 8.0 | 8% | Coventry City |
+| Silva | Bournemouth | DEF | £5.3m | 7.4% | 5.77 | 8.0 | 8% | Coventry City |
 | Justin | Leeds | DEF | £4.6m | 3.1% | 5.48 | 8.0 | 4% | Fulham |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.97 | 6.0 | 0% | Crystal Palace |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.7 | 8.0 | 3% | Crystal Palace |
@@ -94,15 +94,9 @@ Transferencias libres disponibles tras esa fecha: 0.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-| Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
-|---|---|---|---|---|
-| Triple Captain | +7.38 | 6.75 | **SÍ** | Capitán triple: Vuskovic (Brighton) vs Ipswich Town. |
-| Bench Boost | — | — | ya usado | — |
-| Free Hit | — | — | ya usado | — |
+**GW16 ya está cerrado** (el deadline pasó hace 18h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW17.
 
-Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
-
-**Wildcard del set 1: ya jugado.** El de la otra mitad sigue intacto.
+Sin usar del set 1: Triple Captain.
 
 ## Repaso de GW15 (fecha cerrada)
 
@@ -136,7 +130,7 @@ Mejores puntajes reales de GW15:
 
 ## Cómo leer estos números
 
-- **xP**: puntos esperados del próximo gameweek. Desde GW6 es `ep_next`, la estimación que publica la propia FPL, y no el motor de este repo: medido sobre GW4 y GW5 ordenaba mucho mejor (Spearman 0.625 contra 0.353), así que se adoptó. Incluye bonus points, que el motor propio no modela. **Cuidado:** no está claro que descuente del todo las lesiones reportadas, así que un jugador en duda puede figurar más alto de lo que corresponde — chequear la columna de estado antes de recomendarlo. El motor propio sigue disponible como `xp_model` en `players_scored.csv`, para comparar.
+- **xP**: puntos esperados del próximo gameweek: `points_per_game × disponibilidad × dificultad del rival`. Este texto decía que era `ep_next`, la estimación de FPL; lo fue por unas horas en GW6 y se reemplazó el mismo día, al descubrir que `ep_next` **es `form`** —coincide exacto en el 93.6% de los jugadores— y por lo tanto se degenera tras un parate y no mira el calendario. `points_per_game` es la misma familia de señal pero promediada sobre toda la temporada. Incluye bonus points, que el motor propio no modela. **Cuidado:** la disponibilidad sale de `starts` y de las lesiones reportadas, que FPL llena tarde — chequear la columna de estado antes de recomendar a un jugador en duda. El motor propio sigue disponible como `xp_model` en `players_scored.csv`, para comparar.
 - **Techo**: percentil 90 — "en su 10% de mejores partidos saca al menos esto". **Sale de un modelo distinto al del xP** (la distribución del motor propio, `xp_model`), así que los dos no están en la misma escala: sirve para comparar techos entre jugadores, nunca para restarlo del xP. Cuando la incoherencia es visible —percentil 90 por debajo del promedio, que es imposible— la celda sale como "—" en vez de publicar un número que se contradice con el de al lado.
 - **Para capitanía, ordená por xP y nada más.** La cinta duplica los puntos de un jugador, así que maximizar puntos totales es exactamente duplicar el mayor valor esperado: el techo y el P(haul) **no** entran en esa decisión. Importarían solo si el objetivo fuera escalar en el rank de una liga, aceptando menos puntos a cambio de más varianza.
 - **P(haul)**: probabilidad de hacer 10+ puntos. **Usar el orden, no el número.** Medido contra GW2, el ranking entre jugadores es correcto pero el nivel absoluto está subestimado 2-3 veces: sin bonus points en el cálculo, cuesta más llegar al umbral de 10. Sirve para decir "X tiene más chances de explotar que Y", no para publicar "X tiene 14% de probabilidad".

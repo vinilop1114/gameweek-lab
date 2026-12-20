@@ -184,6 +184,8 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
         evaluate_wildcard, season_half,
     )
     from gameweek_lab.transfer_advisor import _current_gameweek
+    from gameweek_lab.build_dataset import get_deadline_for_gameweek
+    from datetime import datetime, timezone
 
     current_gw = _current_gameweek(players)
     half = season_half(current_gw)
@@ -198,6 +200,29 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
         "| Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |",
         "|---|---|---|---|---|",
     ]
+
+    # Con el deadline vencido la fecha está cerrada en FPL: un chip ya no
+    # se puede activar. Sin esta guarda el briefing seguía publicando
+    # "SÍ" durante los días que la fecha tarda en terminar — con GW16
+    # cerrado hacía 17h seguía pidiendo Triple Captain. Es la misma
+    # guarda que `preview_base_transfers` ya tenía; a los chips les
+    # faltaba.
+    deadline = get_deadline_for_gameweek(current_gw)
+    if deadline is not None and datetime.now(timezone.utc) > deadline:
+        horas = (datetime.now(timezone.utc) - deadline).total_seconds() / 3600
+        return lines[:4] + [
+            "",
+            f"**GW{current_gw} ya está cerrado** (el deadline pasó hace {horas:.0f}h), "
+            "así que no hay ningún chip que activar. Los chips de la fecha siguiente "
+            f"se evalúan cuando se abra GW{current_gw + 1}.",
+            "",
+            f"Sin usar del set {half}: "
+            + (", ".join(
+                chip.replace("_", " ").title()
+                for chip in ("wildcard", "triple_captain", "bench_boost", "free_hit")
+                if chip_available(chip, current_gw)
+              ) or "ninguno") + ".",
+        ]
     # FPL permite UN chip por fecha. La tabla marca "SÍ" en el que el
     # modelo juega y nada más; los que superan su umbral pero no fueron
     # elegidos se publican como "espera", nunca como una segunda

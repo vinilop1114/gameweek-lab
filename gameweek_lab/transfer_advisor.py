@@ -545,10 +545,45 @@ def preview_base_transfers(
     squad, _, log = plan_transfers(players, squad, free_transfers, current_gw)
     starters, bench = select_starting_xi(squad)
     # Triple Captain y Bench Boost SÍ conviven con transferencias: no
-    # cambian el plantel, solo cómo puntúa la fecha.
+    # cambian el plantel, solo cómo puntúa la fecha. Se reevalúan sobre el
+    # plantel ya fichado — ver `_one_week_chip_after_transfers`.
+    one_week = _one_week_chip_after_transfers(players, squad, team_path)
     if one_week is not None:
         log = log + one_week[0]
     return starters, bench, log
+
+
+# Chips que dependen del plantel DESPUÉS de las transferencias. Wildcard y
+# Free Hit no están acá: los dos rehacen el equipo, así que se resuelven
+# antes y dejan las transferencias sin efecto.
+_POST_TRANSFER_CHIPS = ("triple_captain", "bench_boost")
+
+
+def _one_week_chip_after_transfers(players, squad, team_path):
+    """Reevalúa Triple Captain y Bench Boost sobre el plantel YA fichado.
+
+    En FPL el orden es: se hacen las transferencias, y recién entonces se
+    activa el chip. El banco que puntúa con Bench Boost es el de después,
+    y el capitán puede ser un jugador que entró esa misma fecha.
+
+    Evaluando antes —como se hacía— el GW16 publicó "Banco: Petrović,
+    Ajer, Van Hecke, **Mbeumo**" cuando Mbeumo salía por Ødegaard en esa
+    misma fecha; el banco real fue Petrović, Barry, Ajer, Van Hecke. La
+    ganancia publicada (12.36) salió de un banco que no existió. Quedó
+    conservadora por casualidad, porque Barry (4.35) valía más que Mbeumo
+    (1.14), así que el chip se habría jugado igual — pero el número y los
+    nombres estaban mal, y con los signos al revés habría disparado un
+    chip que no correspondía.
+
+    Vive acá, y no duplicada en `evolve_base_squad` y
+    `preview_base_transfers`, porque la última vez que un arreglo de este
+    módulo se escribió dos veces solo quedó aplicado en una de las dos.
+    """
+    from gameweek_lab.chips import one_week_chip_decision
+
+    return one_week_chip_decision(
+        players, team_path, squad=squad, only=_POST_TRANSFER_CHIPS
+    )
 
 
 def _transfers_granted(gameweek: int) -> int:
@@ -716,6 +751,9 @@ def evolve_base_squad(
         log.extend(plan_log)
         # Triple Captain y Bench Boost SÍ conviven con transferencias
         # normales: no cambian el plantel, solo cómo puntúa esa fecha.
+        # Se reevalúan sobre el plantel ya fichado — ver
+        # `_one_week_chip_after_transfers`.
+        one_week = _one_week_chip_after_transfers(players, squad, team_path)
         if one_week is not None:
             chip_log, chip_token = one_week
             log.extend(chip_log)

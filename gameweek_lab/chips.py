@@ -288,7 +288,12 @@ def _squad_budget(squad: pd.DataFrame) -> float:
     return round(sum(_sell_price(r.now_cost, r.purchase_price) for r in squad.itertuples()), 1)
 
 
-def evaluate_one_week_chips(players: pd.DataFrame, team_path: str = "my_team.csv") -> list[dict]:
+def evaluate_one_week_chips(
+    players: pd.DataFrame,
+    team_path: str = "my_team.csv",
+    squad: pd.DataFrame | None = None,
+    only: tuple[str, ...] | None = None,
+) -> list[dict]:
     """Los tres chips que valen por UNA fecha: Triple Captain, Bench
     Boost y Free Hit.
 
@@ -310,8 +315,21 @@ def evaluate_one_week_chips(players: pd.DataFrame, team_path: str = "my_team.csv
     La ganancia de los tres se mide con `xp_next`, que es la señal
     medida para una fecha (Spearman 0.633 sobre GW6-GW10), y no con el
     horizonte: estos chips no tienen efecto más allá de su fecha.
+
+    `squad` permite evaluar sobre un plantel ya cargado en memoria en vez
+    de leer `my_team.csv`. Hace falta porque **Triple Captain y Bench
+    Boost dependen del plantel DESPUÉS de las transferencias**: en FPL se
+    fichan los jugadores y recién entonces se activa el chip. Evaluando
+    antes, el GW16 publicó un banco con Mbeumo —que salía esa misma
+    fecha— y sin Barry, que era quien lo reemplazaba en el banco.
+
+    `only` restringe qué chips se consideran. Lo usa el reevaluado
+    post-transferencia, que debe mirar Triple Captain y Bench Boost pero
+    no el Free Hit: si el Free Hit hubiera ganado, no habría
+    transferencias que aplicar.
     """
-    squad = load_my_team(team_path, players)
+    if squad is None:
+        squad = load_my_team(team_path, players)
     starters, bench = select_starting_xi(squad)
     current_gw = _current_gameweek(players)
     threshold_scale = wildcard_threshold(current_gw) / WILDCARD_MIN_GAIN
@@ -345,6 +363,8 @@ def evaluate_one_week_chips(players: pd.DataFrame, team_path: str = "my_team.csv
     results = []
     for chip, base_threshold in ONE_WEEK_CHIPS.items():
         if not chip_available(chip, current_gw):
+            continue
+        if only is not None and chip not in only:
             continue
         gain, detail = gains[chip]
         # La rampa de vencimiento se aplica en proporción, igual que al
@@ -395,7 +415,12 @@ def best_one_week_chip(results: list[dict]) -> dict | None:
     return max(candidates, key=lambda c: c["gain"] / max(c["threshold"], 0.01))
 
 
-def one_week_chip_decision(players: pd.DataFrame, team_path: str = "my_team.csv"):
+def one_week_chip_decision(
+    players: pd.DataFrame,
+    team_path: str = "my_team.csv",
+    squad: pd.DataFrame | None = None,
+    only: tuple[str, ...] | None = None,
+):
     """El chip de una fecha que se juega, o `None`.
 
     Devuelve `(log, token)`. **No devuelve plantel**: ninguno de los tres
@@ -403,7 +428,9 @@ def one_week_chip_decision(players: pd.DataFrame, team_path: str = "my_team.csv"
     es la misma que publica el briefing.
     """
     current_gw = _current_gameweek(players)
-    best = best_one_week_chip(evaluate_one_week_chips(players, team_path))
+    best = best_one_week_chip(
+        evaluate_one_week_chips(players, team_path, squad=squad, only=only)
+    )
     if best is None:
         return None
     nombre = best["chip"].replace("_", " ").upper()
