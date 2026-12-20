@@ -12,6 +12,12 @@ reglas capturan la mayor parte del valor sin fingir precisión:
   tomado de la API, no de memoria: esta línea decía "13:30 GMT, sáb 2 de
   enero", un día tarde) — un chip
   del primer set sin usar se pierde, no se acumula.
+- **Un solo chip por fecha.** Dos que superen su umbral la misma semana no
+  se juegan los dos: se juega uno y el otro espera. Esta línea faltaba, y
+  en GW16 el briefing publicó Bench Boost y Triple Captain a la vez — el
+  modelo había elegido uno solo (Bench Boost), pero la tabla los marcaba
+  los dos. La regla vive ahora en `best_one_week_chip()` en `chips.py`, y
+  tanto la decisión como el briefing la consultan ahí.
 - Corolario: hacia GW15-18, bajá el estándar de "momento perfecto". Un chip
   usado en un momento decente vale más que un chip vencido.
 

@@ -180,7 +180,8 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
     —contra el Base evolucionando con transferencias normales— da ~10.
     """
     from gameweek_lab.chips import (
-        chip_available, evaluate_one_week_chips, evaluate_wildcard, season_half,
+        best_one_week_chip, chip_available, evaluate_one_week_chips,
+        evaluate_wildcard, season_half,
     )
     from gameweek_lab.transfer_advisor import _current_gameweek
 
@@ -197,11 +198,31 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
         "| Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |",
         "|---|---|---|---|---|",
     ]
-    for c in evaluate_one_week_chips(players):
+    # FPL permite UN chip por fecha. La tabla marca "SÍ" en el que el
+    # modelo juega y nada más; los que superan su umbral pero no fueron
+    # elegidos se publican como "espera", nunca como una segunda
+    # recomendación. En GW16 esta tabla pidió Bench Boost y Triple
+    # Captain a la vez porque leía `recommend` de cada chip por separado,
+    # sin pasar por el desempate que ya existía en `chips.py`.
+    evaluaciones = evaluate_one_week_chips(players)
+    elegido = best_one_week_chip(evaluaciones)
+    token_elegido = elegido["chip"] if elegido else None
+    for c in evaluaciones:
         nombre = c["chip"].replace("_", " ").title()
-        marca = "**SÍ**" if c["recommend"] else "no"
+        if c["chip"] == token_elegido:
+            marca = "**SÍ**"
+        elif c["recommend"]:
+            marca = "espera"
+        else:
+            marca = "no"
+        detalle = c["detail"]
+        if marca == "espera":
+            detalle = (
+                f"Supera su umbral, pero solo se juega un chip por fecha y esta "
+                f"fecha va {token_elegido.replace('_', ' ').title()}. Sigue disponible."
+            )
         lines.append(
-            f"| {nombre} | {c['gain']:+.2f} | {c['threshold']} | {marca} | {c['detail']} |"
+            f"| {nombre} | {c['gain']:+.2f} | {c['threshold']} | {marca} | {detalle} |"
         )
     for chip in ("triple_captain", "bench_boost", "free_hit"):
         if not chip_available(chip, current_gw):
@@ -211,8 +232,11 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
     # el Free Hit eso son 15 jugadores: la tabla de arriba solo cabe cinco
     # nombres, y recomendar el chip sin el plantel deja la decisión a
     # medias — fue lo primero que se notó al usarlo.
-    for c in evaluate_one_week_chips(players):
-        if not c["recommend"] or c["starters"] is None:
+    for c in evaluaciones:
+        # Solo el chip ELEGIDO publica su plantel. Antes bastaba con que
+        # el Free Hit superara su umbral, así que si el elegido era otro
+        # igual se imprimían 15 jugadores que no había que fichar.
+        if c["chip"] != token_elegido or c["starters"] is None:
             continue
         titulares, banco = c["starters"], c["bench"]
         costo = titulares["now_cost"].sum() + banco["now_cost"].sum()
@@ -247,7 +271,7 @@ def _chips_section(players: pd.DataFrame) -> list[str]:
 
     lines += [
         "",
-        "Los tres de arriba valen por **una sola fecha** y **no cambian el plantel**: se "
+        "Los tres de arriba valen por **una sola fecha**, **solo se puede jugar uno por fecha** y **no cambian el plantel**: se "
         "activan en la app y nada más. Free Hit es la excepción parcial — rehace el "
         "equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco "
         "toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se "
@@ -499,14 +523,17 @@ def build_briefing(players: pd.DataFrame, squads: pd.DataFrame) -> str:
         "",
         "## Cómo leer estos números",
         "",
-        "- **xP**: puntos esperados del próximo gameweek. Desde GW6 es `ep_next`, "
-        "la estimación que publica la propia FPL, y no el motor de este repo: medido "
-        "sobre GW4 y GW5 ordenaba mucho mejor (Spearman 0.625 contra 0.353), así que "
-        "se adoptó. Incluye bonus points, que el motor propio no modela. **Cuidado:** "
-        "no está claro que descuente del todo las lesiones reportadas, así que un "
-        "jugador en duda puede figurar más alto de lo que corresponde — chequear la "
-        "columna de estado antes de recomendarlo. El motor propio sigue disponible "
-        "como `xp_model` en `players_scored.csv`, para comparar.",
+        "- **xP**: puntos esperados del próximo gameweek: `points_per_game × "
+        "disponibilidad × dificultad del rival`. Este texto decía que era `ep_next`, "
+        "la estimación de FPL; lo fue por unas horas en GW6 y se reemplazó el mismo "
+        "día, al descubrir que `ep_next` **es `form`** —coincide exacto en el 93.6% "
+        "de los jugadores— y por lo tanto se degenera tras un parate y no mira el "
+        "calendario. `points_per_game` es la misma familia de señal pero promediada "
+        "sobre toda la temporada. Incluye bonus points, que el motor propio no "
+        "modela. **Cuidado:** la disponibilidad sale de `starts` y de las lesiones "
+        "reportadas, que FPL llena tarde — chequear la columna de estado antes de "
+        "recomendar a un jugador en duda. El motor propio sigue disponible como "
+        "`xp_model` en `players_scored.csv`, para comparar.",
         "- **Techo**: percentil 90 — \"en su 10% de mejores partidos saca al menos esto\". "
         "**Sale de un modelo distinto al del xP** (la distribución del motor propio, "
         "`xp_model`), así que los dos no están en la misma escala: sirve para comparar "

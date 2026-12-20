@@ -363,20 +363,49 @@ def evaluate_one_week_chips(players: pd.DataFrame, team_path: str = "my_team.csv
     return results
 
 
-def one_week_chip_decision(players: pd.DataFrame, team_path: str = "my_team.csv"):
-    """El mejor chip de una fecha que supere su umbral, o `None`.
+def best_one_week_chip(results: list[dict]) -> dict | None:
+    """El ÚNICO chip de una fecha que se juega, o `None`.
 
-    Devuelve `(log, token)`. **No devuelve plantel**: ninguno de los tres
-    cambia `my_team.csv`. Si más de uno califica se elige el de mayor
-    ganancia relativa a su umbral — jugar dos en la misma fecha es legal
-    en FPL pero gastar dos de golpe rara vez es lo mejor, y el que quede
-    sigue disponible la semana siguiente.
+    **FPL permite un solo chip por fecha.** Es una regla dura del juego,
+    no una preferencia del modelo: si dos superan su umbral, uno se juega
+    y el otro espera, no se juegan los dos.
+
+    Esta función existe para que esa regla viva en UN solo lugar. Antes
+    la elección estaba adentro de `one_week_chip_decision` y el briefing
+    no la consultaba: recorría `evaluate_one_week_chips` y marcaba "SÍ"
+    en cada chip que superara su umbral. En GW16 eso publicó Bench Boost
+    y Triple Captain a la vez. El estado quedó bien —se jugó uno solo—
+    pero lo publicado pedía algo imposible, y el usuario lo leyó antes
+    que nadie notara el error.
+
+    Mismo patrón que el bug del Free Hit y la transferencia libre: una
+    suposición mía escrita como si fuera regla del juego. El docstring
+    anterior decía textualmente que "jugar dos en la misma fecha es legal
+    en FPL". No lo es.
+
+    Criterio de desempate: mayor ganancia **relativa a su umbral**, no
+    mayor ganancia absoluta. Los umbrales están calibrados por chip
+    (Bench Boost pide 14.0 y Triple Captain 9.0 porque sus escalas de
+    ganancia son distintas), así que comparar xP crudo favorecería
+    siempre al de umbral más alto.
     """
-    current_gw = _current_gameweek(players)
-    candidates = [c for c in evaluate_one_week_chips(players, team_path) if c["recommend"]]
+    candidates = [c for c in results if c["recommend"]]
     if not candidates:
         return None
-    best = max(candidates, key=lambda c: c["gain"] / max(c["threshold"], 0.01))
+    return max(candidates, key=lambda c: c["gain"] / max(c["threshold"], 0.01))
+
+
+def one_week_chip_decision(players: pd.DataFrame, team_path: str = "my_team.csv"):
+    """El chip de una fecha que se juega, o `None`.
+
+    Devuelve `(log, token)`. **No devuelve plantel**: ninguno de los tres
+    cambia `my_team.csv`. La elección —uno solo, ver `best_one_week_chip`—
+    es la misma que publica el briefing.
+    """
+    current_gw = _current_gameweek(players)
+    best = best_one_week_chip(evaluate_one_week_chips(players, team_path))
+    if best is None:
+        return None
     nombre = best["chip"].replace("_", " ").upper()
     log = [
         f"{nombre} (set {season_half(current_gw)}) JUGADO en GW{current_gw}: "
