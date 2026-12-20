@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-20 05:04 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-20 12:20 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -50,11 +50,11 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.5% | Ipswich Town |
+| Vuskovic | Brighton | DEF | 7.38 | — | 5% | 14.6% | Ipswich Town |
 | Verbruggen | Brighton | GKP | 7.33 | — | 0% | 28.1% | Ipswich Town |
 | Groß | Brighton | MID | 7.06 | 8.0 | 8% | 49.6% | Ipswich Town |
 | De Cuyper | Brighton | DEF | 7.01 | 11.0 | 12% | 54.2% | Ipswich Town |
-| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.2% | Man Utd |
+| Gabriel | Arsenal | DEF | 6.95 | 9.0 | 9% | 30.3% | Man Utd |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.6% | Hull City |
 | Bogle | Leeds | DEF | 6.71 | 9.0 | 10% | 12.2% | Fulham |
 | Muharemović | Leeds | DEF | 6.65 | — | 4% | 14.6% | Fulham |
@@ -94,7 +94,7 @@ Transferencias libres disponibles tras esa fecha: 0.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW16 ya está cerrado** (el deadline pasó hace 18h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW17.
+**GW16 ya está cerrado** (el deadline pasó hace 25h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW17.
 
 Sin usar del set 1: Triple Captain.
 
