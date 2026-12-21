@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW16
 
-Generado automáticamente: 2026-12-21 10:39 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-21 21:04 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -17,7 +17,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Tavernier | Bournemouth | MID | £6.9m | 6.3 | 10.0 | 12% | 22.05 | Coventry City (casa) | Tiros libres, Córners |
 | Titular | Ødegaard | Arsenal | MID | £6.8m | 5.52 | 8.0 | 7% | 22.07 | Man Utd (casa) | — |
 | Titular | Konsa | Arsenal | DEF | £4.6m | 5.02 | 6.0 | 2% | 20.08 | Man Utd (casa) | — |
-| Titular | Rogers | Chelsea | MID | £8.0m | 4.87 | 7.0 | 5% | 22.72 | Aston Villa (casa) | — |
+| Titular | Rogers | Chelsea | MID | £8.0m | 4.67 | 7.0 | 5% | 21.8 | Aston Villa (casa) | — |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 4.37 | 7.0 | 3% | 16.02 | Nott'm Forest (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 14.47 | Coventry City (casa) | — |
 | Banco 2 | Barry | Everton | FWD | £5.7m | 4.29 | 6.0 | 9% | 15.73 | Nott'm Forest (fuera) | Penales |
@@ -50,12 +50,12 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 54.5% | Ipswich Town |
-| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.3% | Ipswich Town |
+| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 54.6% | Ipswich Town |
+| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.4% | Ipswich Town |
 | Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.7% | Ipswich Town |
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.8% | Ipswich Town |
-| Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.7% | Hull City |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.2% | Ipswich Town |
+| Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.8% | Hull City |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.3% | Ipswich Town |
 | Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.5% | Man Utd |
 | Bogle | Leeds | DEF | 6.71 | 9.0 | 10% | 12.3% | Fulham |
 
@@ -63,8 +63,8 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.0m | 5.2% | 6.9 | 8.0 | 7% | Ipswich Town |
-| Silva | Bournemouth | DEF | £5.3m | 7.5% | 5.77 | 8.0 | 8% | Coventry City |
+| Gomez | Brighton | MID | £5.0m | 5.3% | 6.9 | 8.0 | 7% | Ipswich Town |
+| Silva | Bournemouth | DEF | £5.3m | 7.6% | 5.77 | 8.0 | 8% | Coventry City |
 | Justin | Leeds | DEF | £4.6m | 3.1% | 5.48 | 8.0 | 4% | Fulham |
 | Mukiele | Sunderland | DEF | £5.3m | 1.6% | 4.97 | 8.0 | 3% | Crystal Palace |
 | Roefs | Sunderland | GKP | £4.8m | 2.2% | 4.71 | 6.0 | 0% | Crystal Palace |
@@ -94,7 +94,7 @@ Transferencias libres disponibles tras esa fecha: 0.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW16 ya está cerrado** (el deadline pasó hace 48h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW17.
+**GW16 ya está cerrado** (el deadline pasó hace 58h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW17.
 
 Sin usar del set 1: Triple Captain.
 
