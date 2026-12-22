@@ -4,12 +4,12 @@ PRODID:-//The Gameweek Lab//Deadlines//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FPL - The Gameweek Lab
-X-WR-CALDESC:Generado 20261219T150318Z desde la API de FPL. Regenerar con s
+X-WR-CALDESC:Generado 20261222T192205Z desde la API de FPL. Regenerar con s
  cripts/export_calendar.py cuando FPL mueva un deadline.
 BEGIN:VEVENT
 UID:gw17@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20261226T110000Z
 DTEND:20261226T113000Z
 SUMMARY:Deadline FPL GW17
@@ -37,8 +37,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw18@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20261229T180000Z
 DTEND:20261229T183000Z
 SUMMARY:Deadline FPL GW18
@@ -64,8 +64,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw19@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270101T183000Z
 DTEND:20270101T190000Z
 SUMMARY:Deadline FPL GW19
@@ -92,8 +92,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw20@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270105T180000Z
 DTEND:20270105T183000Z
 SUMMARY:Deadline FPL GW20
@@ -120,8 +120,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw21@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270116T110000Z
 DTEND:20270116T113000Z
 SUMMARY:Deadline FPL GW21
@@ -149,8 +149,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw22@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270123T133000Z
 DTEND:20270123T140000Z
 SUMMARY:Deadline FPL GW22
@@ -178,8 +178,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw23@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270130T110000Z
 DTEND:20270130T113000Z
 SUMMARY:Deadline FPL GW23
@@ -207,41 +207,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw24@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
-DTSTART:20270206T133000Z
-DTEND:20270206T140000Z
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
+DTSTART:20270205T183000Z
+DTEND:20270205T190000Z
 SUMMARY:Deadline FPL GW24
-DESCRIPTION:Deadline GW24: Sat 06 Feb 07:30 (hora local).\nAvisos: 24 horas
-  antes y 3 horas antes.\n\nQue hacer: abrir data/processed/briefing.md y r
- eplicar en la app lo que diga\, transferencias y chips. El modelo decide\;
-  aca solo se copia.\n\nOjo: el modelo decide entre las 04:30 y las 07:30 d
- e tu manana\, asi que la alarma de 3 horas va a sonar de madrugada. La de 
- 24 horas es la util: si la ganancia de algun chip esta cerca de su umbral\
- , conviene aplicarlo a mano con tiempo.\n\nUmbral de chips completo: solo 
- se juegan si la ganancia es clara.\nChips sin usar del set 2: Wildcard\, T
- riple Captain\, Bench Boost\, Free Hit.
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:FPL GW24: faltan 24 horas para el deadline (Sat 06 Feb 07:30). 
- Revisar briefing.md.
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT3H
-ACTION:DISPLAY
-DESCRIPTION:FPL GW24: faltan 3 horas para el deadline (Sat 06 Feb 07:30). R
- evisar briefing.md.
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gw25@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
-DTSTART:20270210T183000Z
-DTEND:20270210T190000Z
-SUMMARY:Deadline FPL GW25
-DESCRIPTION:Deadline GW25: Wed 10 Feb 12:30 (hora local).\nAvisos: 24 horas
+DESCRIPTION:Deadline GW24: Fri 05 Feb 12:30 (hora local).\nAvisos: 24 horas
   antes y 3 horas antes.\n\nQue hacer: abrir data/processed/briefing.md y r
  eplicar en la app lo que diga\, transferencias y chips. El modelo decide\;
   aca solo se copia.\n\nEl modelo decide entre las 09:30 y las 12:30\, asi 
@@ -252,27 +223,55 @@ DESCRIPTION:Deadline GW25: Wed 10 Feb 12:30 (hora local).\nAvisos: 24 horas
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:FPL GW25: faltan 24 horas para el deadline (Wed 10 Feb 12:30). 
+DESCRIPTION:FPL GW24: faltan 24 horas para el deadline (Fri 05 Feb 12:30). 
  Revisar briefing.md.
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT3H
 ACTION:DISPLAY
-DESCRIPTION:FPL GW25: faltan 3 horas para el deadline (Wed 10 Feb 12:30). R
+DESCRIPTION:FPL GW24: faltan 3 horas para el deadline (Fri 05 Feb 12:30). R
+ evisar briefing.md.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gw25@gameweek-lab
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
+DTSTART:20270209T180000Z
+DTEND:20270209T183000Z
+SUMMARY:Deadline FPL GW25
+DESCRIPTION:Deadline GW25: Tue 09 Feb 12:00 (hora local).\nAvisos: 24 horas
+  antes y 3 horas antes.\n\nQue hacer: abrir data/processed/briefing.md y r
+ eplicar en la app lo que diga\, transferencias y chips. El modelo decide\;
+  aca solo se copia.\n\nEl modelo decide entre las 09:00 y las 12:00\, asi 
+ que a 3 horas puede no haber decidido todavia: el Action corre cada 3 hora
+ s.\n\nUmbral de chips completo: solo se juegan si la ganancia es clara.\nC
+ hips sin usar del set 2: Wildcard\, Triple Captain\, Bench Boost\, Free Hi
+ t.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:FPL GW25: faltan 24 horas para el deadline (Tue 09 Feb 12:00). 
+ Revisar briefing.md.
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:FPL GW25: faltan 3 horas para el deadline (Tue 09 Feb 12:00). R
  evisar briefing.md.
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw26@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
-DTSTART:20270220T133000Z
-DTEND:20270220T140000Z
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
+DTSTART:20270220T110000Z
+DTEND:20270220T113000Z
 SUMMARY:Deadline FPL GW26
-DESCRIPTION:Deadline GW26: Sat 20 Feb 07:30 (hora local).\nAvisos: 24 horas
+DESCRIPTION:Deadline GW26: Sat 20 Feb 05:00 (hora local).\nAvisos: 24 horas
   antes y 3 horas antes.\n\nQue hacer: abrir data/processed/briefing.md y r
  eplicar en la app lo que diga\, transferencias y chips. El modelo decide\;
-  aca solo se copia.\n\nOjo: el modelo decide entre las 04:30 y las 07:30 d
+  aca solo se copia.\n\nOjo: el modelo decide entre las 02:00 y las 05:00 d
  e tu manana\, asi que la alarma de 3 horas va a sonar de madrugada. La de 
  24 horas es la util: si la ganancia de algun chip esta cerca de su umbral\
  , conviene aplicarlo a mano con tiempo.\n\nUmbral de chips completo: solo 
@@ -281,49 +280,48 @@ DESCRIPTION:Deadline GW26: Sat 20 Feb 07:30 (hora local).\nAvisos: 24 horas
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:FPL GW26: faltan 24 horas para el deadline (Sat 20 Feb 07:30). 
+DESCRIPTION:FPL GW26: faltan 24 horas para el deadline (Sat 20 Feb 05:00). 
  Revisar briefing.md.
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT3H
 ACTION:DISPLAY
-DESCRIPTION:FPL GW26: faltan 3 horas para el deadline (Sat 20 Feb 07:30). R
+DESCRIPTION:FPL GW26: faltan 3 horas para el deadline (Sat 20 Feb 05:00). R
  evisar briefing.md.
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw27@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
-DTSTART:20270227T133000Z
-DTEND:20270227T140000Z
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
+DTSTART:20270226T183000Z
+DTEND:20270226T190000Z
 SUMMARY:Deadline FPL GW27
-DESCRIPTION:Deadline GW27: Sat 27 Feb 07:30 (hora local).\nAvisos: 24 horas
+DESCRIPTION:Deadline GW27: Fri 26 Feb 12:30 (hora local).\nAvisos: 24 horas
   antes y 3 horas antes.\n\nQue hacer: abrir data/processed/briefing.md y r
  eplicar en la app lo que diga\, transferencias y chips. El modelo decide\;
-  aca solo se copia.\n\nOjo: el modelo decide entre las 04:30 y las 07:30 d
- e tu manana\, asi que la alarma de 3 horas va a sonar de madrugada. La de 
- 24 horas es la util: si la ganancia de algun chip esta cerca de su umbral\
- , conviene aplicarlo a mano con tiempo.\n\nUmbral de chips completo: solo 
- se juegan si la ganancia es clara.\nChips sin usar del set 2: Wildcard\, T
- riple Captain\, Bench Boost\, Free Hit.
+  aca solo se copia.\n\nEl modelo decide entre las 09:30 y las 12:30\, asi 
+ que a 3 horas puede no haber decidido todavia: el Action corre cada 3 hora
+ s.\n\nUmbral de chips completo: solo se juegan si la ganancia es clara.\nC
+ hips sin usar del set 2: Wildcard\, Triple Captain\, Bench Boost\, Free Hi
+ t.
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:FPL GW27: faltan 24 horas para el deadline (Sat 27 Feb 07:30). 
+DESCRIPTION:FPL GW27: faltan 24 horas para el deadline (Fri 26 Feb 12:30). 
  Revisar briefing.md.
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT3H
 ACTION:DISPLAY
-DESCRIPTION:FPL GW27: faltan 3 horas para el deadline (Sat 27 Feb 07:30). R
+DESCRIPTION:FPL GW27: faltan 3 horas para el deadline (Fri 26 Feb 12:30). R
  evisar briefing.md.
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw28@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270303T183000Z
 DTEND:20270303T190000Z
 SUMMARY:Deadline FPL GW28
@@ -350,8 +348,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw29@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270313T133000Z
 DTEND:20270313T140000Z
 SUMMARY:Deadline FPL GW29
@@ -379,8 +377,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw30@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270320T133000Z
 DTEND:20270320T140000Z
 SUMMARY:Deadline FPL GW30
@@ -408,8 +406,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw31@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270410T123000Z
 DTEND:20270410T130000Z
 SUMMARY:Deadline FPL GW31
@@ -437,8 +435,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw32@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270417T123000Z
 DTEND:20270417T130000Z
 SUMMARY:Deadline FPL GW32
@@ -466,8 +464,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw33@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270424T123000Z
 DTEND:20270424T130000Z
 SUMMARY:Deadline FPL GW33
@@ -495,8 +493,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw34@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270501T123000Z
 DTEND:20270501T130000Z
 SUMMARY:Deadline FPL GW34
@@ -524,8 +522,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw35@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270508T123000Z
 DTEND:20270508T130000Z
 SUMMARY:Deadline FPL GW35
@@ -553,8 +551,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw36@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270515T123000Z
 DTEND:20270515T130000Z
 SUMMARY:Deadline FPL GW36
@@ -582,8 +580,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw37@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270523T123000Z
 DTEND:20270523T130000Z
 SUMMARY:Deadline FPL GW37
@@ -611,8 +609,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gw38@gameweek-lab
-DTSTAMP:20261219T150318Z
-SEQUENCE:202503
+DTSTAMP:20261222T192205Z
+SEQUENCE:207082
 DTSTART:20270530T133000Z
 DTEND:20270530T140000Z
 SUMMARY:Deadline FPL GW38
