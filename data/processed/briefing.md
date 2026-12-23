@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-23 01:25 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-23 10:04 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -56,14 +56,14 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
 | B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.3% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.8% | Newcastle |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.7% | Fulham |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.8% | Fulham |
 | Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.8% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.0m | 5.7% | 6.9 | 8.0 | 7% | Fulham |
+| Gomez | Brighton | MID | £5.0m | 5.8% | 6.9 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.7% | 5.83 | 8.0 | 6% | Sunderland |
 | Lewis-Potter | Brentford | MID | £5.7m | 4.3% | 5.52 | 7.0 | 5% | Ipswich Town |
 | Neto | Chelsea | MID | £6.6m | 5.4% | 5.24 | 8.0 | 6% | Coventry City |
