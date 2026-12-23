@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-22 19:22 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-23 01:25 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -20,7 +20,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Konsa | Arsenal | DEF | £4.6m | 5.02 | 6.0 | 2% | 18.83 | Crystal Palace (fuera) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.5m | 4.94 | 10.0 | 12% | 18.11 | Aston Villa (fuera) | Penales |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.1 | 6.0 | 0% | 12.4 | Spurs (fuera) | — |
-| Banco 2 | Evanilson | Bournemouth | FWD | £6.8m | 4.91 | 6.0 | 6% | 19.63 | Spurs (fuera) | — |
+| Banco 2 | Evanilson | Bournemouth | FWD | £6.7m | 4.91 | 6.0 | 6% | 19.63 | Spurs (fuera) | — |
 | Banco 3 | Tavernier | Bournemouth | MID | £6.8m | 4.72 | 8.0 | 8% | 18.9 | Spurs (fuera) | Tiros libres, Córners |
 | Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 4.7 | 8.0 | 4% | 15.66 | Bournemouth (casa) | — |
 
@@ -50,14 +50,14 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 54.9% | Fulham |
+| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.0% | Fulham |
 | Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.6% | Fulham |
 | Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.8% | Fulham |
-| Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.8% | Fulham |
-| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.2% | Nott'm Forest |
+| Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
+| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.3% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.8% | Newcastle |
 | Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.7% | Fulham |
-| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.7% | Crystal Palace |
+| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.8% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
