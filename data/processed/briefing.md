@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-24 10:26 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-24 18:45 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -50,24 +50,24 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.2% | Fulham |
+| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.3% | Fulham |
 | Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.7% | Fulham |
 | Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.9% | Fulham |
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
-| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.5% | Nott'm Forest |
+| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.6% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.8% | Newcastle |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.0% | Fulham |
-| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.9% | Crystal Palace |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.1% | Fulham |
+| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.0% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.1m | 6.0% | 6.9 | 8.0 | 7% | Fulham |
+| Gomez | Brighton | MID | £5.1m | 6.1% | 6.9 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.7% | 5.83 | 8.0 | 6% | Sunderland |
 | Lewis-Potter | Brentford | MID | £5.7m | 4.4% | 5.52 | 7.0 | 5% | Ipswich Town |
 | Neto | Chelsea | MID | £6.6m | 5.5% | 5.24 | 8.0 | 6% | Coventry City |
-| Ajer | Brentford | DEF | £4.7m | 6.7% | 5.04 | 6.0 | 2% | Ipswich Town |
+| Ajer | Brentford | DEF | £4.7m | 6.8% | 5.04 | 6.0 | 2% | Ipswich Town |
 | Kayode | Brentford | DEF | £4.5m | 7.4% | 4.67 | 8.0 | 3% | Ipswich Town |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.3% | 4.39 | 6.0 | 2% | Fulham |
 | Branthwaite | Everton | DEF | £5.5m | 2.4% | 4.35 | 6.0 | 2% | Sunderland |
