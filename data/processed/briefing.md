@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-23 19:00 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-24 01:30 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -10,7 +10,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Capitán** | Verbruggen | Brighton | GKP | £5.0m | 7.47 | — | 0% | 26.13 | Fulham (fuera) | — |
 | Vice | Vuskovic | Brighton | DEF | £5.6m | 7.4 | — | 4% | 25.89 | Fulham (fuera) | — |
-| Titular | Gomez | Brighton | MID | £5.0m | 6.9 | 8.0 | 7% | 24.17 | Fulham (fuera) | — |
+| Titular | Gomez | Brighton | MID | £5.1m | 6.9 | 8.0 | 7% | 24.17 | Fulham (fuera) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.71 | 8.0 | 8% | 25.17 | Crystal Palace (fuera) | — |
 | Titular | Rogers | Chelsea | MID | £8.0m | 6.36 | 8.0 | 7% | 23.85 | Coventry City (fuera) | — |
 | Titular | Dewsbury-Hall | Everton | MID | £6.7m | 5.83 | 8.0 | 6% | 16.02 | Sunderland (casa) | — |
@@ -51,19 +51,19 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
 | De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.1% | Fulham |
-| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.6% | Fulham |
+| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.7% | Fulham |
 | Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.8% | Fulham |
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
-| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.4% | Nott'm Forest |
+| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.5% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.8% | Newcastle |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 5.9% | Fulham |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.0% | Fulham |
 | Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 30.9% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.0m | 5.9% | 6.9 | 8.0 | 7% | Fulham |
+| Gomez | Brighton | MID | £5.1m | 6.0% | 6.9 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.7% | 5.83 | 8.0 | 6% | Sunderland |
 | Lewis-Potter | Brentford | MID | £5.7m | 4.4% | 5.52 | 7.0 | 5% | Ipswich Town |
 | Neto | Chelsea | MID | £6.6m | 5.4% | 5.24 | 8.0 | 6% | Coventry City |
