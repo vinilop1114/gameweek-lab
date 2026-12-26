@@ -1,18 +1,18 @@
 {
-  "last_evaluated_gameweek": 16,
+  "last_evaluated_gameweek": 17,
   "banked_free_transfers": 0,
-  "last_transfer_gameweek": 16,
+  "last_transfer_gameweek": 17,
   "last_transfers": [
-    "Justin \u2192 Konsa (+6.50 xP, transferencia libre, entra de titular)",
-    "Mbeumo \u2192 \u00d8degaard (+6.05 xP, HIT -4 aplicado, entra de titular)",
-    "BENCH BOOST (set 1) JUGADO en GW16: +12.36 xP (umbral 10.5).",
-    "Banco: Petrovi\u0107 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14",
+    "Dewsbury-Hall \u2192 Barnes (+2.31 xP, transferencia libre, entra de banco)",
+    "TRIPLE CAPTAIN (set 1) JUGADO en GW17: +7.47 xP (umbral 4.5).",
+    "Capit\u00e1n triple: Verbruggen (Brighton) vs Fulham.",
     "No cambia el plantel \u2014 se activa el chip en la app y nada m\u00e1s."
   ],
   "chips_used": [
     "wildcard:1",
     "free_hit:1",
-    "bench_boost:1"
+    "bench_boost:1",
+    "triple_captain:1"
   ],
   "gameweeks_missed": [
     14

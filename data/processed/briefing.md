@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-26 01:12 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-26 10:03 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -13,16 +13,16 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Gomez | Brighton | MID | £5.1m | 6.9 | 8.0 | 7% | 24.17 | Fulham (fuera) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.3m | 6.71 | 8.0 | 8% | 25.17 | Crystal Palace (fuera) | — |
 | Titular | Rogers | Chelsea | MID | £8.0m | 6.36 | 8.0 | 7% | 23.85 | Coventry City (fuera) | — |
-| Titular | Dewsbury-Hall | Everton | MID | £6.7m | 5.83 | 8.0 | 6% | 16.02 | Sunderland (casa) | — |
 | Titular | Barry | Everton | FWD | £5.7m | 5.72 | 10.0 | 14% | 15.73 | Sunderland (casa) | Penales |
 | Titular | Ødegaard | Arsenal | MID | £6.8m | 5.52 | 8.0 | 7% | 20.69 | Crystal Palace (fuera) | — |
 | Titular | Ajer | Brentford | DEF | £4.7m | 5.04 | 6.0 | 2% | 16.37 | Ipswich Town (fuera) | — |
 | Titular | Konsa | Arsenal | DEF | £4.5m | 5.02 | 6.0 | 2% | 18.83 | Crystal Palace (fuera) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.5m | 4.94 | 10.0 | 12% | 18.11 | Aston Villa (fuera) | Penales |
+| Titular | Evanilson | Bournemouth | FWD | £6.7m | 4.91 | 6.0 | 6% | 19.63 | Spurs (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.1 | 6.0 | 0% | 12.4 | Spurs (fuera) | — |
-| Banco 2 | Evanilson | Bournemouth | FWD | £6.7m | 4.91 | 6.0 | 6% | 19.63 | Spurs (fuera) | — |
-| Banco 3 | Tavernier | Bournemouth | MID | £6.8m | 4.72 | 8.0 | 8% | 18.9 | Spurs (fuera) | Tiros libres, Córners |
-| Banco 4 | Van Hecke | Spurs | DEF | £5.2m | 4.7 | 8.0 | 4% | 15.66 | Bournemouth (casa) | — |
+| Banco 2 | Tavernier | Bournemouth | MID | £6.8m | 4.72 | 8.0 | 8% | 18.9 | Spurs (fuera) | Tiros libres, Córners |
+| Banco 3 | Van Hecke | Spurs | DEF | £5.2m | 4.7 | 8.0 | 4% | 15.66 | Bournemouth (casa) | — |
+| Banco 4 | Barnes | Newcastle | MID | £6.6m | 3.58 | 7.0 | 3% | 19.7 | Man City (casa) | Penales |
 
 ## Equipo Wildcard
 
@@ -42,7 +42,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.52 | 7.0 | 5% | 17.94 | Ipswich Town (fuera) | Tiros libres |
 | Titular | Konsa | Arsenal | DEF | £4.5m | 5.02 | 6.0 | 2% | 18.83 | Crystal Palace (fuera) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Bournemouth (casa) | — |
-| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.38 | 6.0 | 1% | 5.06 | Brentford (casa) | — |
+| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.88 | 6.0 | 0% | 7.5 | Chelsea (casa) | — |
 | Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.17 | 2.0 | 1% | 0.61 | Aston Villa (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.08 | 2.0 | 0% | 0.4 | Arsenal (casa) | — |
 
@@ -50,42 +50,27 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.6% | Fulham |
-| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.9% | Fulham |
-| Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.9% | Fulham |
+| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.9% | Fulham |
+| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 29.0% | Fulham |
+| Vuskovic | Brighton | DEF | 7.4 | — | 4% | 15.0% | Fulham |
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
-| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 21.2% | Nott'm Forest |
-| Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.7% | Newcastle |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.6% | Fulham |
-| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.3% | Crystal Palace |
+| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 21.5% | Nott'm Forest |
+| Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.6% | Newcastle |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.9% | Fulham |
+| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.5% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.1m | 6.6% | 6.9 | 8.0 | 7% | Fulham |
+| Gomez | Brighton | MID | £5.1m | 6.9% | 6.9 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.6% | 5.83 | 8.0 | 6% | Sunderland |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.5% | 5.52 | 7.0 | 5% | Ipswich Town |
-| Neto | Chelsea | MID | £6.6m | 5.7% | 5.24 | 8.0 | 6% | Coventry City |
-| Ajer | Brentford | DEF | £4.7m | 7.2% | 5.04 | 6.0 | 2% | Ipswich Town |
-| Kayode | Brentford | DEF | £4.5m | 7.6% | 4.67 | 8.0 | 3% | Ipswich Town |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.6% | 5.52 | 7.0 | 5% | Ipswich Town |
+| Neto | Chelsea | MID | £6.6m | 5.9% | 5.24 | 8.0 | 6% | Coventry City |
+| Ajer | Brentford | DEF | £4.7m | 7.5% | 5.04 | 6.0 | 2% | Ipswich Town |
+| Kayode | Brentford | DEF | £4.5m | 7.7% | 4.67 | 8.0 | 3% | Ipswich Town |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.4% | 4.39 | 6.0 | 2% | Fulham |
-| Branthwaite | Everton | DEF | £5.5m | 2.6% | 4.35 | 6.0 | 2% | Sunderland |
-
-## Transferencia propuesta para esta fecha
-
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
-
-- Dewsbury-Hall → Barnes (+2.31 xP, transferencia libre, entra de banco)
-- TRIPLE CAPTAIN (set 1) JUGADO en GW17: +7.47 xP (umbral 4.5).
-- Capitán triple: Verbruggen (Brighton) vs Fulham.
-- No cambia el plantel — se activa el chip en la app y nada más.
-
-Sale: Dewsbury-Hall · Entra: Barnes
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
+| Branthwaite | Everton | DEF | £5.5m | 2.7% | 4.35 | 6.0 | 2% | Sunderland |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -93,17 +78,14 @@ GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al dead
 
 El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
 
-## Movimientos ya ejecutados en GW16
+## Movimientos ya ejecutados en GW17
 
-- Justin → Konsa (+6.50 xP, transferencia libre, entra de titular)
-- Mbeumo → Ødegaard (+6.05 xP, HIT -4 aplicado, entra de titular)
-- BENCH BOOST (set 1) JUGADO en GW16: +12.36 xP (umbral 10.5).
-- Banco: Petrović 4.13, Ajer 3.91, Van Hecke 3.18, Mbeumo 1.14
+- Dewsbury-Hall → Barnes (+2.31 xP, transferencia libre, entra de banco)
+- TRIPLE CAPTAIN (set 1) JUGADO en GW17: +7.47 xP (umbral 4.5).
+- Capitán triple: Verbruggen (Brighton) vs Fulham.
 - No cambia el plantel — se activa el chip en la app y nada más.
 
 Transferencias libres disponibles tras esa fecha: 0.
-
-**Por qué pagó 4 puntos.** El modelo solo acepta un hit si el cambio gana más de 4.0 + 2.0 puntos proyectados en 4 fechas: pagar puntos ciertos por una proyección exige margen, no empate técnico. Acá proyecta +6.05, así que el neto es **+2.05**.
 
 ## Chips
 
@@ -111,7 +93,7 @@ Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El 
 
 | Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
 |---|---|---|---|---|
-| Triple Captain | +7.47 | 4.5 | **SÍ** | Capitán triple: Verbruggen (Brighton) vs Fulham. |
+| Triple Captain | — | — | ya usado | — |
 | Bench Boost | — | — | ya usado | — |
 | Free Hit | — | — | ya usado | — |
 
