@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-25 18:44 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-26 01:12 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -42,7 +42,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.52 | 7.0 | 5% | 17.94 | Ipswich Town (fuera) | Tiros libres |
 | Titular | Konsa | Arsenal | DEF | £4.5m | 5.02 | 6.0 | 2% | 18.83 | Crystal Palace (fuera) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Bournemouth (casa) | — |
-| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.88 | 6.0 | 0% | 7.5 | Chelsea (casa) | — |
+| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.38 | 6.0 | 1% | 5.06 | Brentford (casa) | — |
 | Banco 3 | Nmecha | Leeds | FWD | £5.2m | 0.17 | 2.0 | 1% | 0.61 | Aston Villa (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.08 | 2.0 | 0% | 0.4 | Arsenal (casa) | — |
 
@@ -50,27 +50,27 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.5% | Fulham |
-| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.8% | Fulham |
+| De Cuyper | Brighton | DEF | 7.64 | 12.0 | 13% | 55.6% | Fulham |
+| Verbruggen | Brighton | GKP | 7.47 | — | 0% | 28.9% | Fulham |
 | Vuskovic | Brighton | DEF | 7.4 | — | 4% | 14.9% | Fulham |
 | Groß | Brighton | MID | 7.23 | 8.0 | 8% | 49.9% | Fulham |
-| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 20.9% | Nott'm Forest |
+| B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 21.2% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.92 | 10.0 | 18% | 78.7% | Newcastle |
-| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.4% | Fulham |
-| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.2% | Crystal Palace |
+| Gomez | Brighton | MID | 6.9 | 8.0 | 7% | 6.6% | Fulham |
+| Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.3% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.1m | 6.4% | 6.9 | 8.0 | 7% | Fulham |
+| Gomez | Brighton | MID | £5.1m | 6.6% | 6.9 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.6% | 5.83 | 8.0 | 6% | Sunderland |
 | Lewis-Potter | Brentford | MID | £5.7m | 4.5% | 5.52 | 7.0 | 5% | Ipswich Town |
-| Neto | Chelsea | MID | £6.6m | 5.6% | 5.24 | 8.0 | 6% | Coventry City |
-| Ajer | Brentford | DEF | £4.7m | 7.0% | 5.04 | 6.0 | 2% | Ipswich Town |
-| Kayode | Brentford | DEF | £4.5m | 7.5% | 4.67 | 8.0 | 3% | Ipswich Town |
+| Neto | Chelsea | MID | £6.6m | 5.7% | 5.24 | 8.0 | 6% | Coventry City |
+| Ajer | Brentford | DEF | £4.7m | 7.2% | 5.04 | 6.0 | 2% | Ipswich Town |
+| Kayode | Brentford | DEF | £4.5m | 7.6% | 4.67 | 8.0 | 3% | Ipswich Town |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.4% | 4.39 | 6.0 | 2% | Fulham |
-| Branthwaite | Everton | DEF | £5.5m | 2.5% | 4.35 | 6.0 | 2% | Sunderland |
+| Branthwaite | Everton | DEF | £5.5m | 2.6% | 4.35 | 6.0 | 2% | Sunderland |
 
 ## Transferencia propuesta para esta fecha
 
