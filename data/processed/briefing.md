@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW17
 
-Generado automáticamente: 2026-12-27 05:48 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-27 13:20 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -42,7 +42,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Ajer | Brentford | DEF | £4.7m | 5.31 | 6.0 | 2% | 17.25 | Ipswich Town (fuera) | — |
 | Titular | N.Jackson | Aston Villa | FWD | £7.0m | 5.21 | 6.0 | 3% | 19.09 | Leeds (casa) | — |
 | Banco 1 | Dubravka | Spurs | GKP | £3.8m | 0.0 | 2.0 | 0% | 0.0 | Bournemouth (casa) | — |
-| Banco 2 | Diop | Ipswich Town | DEF | £3.8m | 1.72 | 6.0 | 1% | 6.32 | Brentford (casa) | — |
+| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.88 | 6.0 | 0% | 7.5 | Chelsea (casa) | — |
 | Banco 3 | Yates | Nott'm Forest | MID | £4.3m | 0.6 | 2.0 | 0% | 2.61 | Man Utd (fuera) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.08 | 2.0 | 0% | 0.4 | Arsenal (casa) | — |
 
@@ -53,7 +53,7 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | De Cuyper | Brighton | DEF | 7.93 | 12.0 | 13% | 55.9% | Fulham |
 | Vuskovic | Brighton | DEF | 7.67 | — | 5% | 15.1% | Fulham |
 | Verbruggen | Brighton | GKP | 7.6 | — | 0% | 29.2% | Fulham |
-| Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 78.9% | Newcastle |
+| Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 79.0% | Newcastle |
 | Groß | Brighton | MID | 7.16 | 8.0 | 9% | 50.1% | Fulham |
 | B.Fernandes | Man Utd | MID | 7.1 | 12.0 | 19% | 21.0% | Nott'm Forest |
 | Gabriel | Arsenal | DEF | 6.71 | 8.0 | 8% | 31.2% | Crystal Palace |
@@ -65,9 +65,9 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.1m | 6.8% | 6.68 | 8.0 | 7% | Fulham |
 | Dewsbury-Hall | Everton | MID | £6.7m | 6.4% | 5.59 | 8.0 | 6% | Sunderland |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.6% | 5.43 | 7.0 | 5% | Ipswich Town |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.7% | 5.43 | 7.0 | 5% | Ipswich Town |
 | Ajer | Brentford | DEF | £4.7m | 7.4% | 5.31 | 6.0 | 2% | Ipswich Town |
-| Neto | Chelsea | MID | £6.6m | 5.8% | 5.24 | 8.0 | 6% | Coventry City |
+| Neto | Chelsea | MID | £6.6m | 5.9% | 5.24 | 8.0 | 6% | Coventry City |
 | Kelleher | Brentford | GKP | £5.0m | 5.6% | 4.93 | 6.0 | 0% | Ipswich Town |
 | Kayode | Brentford | DEF | £4.5m | 7.7% | 4.81 | 8.0 | 3% | Ipswich Town |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.4% | 4.66 | 6.0 | 2% | Fulham |
@@ -91,7 +91,7 @@ Transferencias libres disponibles tras esa fecha: 0.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW17 ya está cerrado** (el deadline pasó hace 19h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW18.
+**GW17 ya está cerrado** (el deadline pasó hace 26h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW18.
 
 Sin usar del set 1: ninguno.
 
