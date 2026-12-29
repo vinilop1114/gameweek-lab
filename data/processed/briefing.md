@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW18
 
-Generado automáticamente: 2026-12-29 07:11 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-29 17:17 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -41,36 +41,36 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Verbruggen | Brighton | GKP | £5.0m | 5.7 | 6.0 | 0% | 22.8 | Spurs (fuera) | — |
 | Titular | Hall | Newcastle | DEF | £5.2m | 5.62 | 6.0 | 2% | 18.27 | Nott'm Forest (casa) | Tiros libres, Córners |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.31 | 6.0 | 2% | 14.59 | Coventry City (fuera) | — |
-| Banco 1 | Walton | Ipswich Town | GKP | £4.4m | 1.68 | 6.0 | 0% | 6.14 | Chelsea (casa) | — |
-| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.89 | 6.0 | 0% | 7.54 | Brentford (casa) | — |
-| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
+| Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 2.36 | 6.0 | 0% | 9.43 | Brentford (casa) | — |
+| Banco 2 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
+| Banco 3 | Diop | Ipswich Town | DEF | £3.8m | 1.72 | 6.0 | 1% | 6.32 | Chelsea (casa) | — |
 | Banco 4 | Hughes | Crystal Palace | MID | £4.1m | 0.11 | 2.0 | 0% | 0.38 | Bournemouth (casa) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 22.3% | Sunderland |
-| Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 79.2% | Everton |
-| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 28.1% | Nott'm Forest |
-| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.1% | Fulham |
-| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.6% | Ipswich Town |
-| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 28.9% | Crystal Palace |
-| Hill | Bournemouth | DEF | 6.15 | — | 3% | 13.6% | Crystal Palace |
-| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 21.8% | Crystal Palace |
+| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 23.6% | Sunderland |
+| Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 79.3% | Everton |
+| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 29.5% | Nott'm Forest |
+| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.0% | Fulham |
+| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 44.3% | Ipswich Town |
+| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 27.4% | Crystal Palace |
+| Hill | Bournemouth | DEF | 6.15 | — | 3% | 13.7% | Crystal Palace |
+| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 20.2% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Silva | Bournemouth | DEF | £5.3m | 7.8% | 5.66 | 8.0 | 8% | Crystal Palace |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.9% | 5.43 | 7.0 | 5% | Coventry City |
-| Ajer | Brentford | DEF | £4.8m | 8.2% | 5.31 | 6.0 | 2% | Coventry City |
-| Neto | Chelsea | MID | £6.6m | 6.0% | 5.05 | 8.0 | 6% | Ipswich Town |
-| Gomez | Brighton | MID | £5.1m | 7.3% | 5.01 | 7.0 | 4% | Spurs |
-| Kelleher | Brentford | GKP | £5.0m | 5.8% | 4.93 | 6.0 | 0% | Coventry City |
-| Kayode | Brentford | DEF | £4.6m | 7.9% | 4.81 | 8.0 | 3% | Coventry City |
-| Havertz | Arsenal | FWD | £7.5m | 8.2% | 4.25 | 9.0 | 9% | Fulham |
+| Silva | Bournemouth | DEF | £5.3m | 7.9% | 5.66 | 8.0 | 8% | Crystal Palace |
+| Lewis-Potter | Brentford | MID | £5.7m | 5.0% | 5.43 | 7.0 | 5% | Coventry City |
+| Ajer | Brentford | DEF | £4.8m | 9.0% | 5.31 | 6.0 | 2% | Coventry City |
+| Neto | Chelsea | MID | £6.6m | 6.2% | 5.05 | 8.0 | 6% | Ipswich Town |
+| Gomez | Brighton | MID | £5.1m | 7.5% | 5.01 | 7.0 | 4% | Spurs |
+| Kelleher | Brentford | GKP | £5.0m | 6.0% | 4.93 | 6.0 | 0% | Coventry City |
+| Kayode | Brentford | DEF | £4.6m | 8.1% | 4.81 | 8.0 | 3% | Coventry City |
+| Janelt | Brentford | MID | £5.0m | 1.3% | 4.25 | 5.0 | 1% | Coventry City |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -78,14 +78,11 @@ GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al dead
 
 El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
 
-## Movimientos ya ejecutados en GW17
+## Movimientos ya ejecutados en GW18
 
-- Dewsbury-Hall → Barnes (+2.31 xP, transferencia libre, entra de banco)
-- TRIPLE CAPTAIN (set 1) JUGADO en GW17: +7.47 xP (umbral 4.5).
-- Capitán triple: Verbruggen (Brighton) vs Fulham.
-- No cambia el plantel — se activa el chip en la app y nada más.
+- Sin cambios en GW18 — transferencia guardada (1 acumuladas para la próxima fecha).
 
-Transferencias libres disponibles tras esa fecha: 0.
+Transferencias libres disponibles tras esa fecha: 1.
 
 ## Chips
 
