@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW18
 
-Generado automáticamente: 2026-12-28 22:30 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-29 07:11 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -41,36 +41,36 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Verbruggen | Brighton | GKP | £5.0m | 5.7 | 6.0 | 0% | 22.8 | Spurs (fuera) | — |
 | Titular | Hall | Newcastle | DEF | £5.2m | 5.62 | 6.0 | 2% | 18.27 | Nott'm Forest (casa) | Tiros libres, Córners |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.31 | 6.0 | 2% | 14.59 | Coventry City (fuera) | — |
-| Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 2.36 | 6.0 | 0% | 9.43 | Brentford (casa) | — |
+| Banco 1 | Walton | Ipswich Town | GKP | £4.4m | 1.68 | 6.0 | 0% | 6.14 | Chelsea (casa) | — |
 | Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.89 | 6.0 | 0% | 7.54 | Brentford (casa) | — |
 | Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
-| Banco 4 | Hughes | Crystal Palace | MID | £4.2m | 0.11 | 2.0 | 0% | 0.38 | Bournemouth (casa) | — |
+| Banco 4 | Hughes | Crystal Palace | MID | £4.1m | 0.11 | 2.0 | 0% | 0.38 | Bournemouth (casa) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 22.0% | Sunderland |
+| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 22.3% | Sunderland |
 | Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 79.2% | Everton |
-| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 27.8% | Nott'm Forest |
-| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.2% | Fulham |
-| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.4% | Ipswich Town |
-| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 29.2% | Crystal Palace |
+| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 28.1% | Nott'm Forest |
+| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.1% | Fulham |
+| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.6% | Ipswich Town |
+| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 28.9% | Crystal Palace |
 | Hill | Bournemouth | DEF | 6.15 | — | 3% | 13.6% | Crystal Palace |
-| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 22.1% | Crystal Palace |
+| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 21.8% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Silva | Bournemouth | DEF | £5.3m | 7.8% | 5.66 | 8.0 | 8% | Crystal Palace |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.8% | 5.43 | 7.0 | 5% | Coventry City |
-| Ajer | Brentford | DEF | £4.8m | 8.0% | 5.31 | 6.0 | 2% | Coventry City |
-| Neto | Chelsea | MID | £6.6m | 5.9% | 5.05 | 8.0 | 6% | Ipswich Town |
-| Gomez | Brighton | MID | £5.1m | 7.2% | 5.01 | 7.0 | 4% | Spurs |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.9% | 5.43 | 7.0 | 5% | Coventry City |
+| Ajer | Brentford | DEF | £4.8m | 8.2% | 5.31 | 6.0 | 2% | Coventry City |
+| Neto | Chelsea | MID | £6.6m | 6.0% | 5.05 | 8.0 | 6% | Ipswich Town |
+| Gomez | Brighton | MID | £5.1m | 7.3% | 5.01 | 7.0 | 4% | Spurs |
 | Kelleher | Brentford | GKP | £5.0m | 5.8% | 4.93 | 6.0 | 0% | Coventry City |
-| Kayode | Brentford | DEF | £4.5m | 7.9% | 4.81 | 8.0 | 3% | Coventry City |
-| Janelt | Brentford | MID | £5.0m | 1.3% | 4.25 | 5.0 | 1% | Coventry City |
+| Kayode | Brentford | DEF | £4.6m | 7.9% | 4.81 | 8.0 | 3% | Coventry City |
+| Havertz | Arsenal | FWD | £7.5m | 8.2% | 4.25 | 9.0 | 9% | Fulham |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
