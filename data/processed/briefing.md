@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW18
 
-Generado automáticamente: 2026-12-29 17:17 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-29 23:40 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -13,16 +13,16 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Rogers | Chelsea | MID | £8.1m | 6.36 | 8.0 | 7% | 23.86 | Ipswich Town (fuera) | — |
 | Titular | Tavernier | Bournemouth | MID | £6.7m | 6.21 | 10.0 | 12% | 20.17 | Crystal Palace (fuera) | Tiros libres, Córners |
 | Titular | Evanilson | Bournemouth | FWD | £6.6m | 6.0 | 9.0 | 9% | 19.51 | Crystal Palace (fuera) | — |
-| Titular | Vuskovic | Brighton | DEF | £5.6m | 5.75 | 6.0 | 3% | 23.01 | Spurs (fuera) | — |
-| Titular | Verbruggen | Brighton | GKP | £5.0m | 5.7 | 6.0 | 0% | 22.8 | Spurs (fuera) | — |
 | Titular | Ødegaard | Arsenal | MID | £6.8m | 5.67 | 8.0 | 7% | 19.86 | Fulham (fuera) | — |
+| Titular | Vuskovic | Brighton | DEF | £5.6m | 5.58 | 6.0 | 3% | 22.32 | Spurs (fuera) | — |
+| Titular | Verbruggen | Brighton | GKP | £5.0m | 5.5 | 6.0 | 0% | 22.0 | Spurs (fuera) | — |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.31 | 6.0 | 2% | 14.59 | Coventry City (fuera) | — |
-| Titular | Gomez | Brighton | MID | £5.1m | 5.01 | 7.0 | 4% | 20.05 | Spurs (fuera) | — |
-| Titular | Konsa | Arsenal | DEF | £4.5m | 4.79 | 6.0 | 2% | 16.77 | Fulham (fuera) | — |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.5m | 4.87 | 10.0 | 11% | 17.84 | Hull City (fuera) | Penales |
+| Titular | Gomez | Brighton | MID | £5.1m | 4.84 | 7.0 | 4% | 19.37 | Spurs (fuera) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 4.13 | 6.0 | 0% | 13.43 | Crystal Palace (fuera) | — |
-| Banco 2 | Calvert-Lewin | Leeds | FWD | £6.5m | 4.76 | 10.0 | 11% | 17.45 | Hull City (fuera) | Penales |
-| Banco 3 | Van Hecke | Spurs | DEF | £5.1m | 3.27 | 6.0 | 2% | 16.34 | Brighton (casa) | — |
-| Banco 4 | Barry | Everton | FWD | £5.7m | 2.76 | 6.0 | 5% | 15.15 | Man City (casa) | Penales |
+| Banco 2 | Konsa | Arsenal | DEF | £4.5m | 4.79 | 6.0 | 2% | 16.77 | Fulham (fuera) | — |
+| Banco 3 | Van Hecke | Spurs | DEF | £5.1m | 3.21 | 6.0 | 2% | 16.06 | Brighton (casa) | — |
+| Banco 4 | Barry | Everton | FWD | £5.7m | 2.52 | 6.0 | 4% | 13.86 | Man City (casa) | Penales |
 
 ## Equipo Wildcard
 
@@ -31,33 +31,33 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Capitán** | B.Fernandes | Man Utd | MID | £11.7m | 7.24 | 12.0 | 19% | 21.73 | Sunderland (casa) | Penales, Tiros libres, Córners |
-| Vice | Haaland | Man City | FWD | £15.9m | 7.22 | 10.0 | 18% | 28.89 | Everton (fuera) | Penales |
-| Titular | Barnes | Newcastle | MID | £6.7m | 6.97 | 10.0 | 11% | 22.66 | Nott'm Forest (casa) | Penales |
+| Vice | Barnes | Newcastle | MID | £6.7m | 6.97 | 10.0 | 11% | 22.66 | Nott'm Forest (casa) | Penales |
+| Titular | Gabriel | Arsenal | DEF | £8.4m | 6.47 | 8.0 | 8% | 22.66 | Fulham (fuera) | — |
 | Titular | Rogers | Chelsea | MID | £8.1m | 6.36 | 8.0 | 7% | 23.86 | Ipswich Town (fuera) | — |
 | Titular | Tavernier | Bournemouth | MID | £6.7m | 6.21 | 10.0 | 12% | 20.17 | Crystal Palace (fuera) | Tiros libres, Córners |
 | Titular | Hill | Bournemouth | DEF | £6.0m | 6.15 | — | 3% | 19.99 | Crystal Palace (fuera) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.6m | 6.0 | 9.0 | 9% | 19.51 | Crystal Palace (fuera) | — |
-| Titular | De Cuyper | Brighton | DEF | £5.8m | 5.95 | 9.0 | 8% | 23.78 | Spurs (fuera) | — |
-| Titular | Verbruggen | Brighton | GKP | £5.0m | 5.7 | 6.0 | 0% | 22.8 | Spurs (fuera) | — |
+| Titular | Raya | Arsenal | GKP | £6.2m | 5.83 | 6.0 | 0% | 20.41 | Fulham (fuera) | — |
+| Titular | De Cuyper | Brighton | DEF | £5.8m | 5.72 | 9.0 | 8% | 22.87 | Spurs (fuera) | — |
+| Titular | Ødegaard | Arsenal | MID | £6.8m | 5.67 | 8.0 | 7% | 19.86 | Fulham (fuera) | — |
 | Titular | Hall | Newcastle | DEF | £5.2m | 5.62 | 6.0 | 2% | 18.27 | Nott'm Forest (casa) | Tiros libres, Córners |
-| Titular | Ajer | Brentford | DEF | £4.8m | 5.31 | 6.0 | 2% | 14.59 | Coventry City (fuera) | — |
 | Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 2.36 | 6.0 | 0% | 9.43 | Brentford (casa) | — |
-| Banco 2 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
-| Banco 3 | Diop | Ipswich Town | DEF | £3.8m | 1.72 | 6.0 | 1% | 6.32 | Chelsea (casa) | — |
-| Banco 4 | Hughes | Crystal Palace | MID | £4.1m | 0.11 | 2.0 | 0% | 0.38 | Bournemouth (casa) | — |
+| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.89 | 6.0 | 0% | 7.54 | Brentford (casa) | — |
+| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
+| Banco 4 | Georginio | Brighton | FWD | £5.1m | 0.49 | 2.0 | 0% | 1.96 | Spurs (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 23.6% | Sunderland |
-| Haaland | Man City | FWD | 7.22 | 10.0 | 18% | 79.3% | Everton |
-| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 29.5% | Nott'm Forest |
-| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.0% | Fulham |
-| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 44.3% | Ipswich Town |
-| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 27.4% | Crystal Palace |
+| B.Fernandes | Man Utd | MID | 7.24 | 12.0 | 19% | 22.0% | Sunderland |
+| Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 28.7% | Nott'm Forest |
+| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 79.3% | Everton |
+| Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.3% | Fulham |
+| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.8% | Ipswich Town |
+| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 28.1% | Crystal Palace |
 | Hill | Bournemouth | DEF | 6.15 | — | 3% | 13.7% | Crystal Palace |
-| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 20.2% | Crystal Palace |
+| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 20.5% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
@@ -65,12 +65,12 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 |---|---|---|---|---|---|---|---|---|
 | Silva | Bournemouth | DEF | £5.3m | 7.9% | 5.66 | 8.0 | 8% | Crystal Palace |
 | Lewis-Potter | Brentford | MID | £5.7m | 5.0% | 5.43 | 7.0 | 5% | Coventry City |
-| Ajer | Brentford | DEF | £4.8m | 9.0% | 5.31 | 6.0 | 2% | Coventry City |
-| Neto | Chelsea | MID | £6.6m | 6.2% | 5.05 | 8.0 | 6% | Ipswich Town |
-| Gomez | Brighton | MID | £5.1m | 7.5% | 5.01 | 7.0 | 4% | Spurs |
-| Kelleher | Brentford | GKP | £5.0m | 6.0% | 4.93 | 6.0 | 0% | Coventry City |
-| Kayode | Brentford | DEF | £4.6m | 8.1% | 4.81 | 8.0 | 3% | Coventry City |
-| Janelt | Brentford | MID | £5.0m | 1.3% | 4.25 | 5.0 | 1% | Coventry City |
+| Ajer | Brentford | DEF | £4.8m | 8.5% | 5.31 | 6.0 | 2% | Coventry City |
+| Neto | Chelsea | MID | £6.6m | 6.0% | 5.05 | 8.0 | 6% | Ipswich Town |
+| Kelleher | Brentford | GKP | £5.0m | 5.8% | 4.93 | 6.0 | 0% | Coventry City |
+| Gomez | Brighton | MID | £5.1m | 7.5% | 4.84 | 7.0 | 4% | Spurs |
+| Kayode | Brentford | DEF | £4.6m | 8.0% | 4.81 | 8.0 | 3% | Coventry City |
+| Justin | Leeds | DEF | £4.6m | 3.3% | 4.33 | 6.0 | 3% | Hull City |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -88,15 +88,9 @@ Transferencias libres disponibles tras esa fecha: 1.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-| Chip | Ganancia | Umbral | ¿Jugar? | Qué aplicar |
-|---|---|---|---|---|
-| Triple Captain | — | — | ya usado | — |
-| Bench Boost | — | — | ya usado | — |
-| Free Hit | — | — | ya usado | — |
+**GW18 ya está cerrado** (el deadline pasó hace 6h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW19.
 
-Los tres de arriba valen por **una sola fecha**, **solo se puede jugar uno por fecha** y **no cambian el plantel**: se activan en la app y nada más. Free Hit es la excepción parcial — rehace el equipo por esa fecha y vuelve atrás a la siguiente, así que el modelo tampoco toca `my_team.csv`; **la transferencia libre de esa fecha se pierde**, no se acumula, igual que con el Wildcard.
-
-**Wildcard del set 1: ya jugado.** El de la otra mitad sigue intacto.
+Sin usar del set 1: ninguno.
 
 ## Repaso de GW17 (fecha cerrada)
 
@@ -137,7 +131,7 @@ Mejores puntajes reales de GW17:
 - **xP 4GW**: puntos esperados acumulados en las próximas 4 fechas.
 - **Balón parado**: quién patea penales/tiros libres/córners. Es contexto: el xP **no** lo suma aparte, porque el xG de FPL ya incluye los penales ejecutados.
 
-Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1530 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
+Todos los jugadores listados superan los 900 minutos de **evidencia acumulada** (los de esta temporada más los de la anterior). Ojo con el matiz al escribir: al arrancar la temporada casi todos esos minutos son del año pasado — hoy nadie lleva más de 1620 minutos jugados en esta temporada, así que **no** se puede afirmar que alguien "superó los 900 minutos".
 
 Es un filtro deliberado: con muestra chica las tasas por 90 minutos son ruido (hay jugadores con 1 minuto jugado y el "mejor xG90 de la liga"). Esos jugadores están excluidos de las tablas de arriba, pero **siguen apareciendo en `players_scored.csv`** con métricas irreales. Regla operativa: rankear siempre por `xp_next` o `xp_horizon`, nunca por las columnas per-90 del CSV crudo.
 
