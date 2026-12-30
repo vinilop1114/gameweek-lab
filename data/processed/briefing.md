@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW18
 
-Generado automáticamente: 2026-12-30 06:32 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-30 17:01 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -42,8 +42,8 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Ødegaard | Arsenal | MID | £6.9m | 5.67 | 8.0 | 7% | 19.86 | Fulham (fuera) | — |
 | Titular | Hall | Newcastle | DEF | £5.3m | 5.62 | 6.0 | 2% | 18.27 | Nott'm Forest (casa) | Tiros libres, Córners |
 | Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 2.36 | 6.0 | 0% | 9.43 | Brentford (casa) | — |
-| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.89 | 6.0 | 0% | 7.54 | Brentford (casa) | — |
-| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
+| Banco 2 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.74 | 6.0 | 1% | 6.95 | Brentford (casa) | — |
+| Banco 3 | Diop | Ipswich Town | DEF | £3.8m | 1.72 | 6.0 | 1% | 6.32 | Chelsea (casa) | — |
 | Banco 4 | Georginio | Brighton | FWD | £5.1m | 0.49 | 2.0 | 0% | 1.96 | Spurs (fuera) | — |
 
 ## Mejores opciones de capitanía
@@ -54,10 +54,10 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Barnes | Newcastle | MID | 6.97 | 10.0 | 11% | 28.7% | Nott'm Forest |
 | Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 79.3% | Everton |
 | Gabriel | Arsenal | DEF | 6.47 | 8.0 | 8% | 31.3% | Fulham |
-| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.8% | Ipswich Town |
-| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 28.0% | Crystal Palace |
+| Rogers | Chelsea | MID | 6.36 | 8.0 | 7% | 43.7% | Ipswich Town |
+| Tavernier | Bournemouth | MID | 6.21 | 10.0 | 12% | 27.9% | Crystal Palace |
 | Hill | Bournemouth | DEF | 6.15 | — | 3% | 13.7% | Crystal Palace |
-| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 20.5% | Crystal Palace |
+| Evanilson | Bournemouth | FWD | 6.0 | 9.0 | 9% | 20.3% | Crystal Palace |
 
 ## Diferenciales (propiedad ≤ 10%)
 
@@ -88,7 +88,7 @@ Transferencias libres disponibles tras esa fecha: 1.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW18 ya está cerrado** (el deadline pasó hace 13h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW19.
+**GW18 ya está cerrado** (el deadline pasó hace 23h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW19.
 
 Sin usar del set 1: ninguno.
 
