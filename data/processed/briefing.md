@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW19
 
-Generado automáticamente: 2026-12-31 17:14 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2026-12-31 23:38 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -50,12 +50,12 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.62 | 11.0 | 13% | 56.9% | Man Utd |
+| De Cuyper | Brighton | DEF | 7.62 | 11.0 | 13% | 56.8% | Man Utd |
 | Vuskovic | Brighton | DEF | 7.44 | — | 4% | 15.6% | Man Utd |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 29.2% | Man Utd |
-| Groß | Brighton | MID | 7.09 | 9.0 | 9% | 49.3% | Man Utd |
-| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 79.0% | Spurs |
-| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 37.1% | Coventry City |
+| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 29.1% | Man Utd |
+| Groß | Brighton | MID | 7.09 | 9.0 | 9% | 49.2% | Man Utd |
+| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.9% | Spurs |
+| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 37.5% | Coventry City |
 | Gomez | Brighton | MID | 6.46 | 8.0 | 7% | 7.5% | Man Utd |
 | Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.5% | Ipswich Town |
 
@@ -64,11 +64,11 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
 | Gomez | Brighton | MID | £5.1m | 7.5% | 6.46 | 8.0 | 7% | Man Utd |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.8% | 5.21 | 7.0 | 5% | Crystal Palace |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.7% | 5.21 | 7.0 | 5% | Crystal Palace |
 | Ajer | Brentford | DEF | £4.8m | 8.6% | 5.12 | 6.0 | 2% | Crystal Palace |
 | Kelleher | Brentford | GKP | £5.0m | 5.9% | 4.94 | 6.0 | 0% | Crystal Palace |
 | A.Becker | Liverpool | GKP | £5.5m | 5.0% | 4.84 | 6.0 | 0% | Coventry City |
-| Kayode | Brentford | DEF | £4.6m | 8.0% | 4.69 | 8.0 | 3% | Crystal Palace |
+| Kayode | Brentford | DEF | £4.6m | 7.9% | 4.69 | 8.0 | 3% | Crystal Palace |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.5% | 4.61 | 6.0 | 2% | Man Utd |
 | Silva | Bournemouth | DEF | £5.3m | 8.0% | 4.44 | 8.0 | 4% | Aston Villa |
 
