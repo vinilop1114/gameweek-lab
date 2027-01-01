@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW19
 
-Generado automáticamente: 2026-12-31 23:38 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2027-01-01 06:57 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -13,10 +13,10 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Gomez | Brighton | MID | £5.1m | 6.46 | 8.0 | 7% | 17.76 | Man Utd (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.4m | 6.23 | 8.0 | 8% | 20.26 | Ipswich Town (casa) | — |
 | Titular | Ødegaard | Arsenal | MID | £6.9m | 5.59 | 8.0 | 7% | 18.18 | Ipswich Town (casa) | — |
-| Titular | Rogers | Chelsea | MID | £8.1m | 5.37 | 7.0 | 4% | 23.27 | Newcastle (casa) | — |
+| Titular | Rogers | Chelsea | MID | £8.2m | 5.37 | 7.0 | 4% | 23.27 | Newcastle (casa) | — |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.6m | 4.87 | 10.0 | 11% | 17.84 | Everton (casa) | Penales |
-| Titular | Konsa | Arsenal | DEF | £4.5m | 4.39 | 6.0 | 2% | 14.28 | Ipswich Town (casa) | — |
+| Titular | Konsa | Arsenal | DEF | £4.4m | 4.39 | 6.0 | 2% | 14.28 | Ipswich Town (casa) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.5m | 4.33 | 6.0 | 6% | 17.34 | Aston Villa (casa) | — |
 | Titular | Tavernier | Bournemouth | MID | £6.6m | 4.19 | 8.0 | 7% | 16.76 | Aston Villa (casa) | Tiros libres, Córners |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.2 | 6.0 | 0% | 12.8 | Aston Villa (casa) | — |
@@ -34,16 +34,16 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vice | Vuskovic | Brighton | DEF | £5.7m | 7.44 | — | 4% | 20.46 | Man Utd (casa) | — |
 | Titular | Verbruggen | Brighton | GKP | £5.0m | 7.33 | — | 0% | 20.17 | Man Utd (casa) | — |
 | Titular | Haaland | Man City | FWD | £15.9m | 6.94 | 10.0 | 18% | 25.44 | Spurs (casa) | Penales |
-| Titular | Wirtz | Liverpool | MID | £8.0m | 6.91 | 10.0 | 11% | 24.19 | Coventry City (casa) | — |
+| Titular | Wirtz | Liverpool | MID | £8.1m | 6.91 | 10.0 | 11% | 24.19 | Coventry City (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.4m | 6.23 | 8.0 | 8% | 20.26 | Ipswich Town (casa) | — |
 | Titular | Gibbs-White | Nott'm Forest | MID | £7.9m | 5.89 | 11.0 | 13% | 16.19 | Fulham (casa) | Penales, Tiros libres |
 | Titular | Szoboszlai | Liverpool | MID | £6.9m | 5.61 | 8.0 | 7% | 19.62 | Coventry City (casa) | Penales, Tiros libres, Córners |
 | Titular | Ødegaard | Arsenal | MID | £6.9m | 5.59 | 8.0 | 7% | 18.18 | Ipswich Town (casa) | — |
 | Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.21 | 7.0 | 5% | 13.02 | Crystal Palace (casa) | Tiros libres |
-| Titular | Jacquet | Liverpool | DEF | £5.3m | 5.17 | 6.0 | 3% | 18.09 | Coventry City (casa) | — |
+| Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Banco 1 | Walton | Ipswich Town | GKP | £4.4m | 0.59 | 2.0 | 0% | 6.51 | Arsenal (fuera) | — |
-| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.44 | 6.0 | 0% | 8.66 | Liverpool (fuera) | — |
-| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
+| Banco 2 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
+| Banco 3 | O'Shea | Ipswich Town | DEF | £3.8m | 0.82 | 2.0 | 0% | 9.02 | Arsenal (fuera) | — |
 | Banco 4 | Nmecha | Leeds | FWD | £5.2m | 0.14 | 2.0 | 1% | 0.52 | Everton (casa) | — |
 
 ## Mejores opciones de capitanía
@@ -54,10 +54,10 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vuskovic | Brighton | DEF | 7.44 | — | 4% | 15.6% | Man Utd |
 | Verbruggen | Brighton | GKP | 7.33 | — | 0% | 29.1% | Man Utd |
 | Groß | Brighton | MID | 7.09 | 9.0 | 9% | 49.2% | Man Utd |
-| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.9% | Spurs |
-| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 37.5% | Coventry City |
+| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.8% | Spurs |
+| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 37.8% | Coventry City |
 | Gomez | Brighton | MID | 6.46 | 8.0 | 7% | 7.5% | Man Utd |
-| Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.5% | Ipswich Town |
+| Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.6% | Ipswich Town |
 
 ## Diferenciales (propiedad ≤ 10%)
 
