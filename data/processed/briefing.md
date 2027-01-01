@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW19
 
-Generado automáticamente: 2027-01-01 06:57 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2027-01-01 17:27 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -16,9 +16,9 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Rogers | Chelsea | MID | £8.2m | 5.37 | 7.0 | 4% | 23.27 | Newcastle (casa) | — |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.6m | 4.87 | 10.0 | 11% | 17.84 | Everton (casa) | Penales |
+| Titular | Manzambi | Aston Villa | MID | £6.4m | 4.48 | 7.0 | 2% | 20.89 | Bournemouth (fuera) | — |
 | Titular | Konsa | Arsenal | DEF | £4.4m | 4.39 | 6.0 | 2% | 14.28 | Ipswich Town (casa) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.5m | 4.33 | 6.0 | 6% | 17.34 | Aston Villa (casa) | — |
-| Titular | Tavernier | Bournemouth | MID | £6.6m | 4.19 | 8.0 | 7% | 16.76 | Aston Villa (casa) | Tiros libres, Córners |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.2 | 6.0 | 0% | 12.8 | Aston Villa (casa) | — |
 | Banco 2 | Barnes | Newcastle | MID | £6.8m | 3.8 | 7.0 | 3% | 19.01 | Chelsea (fuera) | Penales |
 | Banco 3 | Barry | Everton | FWD | £5.6m | 2.52 | 6.0 | 4% | 15.12 | Leeds (fuera) | Penales |
@@ -42,47 +42,35 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.21 | 7.0 | 5% | 13.02 | Crystal Palace (casa) | Tiros libres |
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Banco 1 | Walton | Ipswich Town | GKP | £4.4m | 0.59 | 2.0 | 0% | 6.51 | Arsenal (fuera) | — |
-| Banco 2 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
-| Banco 3 | O'Shea | Ipswich Town | DEF | £3.8m | 0.82 | 2.0 | 0% | 9.02 | Arsenal (fuera) | — |
-| Banco 4 | Nmecha | Leeds | FWD | £5.2m | 0.14 | 2.0 | 1% | 0.52 | Everton (casa) | — |
+| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.44 | 6.0 | 0% | 8.66 | Liverpool (fuera) | — |
+| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
+| Banco 4 | Emersonn | Ipswich Town | FWD | £5.2m | 0.75 | 2.0 | 0% | 8.21 | Arsenal (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.62 | 11.0 | 13% | 56.8% | Man Utd |
-| Vuskovic | Brighton | DEF | 7.44 | — | 4% | 15.6% | Man Utd |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 29.1% | Man Utd |
-| Groß | Brighton | MID | 7.09 | 9.0 | 9% | 49.2% | Man Utd |
-| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.8% | Spurs |
-| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 37.8% | Coventry City |
-| Gomez | Brighton | MID | 6.46 | 8.0 | 7% | 7.5% | Man Utd |
-| Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.6% | Ipswich Town |
+| De Cuyper | Brighton | DEF | 7.62 | 11.0 | 13% | 56.7% | Man Utd |
+| Vuskovic | Brighton | DEF | 7.44 | — | 4% | 15.5% | Man Utd |
+| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 28.6% | Man Utd |
+| Groß | Brighton | MID | 7.09 | 9.0 | 9% | 48.6% | Man Utd |
+| Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.5% | Spurs |
+| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 39.8% | Coventry City |
+| Gomez | Brighton | MID | 6.46 | 8.0 | 7% | 7.6% | Man Utd |
+| Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.8% | Ipswich Town |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.1m | 7.5% | 6.46 | 8.0 | 7% | Man Utd |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.7% | 5.21 | 7.0 | 5% | Crystal Palace |
+| Gomez | Brighton | MID | £5.1m | 7.6% | 6.46 | 8.0 | 7% | Man Utd |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.5% | 5.21 | 7.0 | 5% | Crystal Palace |
 | Ajer | Brentford | DEF | £4.8m | 8.6% | 5.12 | 6.0 | 2% | Crystal Palace |
 | Kelleher | Brentford | GKP | £5.0m | 5.9% | 4.94 | 6.0 | 0% | Crystal Palace |
-| A.Becker | Liverpool | GKP | £5.5m | 5.0% | 4.84 | 6.0 | 0% | Coventry City |
+| A.Becker | Liverpool | GKP | £5.5m | 5.2% | 4.84 | 6.0 | 0% | Coventry City |
 | Kayode | Brentford | DEF | £4.6m | 7.9% | 4.69 | 8.0 | 3% | Crystal Palace |
 | F.Kadıoğlu | Brighton | DEF | £4.3m | 1.5% | 4.61 | 6.0 | 2% | Man Utd |
 | Silva | Bournemouth | DEF | £5.3m | 8.0% | 4.44 | 8.0 | 4% | Aston Villa |
-
-## Transferencia propuesta para esta fecha
-
-Todavía **no está aplicada**: la decisión definitiva se toma en las últimas horas antes del deadline, cuando ya se conocen las lesiones. Esta es la propuesta con los datos de hoy, publicada para poder preparar contenido con anticipación — puede cambiar si aparece una lesión.
-
-- Tavernier → Manzambi (+3.68 xP, transferencia libre, entra de titular)
-
-Sale: Tavernier · Entra: Manzambi
-
-El equipo con el cambio ya aplicado está en `squad_recommendations.csv` bajo `squad_type = "Base proyectado"`.
-
-**Es el mejor cambio de a uno, no el mejor plan posible.** El modelo evalúa reemplazos dentro de una misma posición y nunca financia un puesto vendiendo en otro ("bajo el arquero suplente para subir un defensor"), así que esa alternativa no fue descartada: no se evaluó. Al escribir, no lo presentes como el movimiento óptimo de la fecha.
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -90,9 +78,9 @@ GW14. Ninguna corrida del Action cayó dentro de la ventana de 3h previa al dead
 
 El cron de GitHub Actions es *best effort* y se retrasa bajo carga — medido, corre cada 11h en promedio y hasta 26h en el peor caso, no cada 3h como dice la configuración. Si ves que falta una decisión y el deadline se acerca, se puede disparar a mano desde la pestaña Actions del repo (`workflow_dispatch`).
 
-## Movimientos ya ejecutados en GW18
+## Movimientos ya ejecutados en GW19
 
-- Sin cambios en GW18 — transferencia guardada (1 acumuladas para la próxima fecha).
+- Tavernier → Manzambi (+3.68 xP, transferencia libre, entra de titular)
 
 Transferencias libres disponibles tras esa fecha: 1.
 
