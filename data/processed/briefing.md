@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW19
 
-Generado automáticamente: 2027-01-01 23:40 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2027-01-02 06:22 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -18,7 +18,7 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 | Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Titular | Manzambi | Aston Villa | MID | £6.4m | 4.48 | 7.0 | 2% | 20.89 | Bournemouth (fuera) | — |
 | Titular | Konsa | Arsenal | DEF | £4.4m | 4.39 | 6.0 | 2% | 14.28 | Ipswich Town (casa) | — |
-| Titular | Evanilson | Bournemouth | FWD | £6.5m | 4.33 | 6.0 | 6% | 17.34 | Aston Villa (casa) | — |
+| Titular | Evanilson | Bournemouth | FWD | £6.4m | 4.33 | 6.0 | 6% | 17.34 | Aston Villa (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.2 | 6.0 | 0% | 12.8 | Aston Villa (casa) | — |
 | Banco 2 | Barnes | Newcastle | MID | £6.8m | 3.8 | 7.0 | 3% | 19.01 | Chelsea (fuera) | Penales |
 | Banco 3 | Barry | Everton | FWD | £5.6m | 2.31 | 6.0 | 4% | 13.84 | Leeds (fuera) | Penales |
@@ -34,17 +34,17 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 | Vice | Vuskovic | Brighton | DEF | £5.7m | 7.44 | — | 4% | 20.46 | Man Utd (casa) | — |
 | Titular | Verbruggen | Brighton | GKP | £5.0m | 7.33 | — | 0% | 20.17 | Man Utd (casa) | — |
 | Titular | Haaland | Man City | FWD | £15.9m | 6.94 | 10.0 | 18% | 25.44 | Spurs (casa) | Penales |
-| Titular | Wirtz | Liverpool | MID | £8.1m | 6.91 | 10.0 | 11% | 24.19 | Coventry City (casa) | — |
+| Titular | Wirtz | Liverpool | MID | £8.2m | 6.91 | 10.0 | 11% | 24.19 | Coventry City (casa) | — |
 | Titular | Gabriel | Arsenal | DEF | £8.4m | 6.23 | 8.0 | 8% | 20.26 | Ipswich Town (casa) | — |
 | Titular | Gibbs-White | Nott'm Forest | MID | £7.9m | 5.89 | 11.0 | 13% | 16.19 | Fulham (casa) | Penales, Tiros libres |
 | Titular | Szoboszlai | Liverpool | MID | £6.9m | 5.61 | 8.0 | 7% | 19.62 | Coventry City (casa) | Penales, Tiros libres, Córners |
 | Titular | Ødegaard | Arsenal | MID | £6.9m | 5.59 | 8.0 | 7% | 18.18 | Ipswich Town (casa) | — |
 | Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.21 | 7.0 | 5% | 13.02 | Crystal Palace (casa) | Tiros libres |
-| Titular | Calvert-Lewin | Leeds | FWD | £6.6m | 5.16 | 10.0 | 12% | 18.93 | Everton (casa) | Penales |
+| Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
 | Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 1.58 | 6.0 | 0% | 9.46 | Liverpool (fuera) | — |
 | Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.44 | 6.0 | 0% | 8.66 | Liverpool (fuera) | — |
 | Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
-| Banco 4 | Diop | Ipswich Town | DEF | £3.8m | 0.58 | 2.0 | 0% | 6.38 | Arsenal (fuera) | — |
+| Banco 4 | Zirkzee | Man Utd | FWD | £5.2m | 0.15 | 2.0 | 0% | 0.74 | Brighton (fuera) | — |
 
 ## Mejores opciones de capitanía
 
@@ -88,7 +88,7 @@ Transferencias libres disponibles tras esa fecha: 1.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW19 ya está cerrado** (el deadline pasó hace 5h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW20.
+**GW19 ya está cerrado** (el deadline pasó hace 12h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW20.
 
 Sin usar del set 1: ninguno.
 
