@@ -1,6 +1,6 @@
 # The Gameweek Lab — Briefing GW19
 
-Generado automáticamente: 2027-01-02 06:22 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
+Generado automáticamente: 2027-01-02 16:17 UTC. Fuente única para redactar posts — ya viene filtrado y no hace falta leer los CSVs completos.
 
 ## Equipo Base
 
@@ -8,17 +8,17 @@ El equipo real, el que se sostiene fecha a fecha con transferencias normales.
 
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Capitán** | Vuskovic | Brighton | DEF | £5.7m | 7.44 | — | 4% | 20.46 | Man Utd (casa) | — |
-| Vice | Verbruggen | Brighton | GKP | £5.0m | 7.33 | — | 0% | 20.17 | Man Utd (casa) | — |
-| Titular | Gomez | Brighton | MID | £5.1m | 6.46 | 8.0 | 7% | 17.76 | Man Utd (casa) | — |
-| Titular | Gabriel | Arsenal | DEF | £8.4m | 6.23 | 8.0 | 8% | 20.26 | Ipswich Town (casa) | — |
-| Titular | Ødegaard | Arsenal | MID | £6.9m | 5.59 | 8.0 | 7% | 18.18 | Ipswich Town (casa) | — |
+| **Capitán** | Vuskovic | Brighton | DEF | £5.7m | 7.2 | — | 4% | 19.81 | Man Utd (casa) | — |
+| Vice | Verbruggen | Brighton | GKP | £5.0m | 7.07 | — | 0% | 19.43 | Man Utd (casa) | — |
+| Titular | Gomez | Brighton | MID | £5.1m | 6.73 | 8.0 | 7% | 18.5 | Man Utd (casa) | — |
+| Titular | Gabriel | Arsenal | DEF | £8.4m | 5.99 | 8.0 | 8% | 19.47 | Ipswich Town (casa) | — |
+| Titular | Ødegaard | Arsenal | MID | £6.9m | 5.98 | 8.0 | 7% | 19.43 | Ipswich Town (casa) | — |
 | Titular | Rogers | Chelsea | MID | £8.2m | 5.37 | 7.0 | 4% | 23.27 | Newcastle (casa) | — |
 | Titular | Calvert-Lewin | Leeds | FWD | £6.6m | 5.16 | 10.0 | 12% | 18.93 | Everton (casa) | Penales |
-| Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
+| Titular | Ajer | Brentford | DEF | £4.8m | 4.93 | 6.0 | 2% | 12.32 | Crystal Palace (casa) | — |
 | Titular | Manzambi | Aston Villa | MID | £6.4m | 4.48 | 7.0 | 2% | 20.89 | Bournemouth (fuera) | — |
-| Titular | Konsa | Arsenal | DEF | £4.4m | 4.39 | 6.0 | 2% | 14.28 | Ipswich Town (casa) | — |
 | Titular | Evanilson | Bournemouth | FWD | £6.4m | 4.33 | 6.0 | 6% | 17.34 | Aston Villa (casa) | — |
+| Titular | Konsa | Arsenal | DEF | £4.4m | 4.17 | 6.0 | 2% | 13.57 | Ipswich Town (casa) | — |
 | Banco 1 | Petrović | Bournemouth | GKP | £4.5m | 3.2 | 6.0 | 0% | 12.8 | Aston Villa (casa) | — |
 | Banco 2 | Barnes | Newcastle | MID | £6.8m | 3.8 | 7.0 | 3% | 19.01 | Chelsea (fuera) | Penales |
 | Banco 3 | Barry | Everton | FWD | £5.6m | 2.31 | 6.0 | 4% | 13.84 | Leeds (fuera) | Penales |
@@ -30,47 +30,47 @@ Ejercicio teórico: el mejor equipo posible si se pudiera rearmar todo hoy desde
 
 | Rol | Jugador | Equipo | Pos | Precio | xP | Techo | P(haul) | xP 4GW | Próximo rival | Balón parado |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Capitán** | De Cuyper | Brighton | DEF | £5.9m | 7.62 | 11.0 | 13% | 20.97 | Man Utd (casa) | — |
-| Vice | Vuskovic | Brighton | DEF | £5.7m | 7.44 | — | 4% | 20.46 | Man Utd (casa) | — |
-| Titular | Verbruggen | Brighton | GKP | £5.0m | 7.33 | — | 0% | 20.17 | Man Utd (casa) | — |
+| **Capitán** | De Cuyper | Brighton | DEF | £5.9m | 8.02 | 12.0 | 13% | 22.06 | Man Utd (casa) | — |
+| Vice | Groß | Brighton | MID | £6.4m | 7.24 | 9.0 | 9% | 19.92 | Man Utd (casa) | Penales, Tiros libres, Córners |
+| Titular | Vuskovic | Brighton | DEF | £5.7m | 7.2 | — | 4% | 19.81 | Man Utd (casa) | — |
 | Titular | Haaland | Man City | FWD | £15.9m | 6.94 | 10.0 | 18% | 25.44 | Spurs (casa) | Penales |
-| Titular | Wirtz | Liverpool | MID | £8.2m | 6.91 | 10.0 | 11% | 24.19 | Coventry City (casa) | — |
-| Titular | Gabriel | Arsenal | DEF | £8.4m | 6.23 | 8.0 | 8% | 20.26 | Ipswich Town (casa) | — |
-| Titular | Gibbs-White | Nott'm Forest | MID | £7.9m | 5.89 | 11.0 | 13% | 16.19 | Fulham (casa) | Penales, Tiros libres |
-| Titular | Szoboszlai | Liverpool | MID | £6.9m | 5.61 | 8.0 | 7% | 19.62 | Coventry City (casa) | Penales, Tiros libres, Córners |
-| Titular | Ødegaard | Arsenal | MID | £6.9m | 5.59 | 8.0 | 7% | 18.18 | Ipswich Town (casa) | — |
-| Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.21 | 7.0 | 5% | 13.02 | Crystal Palace (casa) | Tiros libres |
-| Titular | Ajer | Brentford | DEF | £4.8m | 5.12 | 6.0 | 2% | 12.8 | Crystal Palace (casa) | — |
-| Banco 1 | Rushworth | Coventry City | GKP | £4.4m | 1.58 | 6.0 | 0% | 9.46 | Liverpool (fuera) | — |
-| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.44 | 6.0 | 0% | 8.66 | Liverpool (fuera) | — |
-| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.16 | 2.0 | 1% | 6.93 | Liverpool (fuera) | — |
-| Banco 4 | Zirkzee | Man Utd | FWD | £5.2m | 0.15 | 2.0 | 0% | 0.74 | Brighton (fuera) | — |
+| Titular | Wirtz | Liverpool | MID | £8.2m | 6.71 | 10.0 | 12% | 23.47 | Coventry City (casa) | — |
+| Titular | Gabriel | Arsenal | DEF | £8.4m | 5.99 | 8.0 | 8% | 19.47 | Ipswich Town (casa) | — |
+| Titular | Ødegaard | Arsenal | MID | £6.9m | 5.98 | 8.0 | 7% | 19.43 | Ipswich Town (casa) | — |
+| Titular | Raya | Arsenal | GKP | £6.2m | 5.57 | 6.0 | 0% | 18.1 | Ipswich Town (casa) | — |
+| Titular | Szoboszlai | Liverpool | MID | £6.9m | 5.3 | 8.0 | 7% | 18.55 | Coventry City (casa) | Penales, Tiros libres, Córners |
+| Titular | Calvert-Lewin | Leeds | FWD | £6.6m | 5.16 | 10.0 | 12% | 18.93 | Everton (casa) | Penales |
+| Titular | Lewis-Potter | Brentford | MID | £5.7m | 5.11 | 7.0 | 5% | 12.77 | Crystal Palace (casa) | Tiros libres |
+| Banco 1 | Walton | Ipswich Town | GKP | £4.4m | 0.6 | 2.0 | 0% | 6.59 | Arsenal (fuera) | — |
+| Banco 2 | van Ewijk | Coventry City | DEF | £3.8m | 1.39 | 6.0 | 0% | 8.34 | Liverpool (fuera) | — |
+| Banco 3 | Thomas-Asante | Coventry City | FWD | £5.0m | 1.15 | 2.0 | 0% | 6.88 | Liverpool (fuera) | — |
+| Banco 4 | O'Shea | Ipswich Town | DEF | £3.8m | 0.79 | 5.0 | 0% | 8.69 | Arsenal (fuera) | — |
 
 ## Mejores opciones de capitanía
 
 | Jugador | Equipo | Pos | xP | Techo | P(haul) | Propiedad | Rival |
 |---|---|---|---|---|---|---|---|
-| De Cuyper | Brighton | DEF | 7.62 | 11.0 | 13% | 57.4% | Man Utd |
-| Vuskovic | Brighton | DEF | 7.44 | — | 4% | 15.8% | Man Utd |
-| Verbruggen | Brighton | GKP | 7.33 | — | 0% | 29.6% | Man Utd |
-| Groß | Brighton | MID | 7.09 | 9.0 | 9% | 49.5% | Man Utd |
+| De Cuyper | Brighton | DEF | 8.02 | 12.0 | 13% | 57.6% | Man Utd |
+| Groß | Brighton | MID | 7.24 | 9.0 | 9% | 49.5% | Man Utd |
+| Vuskovic | Brighton | DEF | 7.2 | — | 4% | 15.8% | Man Utd |
+| Verbruggen | Brighton | GKP | 7.07 | — | 0% | 29.7% | Man Utd |
 | Haaland | Man City | FWD | 6.94 | 10.0 | 18% | 78.9% | Spurs |
-| Wirtz | Liverpool | MID | 6.91 | 10.0 | 11% | 39.2% | Coventry City |
-| Gomez | Brighton | MID | 6.46 | 8.0 | 7% | 7.6% | Man Utd |
-| Gabriel | Arsenal | DEF | 6.23 | 8.0 | 8% | 31.0% | Ipswich Town |
+| Gomez | Brighton | MID | 6.73 | 8.0 | 7% | 7.7% | Man Utd |
+| Wirtz | Liverpool | MID | 6.71 | 10.0 | 12% | 39.3% | Coventry City |
+| Gabriel | Arsenal | DEF | 5.99 | 8.0 | 8% | 31.0% | Ipswich Town |
 
 ## Diferenciales (propiedad ≤ 10%)
 
 | Jugador | Equipo | Pos | Precio | Propiedad | xP | Techo | P(haul) | Rival |
 |---|---|---|---|---|---|---|---|---|
-| Gomez | Brighton | MID | £5.1m | 7.6% | 6.46 | 8.0 | 7% | Man Utd |
-| Lewis-Potter | Brentford | MID | £5.7m | 4.6% | 5.21 | 7.0 | 5% | Crystal Palace |
-| Ajer | Brentford | DEF | £4.8m | 8.5% | 5.12 | 6.0 | 2% | Crystal Palace |
-| Kelleher | Brentford | GKP | £5.0m | 5.9% | 4.94 | 6.0 | 0% | Crystal Palace |
-| A.Becker | Liverpool | GKP | £5.5m | 5.0% | 4.84 | 6.0 | 0% | Coventry City |
-| Kayode | Brentford | DEF | £4.6m | 7.9% | 4.69 | 8.0 | 3% | Crystal Palace |
-| F.Kadıoğlu | Brighton | DEF | £4.3m | 1.5% | 4.61 | 6.0 | 2% | Man Utd |
-| Silva | Bournemouth | DEF | £5.3m | 8.5% | 4.44 | 8.0 | 4% | Aston Villa |
+| Gomez | Brighton | MID | £5.1m | 7.7% | 6.73 | 8.0 | 7% | Man Utd |
+| Lewis-Potter | Brentford | MID | £5.7m | 4.5% | 5.11 | 7.0 | 5% | Crystal Palace |
+| Ajer | Brentford | DEF | £4.8m | 8.5% | 4.93 | 6.0 | 2% | Crystal Palace |
+| A.Becker | Liverpool | GKP | £5.5m | 5.0% | 4.73 | 6.0 | 0% | Coventry City |
+| Kelleher | Brentford | GKP | £5.0m | 5.8% | 4.7 | 6.0 | 0% | Crystal Palace |
+| F.Kadıoğlu | Brighton | DEF | £4.3m | 1.5% | 4.54 | 6.0 | 2% | Man Utd |
+| Kayode | Brentford | DEF | £4.6m | 7.9% | 4.45 | 8.0 | 3% | Crystal Palace |
+| Silva | Bournemouth | DEF | £5.3m | 8.6% | 4.44 | 8.0 | 4% | Aston Villa |
 
 ## ⚠ Fechas que pasaron sin decisión del modelo
 
@@ -88,7 +88,7 @@ Transferencias libres disponibles tras esa fecha: 1.
 
 Set **1** (hay dos, uno por mitad de temporada; el que no se usa se pierde). El modelo decide los cuatro y los marca al jugarlos — acá solo hay que replicarlos en la app.
 
-**GW19 ya está cerrado** (el deadline pasó hace 12h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW20.
+**GW19 ya está cerrado** (el deadline pasó hace 22h), así que no hay ningún chip que activar. Los chips de la fecha siguiente se evalúan cuando se abra GW20.
 
 Sin usar del set 1: ninguno.
 
